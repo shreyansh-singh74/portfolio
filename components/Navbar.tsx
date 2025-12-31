@@ -22,7 +22,7 @@ export default function Navbar() {
             href="/" 
             className="text-xl font-bold text-foreground hover:opacity-80 transition-opacity"
           >
-            Your Name
+            श्रेयांश
           </Link>
 
           {/* Desktop Navigation */}
