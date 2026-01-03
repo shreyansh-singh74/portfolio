@@ -2,16 +2,6 @@ export default function HeroSection() {
   return (
     <section className="min-h-screen flex items-center justify-center px-4 md:px-8 lg:px-16">
       <div className="max-w-4xl w-full">
-        {/* Profile Picture */}
-        <div className="mb-8">
-          <div className="relative w-20 h-20 md:w-24 md:h-24">
-            <div className="absolute inset-0 rounded-full border-4 border-yellow-400"></div>
-            <div className="w-full h-full rounded-full bg-foreground/10 flex items-center justify-center overflow-hidden">
-              {/* Placeholder for profile image - replace with your actual image */}
-              <div className="text-4xl">👤</div>
-            </div>
-          </div>
-        </div>
 
         {/* Main Heading */}
         <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
@@ -40,14 +30,9 @@ export default function HeroSection() {
               <span>Next.js</span>
             </span>
             
-            <span className="inline-flex items-center gap-2 px-3 py-1 bg-foreground/5 border border-foreground/20 rounded-md text-sm font-medium">
-              <span>🍞</span>
-              <span>Bun</span>
-            </span>
           </p>
 
           <p className="flex flex-wrap items-center gap-2">
-            <span className="text-2xl">🦊</span>
             <span>and</span>
             <span className="inline-flex items-center gap-2 px-3 py-1 bg-foreground/5 border border-foreground/20 rounded-md text-sm font-medium">
               <span>🐘</span>
