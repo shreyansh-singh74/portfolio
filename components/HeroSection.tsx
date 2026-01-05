@@ -24,9 +24,9 @@ export default function HeroSection() {
   ];
 
   const socialLinks = [
-    { href: 'https://github.com', icon: Github, label: 'GitHub' },
-    { href: 'https://linkedin.com', icon: Linkedin, label: 'LinkedIn' },
-    { href: 'mailto:your@email.com', icon: Mail, label: 'Email' },
+      { href: 'https://github.com/shreyansh-singh74', icon: Github, label: 'GitHub' },
+    { href: 'https://linkedin.com/in/shreyansh-singh-74', icon: Linkedin, label: 'LinkedIn' },
+    { href: 'mailto:singhshreyansh9324@gmail.com', icon: Mail, label: 'Email' },
   ];
 
   return (
