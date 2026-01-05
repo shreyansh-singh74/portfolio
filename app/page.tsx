@@ -1,7 +1,11 @@
 import HeroSection from "@/components/HeroSection";
+import GithubContribution from "@/components/GithubContribution";
 
 export default function Home() {
   return (
-    <HeroSection />
+    <div>
+      <HeroSection />
+      <GithubContribution />
+    </div>
   );
 }
