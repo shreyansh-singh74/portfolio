@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import ThemeToggle from "./ThemeToggle";
+import VisitorCount from "./VisitorCount";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -17,7 +18,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b border-foreground/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          {/* Logo */}
+          
           <Link
             href="/"
             className="text-xl font-bold text-foreground hover:opacity-80 transition-opacity"
@@ -25,7 +26,6 @@ export default function Navbar() {
             श्रेयांश
           </Link>
 
-          {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navLinks.map((link) => (
               <Link
@@ -36,10 +36,10 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+            <VisitorCount />
             <ThemeToggle />
           </div>
 
-          {/* Mobile menu button */}
           <div className="md:hidden flex items-center gap-3">
             <ThemeToggle />
             <button
@@ -66,7 +66,6 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Navigation */}
         {isMenuOpen && (
           <div className="md:hidden py-4 border-t border-foreground/10">
             <div className="flex flex-col space-y-4">
