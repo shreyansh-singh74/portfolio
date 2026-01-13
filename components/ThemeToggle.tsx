@@ -1,7 +1,8 @@
 "use client";
-import { useState, useEffect } from "react";
+
+import { useState, useEffect, Dispatch, SetStateAction } from "react";
 import { useTheme } from "next-themes";
-import { Sun, Moon } from "lucide-react";
+import { Eclipse } from "@theme-toggles/react";
 
 export default function ThemeToggle() {
   const [mounted, setMounted] = useState(false);
@@ -11,25 +12,31 @@ export default function ThemeToggle() {
     setMounted(true);
   }, []);
 
+  // Handle toggle state - true for dark, false for light
+  const isDark = theme === "dark";
+  
+  const handleToggle: Dispatch<SetStateAction<boolean>> = (value) => {
+    const newValue = typeof value === "function" ? value(isDark) : value;
+    setTheme(newValue ? "dark" : "light");
+  };
+
   if (!mounted) {
     return (
-      <button className="w-10 h-10 rounded-lg bg-foreground/5 border border-foreground/20 flex items-center justify-center">
+      <div className="w-10 h-10 rounded-lg bg-foreground/5 border border-foreground/20 flex items-center justify-center">
         <div className="w-5 h-5" />
-      </button>
+      </div>
     );
   }
 
   return (
-    <button
-      onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-      className="w-10 h-10 rounded-lg bg-foreground/5 hover:bg-foreground/10 border border-foreground/20 hover:border-foreground/30 flex items-center justify-center transition-all duration-200 hover:scale-110 active:scale-95"
-      aria-label="Toggle theme"
-    >
-      {theme === "dark" ? (
-        <Sun className="w-5 h-5 text-foreground/70 transition-transform duration-300 rotate-0" />
-      ) : (
-        <Moon className="w-5 h-5 text-foreground/70 transition-transform duration-300 rotate-0" />
-      )}
-    </button>
+    <Eclipse
+        toggled={isDark}
+        toggle={handleToggle}
+        duration={750}
+        className="text-foreground/70 hover:text-foreground"
+        style={{ width: "1.25rem", height: "1.25rem" }}
+        aria-label="Toggle theme"
+        {...({} as any)}
+      />
   );
 }
