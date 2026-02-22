@@ -1,32 +1,96 @@
 'use client';
 
 import Link from 'next/link';
-import { 
-  Code2, 
-  Database, 
-  Palette, 
-  ArrowRight, 
-  Github, 
-  Linkedin, 
-  Mail,
-  ChevronDown,
-  FileText,
-  Layers,
-  Globe
-} from 'lucide-react';
+import {
+  SiCplusplus,
+  SiPython,
+  SiTypescript,
+  SiReact,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiShadcnui,
+  SiNodedotjs,
+  SiExpress,
+  SiDjango,
+  SiFastapi,
+  SiPostgresql,
+  SiMysql,
+  SiMongodb,
+  SiRedis,
+  SiLangchain,
+  SiGoogle,
+  SiDocker,
+  SiLinux,
+  SiGit,
+  SiGithubactions,
+  SiPostman,
+  SiCloudinary,
+  SiEslint,
+  SiPrettier,
+  SiSelenium
+} from "react-icons/si"
+
+import { FaGithub,FaLinkedin } from "react-icons/fa"
+import { CiMail } from "react-icons/ci";
+import { TbApi } from "react-icons/tb"
+import { HiOutlineServerStack } from "react-icons/hi2"
+import { PiPalette } from "react-icons/pi";
+import { FiFileText } from "react-icons/fi";
+import { FiArrowRight, FiMail, FiChevronDown } from "react-icons/fi";
 
 export default function HeroSection() {
   const techStack = [
-    { name: 'TypeScript', icon: Code2 },
-    { name: 'React', icon: Layers },
-    { name: 'Next.js', icon: Globe },
-    { name: 'PostgreSQL', icon: Database },
-  ];
+  // Languages
+  { name: 'C++', icon: SiCplusplus },
+  { name: 'Python', icon: SiPython },
+  { name: 'TypeScript', icon: SiTypescript },
+
+  // Frontend
+  { name: 'React.js', icon: SiReact },
+  { name: 'Next.js', icon: SiNextdotjs },
+  { name: 'Tailwind CSS', icon: SiTailwindcss },
+  { name: 'Shadcn/UI', icon: SiShadcnui },
+
+  // Backend
+  { name: 'Node.js', icon: SiNodedotjs },
+  { name: 'Express.js', icon: SiExpress },
+  { name: 'Django', icon: SiDjango },
+  { name: 'FastAPI', icon: SiFastapi },
+  { name: 'REST APIs', icon: TbApi },
+  { name: 'Microservices', icon: HiOutlineServerStack },
+  { name: 'Caching', icon: SiRedis },
+  { name: 'Queues', icon: HiOutlineServerStack },
+  { name: 'Load Balancing', icon: HiOutlineServerStack },
+
+  // Databases
+  { name: 'PostgreSQL', icon: SiPostgresql },
+  { name: 'MySQL', icon: SiMysql },
+  { name: 'MongoDB', icon: SiMongodb },
+  { name: 'Redis', icon: SiRedis },
+
+  // AI Tools
+  { name: 'LangChain', icon: SiLangchain },
+  { name: 'Gemini', icon: SiGoogle },
+
+  // DevOps & Cloud
+  { name: 'Docker', icon: SiDocker },
+  { name: 'Linux', icon: SiLinux },
+  { name: 'Git', icon: SiGit },
+  { name: 'GitHub', icon: FaGithub },
+  { name: 'GitHub Actions', icon: SiGithubactions },
+
+  // Tools
+  { name: 'Postman', icon: SiPostman },
+  { name: 'Cloudinary', icon: SiCloudinary },
+  { name: 'ESLint', icon: SiEslint },
+  { name: 'Prettier', icon: SiPrettier },
+  { name: 'Selenium', icon: SiSelenium },
+]
 
   const socialLinks = [
-      { href: 'https://github.com/shreyansh-singh74', icon: Github, label: 'GitHub' },
-    { href: 'https://linkedin.com/in/shreyansh-singh-74', icon: Linkedin, label: 'LinkedIn' },
-    { href: 'mailto:singhshreyansh9324@gmail.com', icon: Mail, label: 'Email' },
+      { href: 'https://github.com/shreyansh-singh74', icon: FaGithub, label: 'GitHub' },
+    { href: 'https://linkedin.com/in/shreyansh-singh-74', icon: FaLinkedin, label: 'LinkedIn' },
+    { href: 'mailto:singhshreyansh9324@gmail.com', icon: CiMail, label: 'Email' },
   ];
 
   return (
@@ -43,18 +107,18 @@ export default function HeroSection() {
         </div>
 
         {/* Main Heading */}
-        <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-          <span className="text-foreground">Hi, I'm Shreyansh</span>
+        <p className="text-base sm:text-xl md:text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+          <span className="text-foreground">Hi, I&apos;m Shreyansh</span>
           <br />
           <span className="text-foreground/50">Full Stack Developer</span>
-        </h1>
+        </p>
 
         {/* Description */}
         <div className="space-y-6 text-lg md:text-xl text-foreground/70 leading-relaxed mb-8">
           <p>
             I build interactive web applications using modern technologies,
             with a focus on <span className="text-foreground font-semibold inline-flex items-center gap-1">
-              <Palette className="w-4 h-4" />
+              <PiPalette className="w-4 h-4" />
               UI design
             </span> and exceptional user experiences.
           </p>
@@ -85,15 +149,15 @@ export default function HeroSection() {
             href="/projects"
             className="inline-flex items-center gap-2 px-6 py-3 bg-foreground text-background hover:bg-foreground/90 rounded-lg font-medium transition-all duration-200 hover:scale-105 active:scale-95"
           >
-            <FileText className="w-5 h-5" />
+            <FiFileText className="w-5 h-5" />
             View Projects
-            <ArrowRight className="w-4 h-4" />
+            <FiArrowRight className="w-4 h-4" />
           </Link>
           <Link
             href="/contact"
             className="inline-flex items-center gap-2 px-6 py-3 bg-foreground/5 hover:bg-foreground/10 border border-foreground/20 hover:border-foreground/30 rounded-lg font-medium transition-all duration-200 hover:scale-105 active:scale-95"
           >
-            <Mail className="w-5 h-5" />
+            <FiMail className="w-5 h-5" />
             Get In Touch
           </Link>
         </div>
@@ -123,7 +187,7 @@ export default function HeroSection() {
 
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <ChevronDown className="w-6 h-6 text-foreground/40" />
+        <FiChevronDown className="w-6 h-6 text-foreground/40" />
       </div>
     </section>
   );
