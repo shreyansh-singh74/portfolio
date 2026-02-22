@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import Link from 'next/link';
+import Link from "next/link";
 import {
   SiCplusplus,
   SiPython,
@@ -27,106 +27,136 @@ import {
   SiCloudinary,
   SiEslint,
   SiPrettier,
-  SiSelenium
-} from "react-icons/si"
+  SiSelenium,
+} from "react-icons/si";
 
-import { FaGithub,FaLinkedin } from "react-icons/fa"
+import { dancing } from "../fonts";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { CiMail } from "react-icons/ci";
-import { TbApi } from "react-icons/tb"
-import { HiOutlineServerStack } from "react-icons/hi2"
+import { TbApi } from "react-icons/tb";
+import { HiOutlineServerStack } from "react-icons/hi2";
 import { PiPalette } from "react-icons/pi";
 import { FiFileText } from "react-icons/fi";
 import { FiArrowRight, FiMail, FiChevronDown } from "react-icons/fi";
 
 export default function HeroSection() {
   const techStack = [
-  // Languages
-  { name: 'C++', icon: SiCplusplus },
-  { name: 'Python', icon: SiPython },
-  { name: 'TypeScript', icon: SiTypescript },
+    // Languages
+    { name: "C++", icon: SiCplusplus },
+    { name: "Python", icon: SiPython },
+    { name: "TypeScript", icon: SiTypescript },
 
-  // Frontend
-  { name: 'React.js', icon: SiReact },
-  { name: 'Next.js', icon: SiNextdotjs },
-  { name: 'Tailwind CSS', icon: SiTailwindcss },
-  { name: 'Shadcn/UI', icon: SiShadcnui },
+    // Frontend
+    { name: "React.js", icon: SiReact },
+    { name: "Next.js", icon: SiNextdotjs },
+    { name: "Tailwind CSS", icon: SiTailwindcss },
+    { name: "Shadcn/UI", icon: SiShadcnui },
 
-  // Backend
-  { name: 'Node.js', icon: SiNodedotjs },
-  { name: 'Express.js', icon: SiExpress },
-  { name: 'Django', icon: SiDjango },
-  { name: 'FastAPI', icon: SiFastapi },
-  { name: 'REST APIs', icon: TbApi },
-  { name: 'Microservices', icon: HiOutlineServerStack },
-  { name: 'Caching', icon: SiRedis },
-  { name: 'Queues', icon: HiOutlineServerStack },
-  { name: 'Load Balancing', icon: HiOutlineServerStack },
+    // Backend
+    { name: "Node.js", icon: SiNodedotjs },
+    { name: "Express.js", icon: SiExpress },
+    { name: "Django", icon: SiDjango },
+    { name: "FastAPI", icon: SiFastapi },
+    { name: "REST APIs", icon: TbApi },
+    { name: "Microservices", icon: HiOutlineServerStack },
+    { name: "Caching", icon: SiRedis },
+    { name: "Queues", icon: HiOutlineServerStack },
+    { name: "Load Balancing", icon: HiOutlineServerStack },
 
-  // Databases
-  { name: 'PostgreSQL', icon: SiPostgresql },
-  { name: 'MySQL', icon: SiMysql },
-  { name: 'MongoDB', icon: SiMongodb },
-  { name: 'Redis', icon: SiRedis },
+    // Databases
+    { name: "PostgreSQL", icon: SiPostgresql },
+    { name: "MySQL", icon: SiMysql },
+    { name: "MongoDB", icon: SiMongodb },
+    { name: "Redis", icon: SiRedis },
 
-  // AI Tools
-  { name: 'LangChain', icon: SiLangchain },
-  { name: 'Gemini', icon: SiGoogle },
+    // AI Tools
+    { name: "LangChain", icon: SiLangchain },
+    { name: "Gemini", icon: SiGoogle },
 
-  // DevOps & Cloud
-  { name: 'Docker', icon: SiDocker },
-  { name: 'Linux', icon: SiLinux },
-  { name: 'Git', icon: SiGit },
-  { name: 'GitHub', icon: FaGithub },
-  { name: 'GitHub Actions', icon: SiGithubactions },
+    // DevOps & Cloud
+    { name: "Docker", icon: SiDocker },
+    { name: "Linux", icon: SiLinux },
+    { name: "Git", icon: SiGit },
+    { name: "GitHub", icon: FaGithub },
+    { name: "GitHub Actions", icon: SiGithubactions },
 
-  // Tools
-  { name: 'Postman', icon: SiPostman },
-  { name: 'Cloudinary', icon: SiCloudinary },
-  { name: 'ESLint', icon: SiEslint },
-  { name: 'Prettier', icon: SiPrettier },
-  { name: 'Selenium', icon: SiSelenium },
-]
+    // Tools
+    { name: "Postman", icon: SiPostman },
+    { name: "Cloudinary", icon: SiCloudinary },
+    { name: "ESLint", icon: SiEslint },
+    { name: "Prettier", icon: SiPrettier },
+    { name: "Selenium", icon: SiSelenium },
+  ];
 
   const socialLinks = [
-      { href: 'https://github.com/shreyansh-singh74', icon: FaGithub, label: 'GitHub' },
-    { href: 'https://linkedin.com/in/shreyansh-singh-74', icon: FaLinkedin, label: 'LinkedIn' },
-    { href: 'mailto:singhshreyansh9324@gmail.com', icon: CiMail, label: 'Email' },
+    {
+      href: "https://github.com/shreyansh-singh74",
+      icon: FaGithub,
+      label: "GitHub",
+    },
+    {
+      href: "https://linkedin.com/in/shreyansh-singh-74",
+      icon: FaLinkedin,
+      label: "LinkedIn",
+    },
+    {
+      href: "mailto:singhshreyansh9324@gmail.com",
+      icon: CiMail,
+      label: "Email",
+    },
   ];
 
   return (
-    <section className="min-h-screen flex items-center justify-center px-4 md:px-8 lg:px-16 relative">
-      <div className="max-w-4xl w-full">
-        {/* Profile Avatar */}
-        <div className="mb-8">
-          <div className="relative w-24 h-24 md:w-32 md:h-32">
-            <div className="absolute inset-0 rounded-full border-4 border-yellow-400/50 animate-pulse"></div>
-            <div className="w-full h-full rounded-full bg-gradient-to-br from-yellow-400/20 to-orange-400/20 flex items-center justify-center overflow-hidden backdrop-blur-sm border-2 border-foreground/10">
-              <div className="text-5xl md:text-6xl">👤</div>
+    <section className="min-h-screen flex items-center justify-center relative">
+      <div className="w-full max-w-xs sm:max-w-md md:max-w-2xl ">
+        <div className="flex">
+          {/* Profile Avatar */}
+          <div className="mb-8">
+            <div className="relative w-24 h-24 md:w-32 md:h-32">
+              <div className="absolute inset-0 rounded-full border-4 border-yellow-400/50 animate-pulse"></div>
+              <div className="w-full h-full rounded-full bg-gradient-to-br from-yellow-400/20 to-orange-400/20 flex items-center justify-center overflow-hidden backdrop-blur-sm border-2 border-foreground/10">
+                <div className="text-5xl md:text-6xl">👤</div>
+              </div>
             </div>
           </div>
-        </div>
 
-        {/* Main Heading */}
-        <p className="text-base sm:text-xl md:text-4xl lg:text-6xl font-bold mb-6 leading-tight">
-          <span className="text-foreground">Hi, I&apos;m Shreyansh</span>
-          <br />
-          <span className="text-foreground/50">Full Stack Developer</span>
-        </p>
+          {/* Main Heading */}
+          <p className="text-[5px]  xs:text-base sm:text-xl md:text-4xl lg:text-4xl font-bold mb-4 sm:mb-6  pl-5 pt-10 text-center">
+            <span className={`block text-foreground ${dancing.className}`}>
+              <div className="flex text-foreground/50 items-center gap-1 text-2xl">
+                Namaste{"       "}
+                <span className="pt-1">
+                  <span className="text-4xl">
+                    <img src="/namaste.svg" alt="Namaste" className="w-8 h-8 inline-block align-middle mb-3" />
+                  </span>
+                </span>,{"       "}
+                I&apos;m
+              </div>
+            </span>
+            <span className="block font-semibold -mt-3">
+              Shreyansh Singh
+            </span>
+          </p>
+        </div>
 
         {/* Description */}
         <div className="space-y-6 text-lg md:text-xl text-foreground/70 leading-relaxed mb-8">
           <p>
-            I build interactive web applications using modern technologies,
-            with a focus on <span className="text-foreground font-semibold inline-flex items-center gap-1">
+            I build interactive web applications using modern technologies, with
+            a focus on{" "}
+            <span className="text-foreground font-semibold inline-flex items-center gap-1">
               <PiPalette className="w-4 h-4" />
               UI design
-            </span> and exceptional user experiences.
+            </span>{" "}
+            and exceptional user experiences.
           </p>
         </div>
 
         {/* Technology Stack */}
         <div className="mb-10">
-          <p className="text-sm text-foreground/60 mb-4 font-medium">Tech Stack</p>
+          <p className="text-sm text-foreground/60 mb-4 font-medium">
+            Tech Stack
+          </p>
           <div className="flex flex-wrap gap-3">
             {techStack.map((tech) => {
               const Icon = tech.icon;
@@ -164,7 +194,9 @@ export default function HeroSection() {
 
         {/* Social Links */}
         <div className="flex items-center gap-4">
-          <span className="text-sm text-foreground/60 font-medium">Connect:</span>
+          <span className="text-sm text-foreground/60 font-medium">
+            Connect:
+          </span>
           <div className="flex gap-3">
             {socialLinks.map((social) => {
               const Icon = social.icon;
