@@ -108,13 +108,13 @@ export default function HeroSection() {
 
   return (
     <section className="min-h-screen flex items-center justify-center relative">
-      <div className="w-full max-w-xs sm:max-w-md md:max-w-2xl ">
+      <div className="w-full max-w-sm sm:max-w-lg md:max-w-3xl ">
         <div className="flex">
           {/* Profile Avatar */}
           <div className="mb-8">
             <div className="relative w-24 h-24 md:w-32 md:h-32">
               <div className="absolute inset-0 rounded-full border-4 border-yellow-400/50 animate-pulse"></div>
-              <div className="w-full h-full rounded-full bg-gradient-to-br from-yellow-400/20 to-orange-400/20 flex items-center justify-center overflow-hidden backdrop-blur-sm border-2 border-foreground/10">
+              <div className="w-full h-full rounded-full bg-linear-to-br from-yellow-400/20 to-orange-400/20 flex items-center justify-center overflow-hidden backdrop-blur-sm border-2 border-foreground/10">
                 <div className="text-5xl md:text-6xl">👤</div>
               </div>
             </div>
