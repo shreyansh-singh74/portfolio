@@ -1,21 +1,10 @@
 import type { ComponentType } from "react";
 import {
-  SiNextdotjs,
-  SiReact,
-  SiTypescript,
-  SiTailwindcss,
-  SiPostman,
-  SiDjango,
-  SiFastapi,
-  SiNodedotjs,
   SiMongodb,
   SiPostgresql,
-  SiDocker,
-  SiGit,
   SiRedux,
   SiAmazon,
   SiCodeforces,
-  SiCplusplus,
 } from "react-icons/si";
 
 export type TechItem = {
@@ -43,12 +32,12 @@ export const experiences: ExperienceItem[] = [
     dates: "Jan 2026 - Present",
     location: "Hybrid (Mumbai, India)",
     technologies: [
-      { name: "Next.js", icon: SiNextdotjs },
-      { name: "React", icon: SiReact },
-      { name: "TypeScript", icon: SiTypescript },
-      { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "Next.js", image: "/languages/NextJs.svg" },
+      { name: "React", image: "/languages/react.svg" },
+      { name: "TypeScript", image: "/languages/typescript.svg" },
+      { name: "Tailwind CSS", image: "/languages/tailwind.svg" },
       { name: "Redux Toolkit", icon: SiRedux },
-      { name: "Postman", icon: SiPostman },
+      { name: "Postman", image: "/tools/postman.svg" },
       { name: "AWS", icon: SiAmazon },
     ],
     contributions: [
@@ -67,8 +56,8 @@ export const experiences: ExperienceItem[] = [
     dates: "Apr 2025 - May 2025",
     location: "Remote (India)",
     technologies: [
-      { name: "React", icon: SiReact },
-      { name: "FastAPI", icon: SiFastapi },
+      { name: "React", image: "/languages/react.svg" },
+      { name: "FastAPI", image: "/languages/fastapi.svg" },
       { name: "PostgreSQL", icon: SiPostgresql },
       { name: "MongoDB", icon: SiMongodb },
     ],
@@ -86,9 +75,9 @@ export const experiences: ExperienceItem[] = [
     dates: "Sept 2023 - Sept 2024",
     location: "Mumbai, India",
     technologies: [
-      { name: "C++", icon: SiCplusplus },
+      { name: "C++", image: "/languages/c++.svg" },
       { name: "Data Structures & Algorithms", icon: SiCodeforces },
-      { name: "Git", icon: SiGit },
+      { name: "Git", image: "/tools/git.svg" },
     ],
     contributions: [
       "Authored detailed DSA editorials for competitive programming contests, breaking down optimal approaches and edge-case handling.",

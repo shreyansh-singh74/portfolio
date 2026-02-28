@@ -4,25 +4,11 @@ import Link from "next/link";
 import Img_Shreyansh_Light from "../public/light.svg";
 import Img_Shreyansh_Dark from "../public/dark.svg";
 import {
-  SiCplusplus,
-  SiPython,
-  SiTypescript,
-  SiReact,
-  SiNextdotjs,
-  SiTailwindcss,
   SiNodedotjs,
-  SiExpress,
-  SiDjango,
-  SiFastapi,
-  SiRedis,
-  SiDocker,
-  SiLinux,
-  SiGit,
-  SiPostman,
   SiCloudinary,
   SiEslint,
 } from "react-icons/si";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
 import { CiMail } from "react-icons/ci";
 import { FiArrowRight, FiChevronDown, FiSettings } from "react-icons/fi";
 import { featuredProjects } from "@/lib/projects";
@@ -32,38 +18,38 @@ import Image from "next/image";
 
 export default function HeroSection() {
   const stack: { name: string; icon?: React.ComponentType<{ className?: string }>; image?: string }[] = [
-    { name: "C++", icon: SiCplusplus },
-    { name: "Python", icon: SiPython },
-    { name: "TypeScript", icon: SiTypescript },
-    { name: "React", icon: SiReact },
-    { name: "Next.js", icon: SiNextdotjs },
-    { name: "Tailwind", icon: SiTailwindcss },
-    { name: "Node.js", icon: SiNodedotjs },
-    { name: "Express", icon: SiExpress },
-    { name: "Django", icon: SiDjango },
-    { name: "FastAPI", icon: SiFastapi },
-    { name: "Docker", icon: SiDocker },
-    { name: "Git", icon: SiGit },
-    { name: "GitHub", icon: FaGithub },
-    { name: "Postman", icon: SiPostman },
+    { name: "C++", image: "/languages/c++.svg" },
+    { name: "Python", image: "/languages/python.svg" },
+    { name: "TypeScript", image: "/languages/typescript.svg" },
+    { name: "React", image: "/languages/react.svg" },
+    { name: "Next.js", image: "/languages/NextJs.svg" },
+    { name: "Tailwind", image: "/languages/tailwind.svg" },
+    { name: "Node.js", image: "/languages/nodejs.svg" },
+    { name: "Express", image: "/languages/express.svg" },
+    { name: "Django", image: "/languages/django.svg" },
+    { name: "FastAPI", image: "/languages/fastapi.svg" },
+    { name: "Docker", image: "/languages/docker.svg" },
+    { name: "Git", image: "/tools/git.svg" },
+    { name: "GitHub", image: "/tools/github.svg" },
+    { name: "Postman", image: "/tools/postman.svg" },
     { name: "Cloudinary", icon: SiCloudinary },
-    { name: "Redis", icon: SiRedis },
-    { name: "Linux", icon: SiLinux },
+    { name: "Redis", image: "/tools/redis.svg" },
+    { name: "Linux", image: "/tools/linux.svg" },
     { name: "ESLint", icon: SiEslint },
   ];
 
   const highlightedTechs: { name: string; icon?: React.ComponentType<{ className?: string }>; image?: string }[] = [
-    { name: "React", icon: SiReact },
-    { name: "NextJS", icon: SiNextdotjs },
-    { name: "TailwindCSS", icon: SiTailwindcss },
-    { name: "TypeScript", icon: SiTypescript },
-    { name: "NodeJS", icon: SiNodedotjs },
+    { name: "React", image: "/languages/react.svg" },
+    { name: "NextJS", image: "/languages/NextJs.svg" },
+    { name: "TailwindCSS", image: "/languages/tailwind.svg" },
+    { name: "TypeScript", image: "/languages/typescript.svg" },
+    { name: "NodeJS", image: "/languages/nodejs.svg" },
   ];
 
-  const socialLinks = [
+  const socialLinks: { href: string; label: string; icon?: React.ComponentType<{ className?: string }>; image?: string }[] = [
     {
       href: "https://github.com/shreyansh-singh74",
-      icon: FaGithub,
+      image: "/tools/github.svg",
       label: "GitHub",
     },
     {
@@ -108,7 +94,7 @@ export default function HeroSection() {
                     className="hidden w-full h-full rounded-full dark:block"
                   />
                 </div>
-               </div>
+              </div>
             </div>
 
             {/* Vertical separator */}
@@ -193,21 +179,21 @@ export default function HeroSection() {
         {/* Stack */}
         <div className="mb-10">
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
-            Stack
+            Tech Stack :
           </h2>
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-wrap justify-center gap-5 md:gap-6 p-6 rounded-3xl border border-dashed border-foreground/20 bg-foreground/[0.02] dark:bg-white/[0.02]">
             {stack.map((tech) => {
               const Icon = tech.icon;
               return (
                 <span
                   key={tech.name}
-                  className="flex items-center justify-center w-10 h-10 text-foreground/70 hover:text-foreground transition-colors"
+                  className="flex items-center justify-center w-9 h-9 md:w-11 md:h-11 hover:scale-110 transition-transform duration-300 drop-shadow-sm"
                   title={tech.name}
                 >
                   {tech.image ? (
-                    <Image src={tech.image} alt={tech.name} width={40} height={40} className="w-10 h-10 object-contain" />
+                    <Image src={tech.image} alt={tech.name} width={44} height={44} className="w-full h-full object-contain drop-shadow-md" />
                   ) : Icon ? (
-                    <Icon className="w-10 h-10" />
+                    <Icon className="w-full h-full text-foreground/80 hover:text-foreground" />
                   ) : null}
                 </span>
               );
@@ -285,7 +271,11 @@ export default function HeroSection() {
                   aria-label={social.label}
                   className="w-10 h-10 flex items-center justify-center rounded-lg bg-foreground/5 hover:bg-foreground/10 border border-foreground/20 hover:border-foreground/30 text-foreground/70 hover:text-foreground transition-all duration-200 hover:scale-110 active:scale-95"
                 >
-                  <Icon className="w-5 h-5" />
+                  {social.image ? (
+                    <Image src={social.image} alt={social.label} width={20} height={20} className="w-5 h-5 object-contain" />
+                  ) : Icon ? (
+                    <Icon className="w-5 h-5" />
+                  ) : null}
                 </a>
               );
             })}

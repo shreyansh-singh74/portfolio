@@ -1,12 +1,12 @@
-import { FaGithub, FaLinkedin, FaXTwitter } from "react-icons/fa6";
+import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
 
 export default function Page() {
-  const socialLinks = [
+  const socialLinks: { name: string; username: string; url: string; bgColor: string; icon?: any; image?: string }[] = [
     {
       name: "GitHub",
       username: "YourUsername",
-      icon: FaGithub,
+      image: "/tools/github.svg",
       url: "https://github.com/yourusername",
       bgColor: "hover:bg-gray-800/10 dark:hover:bg-gray-200/10",
     },
@@ -44,36 +44,43 @@ export default function Page() {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {socialLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`group relative flex items-center justify-between p-6 rounded-xl border border-foreground/10 bg-background transition-all duration-300 ${link.bgColor}`}
-            >
-              <div className="flex items-center gap-4">
-                <div className="p-3 rounded-lg bg-foreground/5">
-                  <link.icon className="w-6 h-6 text-foreground" />
-                </div>
-                <div>
-                  <h3 className="font-semibold text-foreground">{link.name}</h3>
-                  <p className="text-sm text-foreground/60">{link.username}</p>
-                </div>
-              </div>
-              <svg
-                className="w-5 h-5 text-foreground/40 group-hover:text-foreground group-hover:translate-x-1 transition-all duration-300"
-                fill="none"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
+          {socialLinks.map((link) => {
+            const Icon = link.icon;
+            return (
+              <a
+                key={link.name}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group relative flex items-center justify-between p-6 rounded-xl border border-foreground/10 bg-background transition-all duration-300 ${link.bgColor}`}
               >
-                <path d="M7 17L17 7M17 7H7M17 7V17" />
-              </svg>
-            </a>
-          ))}
+                <div className="flex items-center gap-4">
+                  <div className="p-3 rounded-lg bg-foreground/5">
+                    {link.image ? (
+                      <img src={link.image} alt={link.name} className="w-4 h-4 object-contain" />
+                    ) : Icon ? (
+                      <Icon className="w-4 h-4 text-foreground" />
+                    ) : null}
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-foreground">{link.name}</h3>
+                    <p className="text-sm text-foreground/60">{link.username}</p>
+                  </div>
+                </div>
+                <svg
+                  className="w-5 h-5 text-foreground/40 group-hover:text-foreground group-hover:translate-x-1 transition-all duration-300"
+                  fill="none"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="2"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path d="M7 17L17 7M17 7H7M17 7V17" />
+                </svg>
+              </a>
+            );
+          })}
         </div>
       </div>
     </div>

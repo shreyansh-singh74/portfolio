@@ -1,7 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-import { FaGithub } from 'react-icons/fa6';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { projects, type Project } from '@/lib/projects';
 
@@ -9,7 +8,7 @@ const ITEMS_PER_PAGE = 2;
 
 export default function ProjectsPage() {
   const [currentPage, setCurrentPage] = useState(1);
-  
+
   const totalPages = Math.ceil(projects.length / ITEMS_PER_PAGE);
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
   const endIndex = startIndex + ITEMS_PER_PAGE;
@@ -50,11 +49,11 @@ export default function ProjectsPage() {
           >
             <ChevronLeft className="w-5 h-5 text-foreground" />
           </button>
-          
+
           <div className="px-4 py-2 rounded-lg bg-foreground/5 border border-foreground/20 font-medium text-foreground">
             {currentPage} / {totalPages}
           </div>
-          
+
           <button
             onClick={handleNextPage}
             disabled={currentPage === totalPages}
@@ -80,7 +79,7 @@ function ProjectCard({ project }: { project: Project }) {
           alt={project.title}
           className="w-full h-full object-cover mix-blend-overlay"
         />
-        
+
         {/* Live Badge */}
         <div className="absolute top-4 left-4 flex items-center gap-2">
           <a
@@ -98,7 +97,7 @@ function ProjectCard({ project }: { project: Project }) {
             className="p-1.5 bg-background/90 backdrop-blur-sm border border-foreground/20 rounded-lg hover:bg-background transition-all"
             aria-label="View on GitHub"
           >
-            <FaGithub className="w-4 h-4 text-foreground/80" />
+            <img src="/tools/github.svg" alt="GitHub" className="w-4 h-4 opacity-80" />
           </a>
         </div>
 
@@ -116,7 +115,7 @@ function ProjectCard({ project }: { project: Project }) {
         <h3 className="text-xl font-bold text-foreground mb-3">
           {project.title}
         </h3>
-        
+
         <p className="text-foreground/70 text-sm mb-4 line-clamp-3">
           {project.description}
         </p>
