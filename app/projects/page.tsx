@@ -7,28 +7,28 @@ import { projects, type Project } from '@/lib/projects';
 const ITEMS_PER_PAGE = 2;
 
 export default function ProjectsPage() {
-  const [currentPage, setCurrentPage] = useState(1);
-
-  const totalPages = Math.ceil(projects.length / ITEMS_PER_PAGE);
-  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
-  const endIndex = startIndex + ITEMS_PER_PAGE;
-  const currentProjects = projects.slice(startIndex, endIndex);
-
-  const handlePrevPage = () => {
-    if (currentPage > 1) {
-      setCurrentPage(currentPage - 1);
-    }
-  };
-
-  const handleNextPage = () => {
-    if (currentPage < totalPages) {
-      setCurrentPage(currentPage + 1);
-    }
-  };
+  // const [currentPage, setCurrentPage] = useState(1);
+  //
+  // const totalPages = Math.ceil(projects.length / ITEMS_PER_PAGE);
+  // const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+  // const endIndex = startIndex + ITEMS_PER_PAGE;
+  // const currentProjects = projects.slice(startIndex, endIndex);
+  //
+  // const handlePrevPage = () => {
+  //   if (currentPage > 1) {
+  //     setCurrentPage(currentPage - 1);
+  //   }
+  // };
+  //
+  // const handleNextPage = () => {
+  //   if (currentPage < totalPages) {
+  //     setCurrentPage(currentPage + 1);
+  //   }
+  // };
 
   return (
     <div className="min-h-screen pt-24 px-4 sm:px-6 lg:px-8 pb-20">
-      <div className="max-w-6xl mx-auto">
+      {/* <div className="max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-12">
           Projects
         </h1>
@@ -39,7 +39,6 @@ export default function ProjectsPage() {
           ))}
         </div>
 
-        {/* Pagination */}
         <div className="flex items-center justify-center gap-4">
           <button
             onClick={handlePrevPage}
@@ -63,7 +62,7 @@ export default function ProjectsPage() {
             <ChevronRight className="w-5 h-5 text-foreground" />
           </button>
         </div>
-      </div>
+      </div> */}
     </div>
   );
 }

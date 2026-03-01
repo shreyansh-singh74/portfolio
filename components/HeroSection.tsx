@@ -201,7 +201,7 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* Projects */}
+        {/* Projects section commented out
         <div className="mb-10">
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
             Projects
@@ -253,6 +253,7 @@ export default function HeroSection() {
             <FiArrowRight className="w-4 h-4" />
           </Link>
         </div>
+        */}
 
         {/* Social Links */}
         <div className="flex items-center gap-4">
