@@ -55,11 +55,7 @@ export default function HeroSection() {
       <div className="w-full max-w-lg sm:max-w-lg md:max-w-2xl lg:max-w-[832px]">
         {/* ── Hero Profile Card ── */}
         <div
-          className="mb-8 w-full rounded-2xl overflow-hidden border border-foreground/10"
-          style={{
-            background:
-              "repeating-linear-gradient(135deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 10px, transparent 10px, transparent 20px), var(--background)",
-          }}
+          className="mb-8 w-full  overflow-hidden border border-foreground/10"
         >
           <div className="flex items-stretch">
             {/* Left — Avatar column */}
@@ -78,7 +74,7 @@ export default function HeroSection() {
                     alt="Shreyansh Singh"
                     width={140}
                     height={140}
-                    className="hidden w-full h-full rounded-full dark:block"
+                    className="hidden w-full h-full rounded-full dark:block opacity-85"
                   />
                 </div>
               </div>
@@ -98,10 +94,6 @@ export default function HeroSection() {
                   <MdVerified
                     className="w-5 h-5 text-blue-500 shrink-0"
                     title="Verified"
-                  />
-                  <HiMiniSpeakerWave
-                    className="w-4 h-4 text-foreground/40 hover:text-foreground/80 cursor-pointer transition-colors shrink-0"
-                    title="Pronounce"
                   />
                 </div>
                 <button
@@ -182,7 +174,7 @@ export default function HeroSection() {
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
             Tech Stack :
           </h2>
-          <div className="flex flex-wrap justify-center gap-5 md:gap-6 p-6 rounded-3xl border border-dashed border-foreground/20 bg-foreground/[0.02] dark:bg-white/[0.02]">
+          <div className="flex flex-wrap justify-center gap-5 md:gap-6 p-6  border border-dashed border-foreground/20 bg-foreground/[0.02] dark:bg-white/[0.02]">
             {stack.map((tech) => {
               const Icon = tech.icon;
               return (

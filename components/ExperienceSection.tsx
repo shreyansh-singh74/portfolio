@@ -32,7 +32,7 @@ export default function ExperienceSection({
           <div className="mt-8 flex justify-center">
             <Link
               href="/experience"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-foreground/5 hover:bg-foreground/10 border border-foreground/20 hover:border-foreground/30 rounded-lg font-medium transition-all duration-200"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-foreground/5 hover:bg-foreground/10 border border-foreground/20 hover:border-foreground/30  font-medium transition-all duration-200"
             >
               Show more
               <ChevronDown className="w-4 h-4" />
@@ -48,7 +48,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="rounded-xl border border-foreground/10 bg-foreground/5 overflow-hidden">
+    <div className=" border border-foreground/10 bg-foreground/5 overflow-hidden">
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
@@ -56,7 +56,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
       >
         <div className="flex items-center gap-4 min-w-0">
           {experience.logo ? (
-            <div className="w-12 h-12 rounded-lg overflow-hidden shrink-0 bg-foreground/10">
+            <div className="w-12 h-12  overflow-hidden shrink-0 bg-foreground/10">
               <Image
                 src={experience.logo}
                 alt={experience.company}
@@ -66,7 +66,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
               />
             </div>
           ) : (
-            <div className="w-12 h-12 rounded-lg bg-foreground/10 flex items-center justify-center shrink-0 text-foreground/50 font-bold text-lg">
+            <div className="w-12 h-12  bg-foreground/10 flex items-center justify-center shrink-0 text-foreground/50 font-bold text-lg">
               {experience.company.charAt(0)}
             </div>
           )}
