@@ -27,7 +27,8 @@ export default function ProjectsPage() {
   // };
 
   return (
-    <div className="min-h-screen pt-24 px-4 sm:px-6 lg:px-8 pb-20">
+    <div className="min-h-screen pt-24 px-4 sm:px-6 lg:px-8 pb-20 flex items-center justify-center">
+      comming soon...
       {/* <div className="max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-12">
           Projects

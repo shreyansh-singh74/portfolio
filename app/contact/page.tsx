@@ -5,30 +5,30 @@ export default function Page() {
   const socialLinks: { name: string; username: string; url: string; bgColor: string; icon?: any; image?: string }[] = [
     {
       name: "GitHub",
-      username: "YourUsername",
+      username: "shreyansh-singh74",
       image: "/tools/github.svg",
-      url: "https://github.com/yourusername",
+      url: "https://github.com/shreyansh-singh74",
       bgColor: "hover:bg-gray-800/10 dark:hover:bg-gray-200/10",
     },
     {
       name: "LeetCode",
-      username: "YourUsername",
+      username: "sriyanshdon2005",
       icon: SiLeetcode,
-      url: "https://leetcode.com/yourusername",
+      url: "https://leetcode.com/u/sriyanshdon2005/",
       bgColor: "hover:bg-orange-500/10",
     },
     {
       name: "LinkedIn",
-      username: "YourUsername",
+      username: "shreyansh-singh-74",
       icon: FaLinkedin,
-      url: "https://linkedin.com/in/yourusername",
+      url: "https://linkedin.com/in/shreyansh-singh-74",
       bgColor: "hover:bg-blue-500/10",
     },
     {
       name: "X (Formerly Twitter)",
-      username: "@yourusername",
+      username: "@ShreyanshWorks",
       icon: FaXTwitter,
-      url: "https://twitter.com/yourusername",
+      url: "https://x.com/ShreyanshWorks",
       bgColor: "hover:bg-gray-800/10 dark:hover:bg-gray-200/10",
     },
   ];
