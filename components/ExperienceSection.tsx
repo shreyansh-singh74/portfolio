@@ -19,7 +19,7 @@ export default function ExperienceSection({
 
   return (
     <section className="py-16">
-      <div className="w-full max-w-[832px] sm:max-w-[832px] md:max-w-2xl lg:max-w-[832px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full max-w-[832px] sm:max-w-[832px] md:max-w-2xl lg:max-w-[862px] mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
           Experience
         </h2>
