@@ -1,6 +1,16 @@
 @import "tailwindcss";
 @import "@theme-toggles/react/css/Classic.css";
 
+html {
+  scroll-behavior: auto !important;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: visible;
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 :root {
   --background: #ffffff;
