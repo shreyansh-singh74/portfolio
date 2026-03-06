@@ -29,6 +29,7 @@ export const experiences: ExperienceItem[] = [
     id: "1",
     company: "Enpointe Global",
     role: "Software Development Engineer Intern",
+    logo: "/enpointe_io_logo.jpg",
     dates: "Jan 2026 - Present",
     location: "Hybrid (Mumbai, India)",
     technologies: [

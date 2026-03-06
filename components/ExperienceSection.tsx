@@ -48,7 +48,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className=" border border-foreground/10 bg-foreground/5 overflow-hidden">
+    <div className="rounded-xl border border-foreground/10 bg-foreground/5 overflow-hidden">
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
@@ -56,7 +56,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
       >
         <div className="flex items-center gap-4 min-w-0">
           {experience.logo ? (
-            <div className="w-12 h-12  overflow-hidden shrink-0 bg-foreground/10">
+            <div className="w-12 h-12 rounded-full overflow-hidden shrink-0 bg-foreground/10">
               <Image
                 src={experience.logo}
                 alt={experience.company}
@@ -66,30 +66,28 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
               />
             </div>
           ) : (
-            <div className="w-12 h-12  bg-foreground/10 flex items-center justify-center shrink-0 text-foreground/50 font-bold text-lg">
+            <div className="w-12 h-12 rounded-full bg-foreground/10 flex items-center justify-center shrink-0 text-foreground/50 font-bold text-lg">
               {experience.company.charAt(0)}
             </div>
           )}
           <div className="min-w-0">
-            <p className="font-semibold text-foreground truncate">
+            <p className="font-semibold text-foreground truncate flex items-center gap-1">
               {experience.company}
+              {isOpen ? (
+                <ChevronUp className="w-4 h-4 text-foreground/60 shrink-0" />
+              ) : (
+                <ChevronDown className="w-4 h-4 text-foreground/60 shrink-0" />
+              )}
             </p>
             <p className="text-sm text-foreground/60 truncate">{experience.role}</p>
           </div>
         </div>
-        <div className="flex items-center gap-4 shrink-0">
-          <div className="hidden sm:block text-right">
-            <p className="text-sm font-medium text-foreground/70">
-              {experience.dates}
-            </p>
-            {experience.location && (
-              <p className="text-xs text-foreground/50">{experience.location}</p>
-            )}
-          </div>
-          {isOpen ? (
-            <ChevronUp className="w-5 h-5 text-foreground/60" />
-          ) : (
-            <ChevronDown className="w-5 h-5 text-foreground/60" />
+        <div className="hidden sm:block text-right shrink-0">
+          <p className="text-sm font-medium text-foreground/70">
+            {experience.dates}
+          </p>
+          {experience.location && (
+            <p className="text-xs text-foreground/50">{experience.location}</p>
           )}
         </div>
       </button>
