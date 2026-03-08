@@ -51,40 +51,38 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="flex items-center justify-center relative py-10">
-      <div className="w-full max-w-lg sm:max-w-lg md:max-w-2xl lg:max-w-[832px]">
+    <section className="flex items-center justify-center relative py-10 px-4 sm:px-6 lg:px-8">
+      <div className="w-full max-w-lg sm:max-w-xl md:max-w-2xl lg:max-w-[832px]">
         {/* ── Hero Profile Card ── */}
-        <div
-          className="mb-8 w-full  overflow-hidden border border-foreground/10"
-        >
-          <div className="flex items-stretch">
+        <div className="mb-8 w-full overflow-hidden border border-foreground/10 rounded-2xl">
+          <div className="flex flex-col md:flex-row items-center md:items-center gap-4 md:gap-6">
             {/* Left — Avatar column */}
-            <div className="flex items-center justify-center p-2 pr-0 shrink-0">
+            <div className="flex items-center justify-center p-3 md:p-3 md:pr-0 shrink-0">
               <div className="relative">
-                <div className="w-70 h-70 md:w-40 md:h-40 rounded-full overflow-hidden border-2 border-foreground/20 shadow-xl">
+                <div className="w-16 h-16 md:w-20 md:h-20 rounded-full overflow-hidden border-2 border-foreground/20 shadow-xl">
                   <Image
                     src={Img_Shreyansh_Light}
                     alt="Shreyansh Singh"
-                    width={140}
-                    height={140}
-                    className="w-full h-full rounded-full dark:hidden"
+                    width={80}
+                    height={80}
+                    className="w-full h-full rounded-full object-cover dark:hidden"
                   />
                   <Image
                     src={Img_Shreyansh_Dark}
                     alt="Shreyansh Singh"
-                    width={140}
-                    height={140}
-                    className="hidden w-full h-full rounded-full dark:block opacity-85"
+                    width={80}
+                    height={80}
+                    className="hidden w-full h-full rounded-full object-cover dark:block opacity-70"
                   />
                 </div>
               </div>
             </div>
 
             {/* Vertical separator */}
-            <div className="w-px bg-foreground/10 mx-6 my-4 self-stretch" />
+            <div className="hidden md:block w-px bg-foreground/10 mx-6 my-4 self-stretch" />
 
             {/* Right — Info column */}
-            <div className="flex flex-col justify-center flex-1 py-5 pr-6">
+            <div className="flex flex-col justify-center flex-1 py-4 pr-0 md:pr-6 mt-2 md:mt-0">
               {/* Top: name + badges */}
               <div className="flex items-center justify-between gap-3 flex-wrap">
                 <div className="flex items-center gap-2 flex-wrap">
@@ -185,7 +183,7 @@ export default function HeroSection() {
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-6">
             Tech Stack :
           </h2>
-          <div className="flex flex-wrap justify-center gap-5 md:gap-6 p-6  border border-dashed border-foreground/20 bg-foreground/[0.02] dark:bg-white/[0.02]">
+          <div className="flex flex-wrap justify-center gap-5 md:gap-6 p-6 border border-dashed border-foreground/20 bg-foreground/5 dark:bg-white/5">
             {stack.map((tech) => {
               const Icon = tech.icon;
               return (

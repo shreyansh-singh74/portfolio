@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
 
@@ -57,7 +58,13 @@ export default function Page() {
                 <div className="flex items-center gap-4">
                   <div className="p-3 rounded-lg bg-foreground/5">
                     {link.image ? (
-                      <img src={link.image} alt={link.name} className="w-4 h-4 object-contain" />
+                      <Image
+                        src={link.image}
+                        alt={link.name}
+                        width={16}
+                        height={16}
+                        className="w-4 h-4 object-contain"
+                      />
                     ) : Icon ? (
                       <Icon className="w-4 h-4 text-foreground" />
                     ) : null}

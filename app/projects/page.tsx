@@ -1,35 +1,35 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { projects, type Project } from '@/lib/projects';
 
 const ITEMS_PER_PAGE = 2;
 
 export default function ProjectsPage() {
-  // const [currentPage, setCurrentPage] = useState(1);
-  //
-  // const totalPages = Math.ceil(projects.length / ITEMS_PER_PAGE);
-  // const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
-  // const endIndex = startIndex + ITEMS_PER_PAGE;
-  // const currentProjects = projects.slice(startIndex, endIndex);
-  //
-  // const handlePrevPage = () => {
-  //   if (currentPage > 1) {
-  //     setCurrentPage(currentPage - 1);
-  //   }
-  // };
-  //
-  // const handleNextPage = () => {
-  //   if (currentPage < totalPages) {
-  //     setCurrentPage(currentPage + 1);
-  //   }
-  // };
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const totalPages = Math.ceil(projects.length / ITEMS_PER_PAGE);
+  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+  const endIndex = startIndex + ITEMS_PER_PAGE;
+  const currentProjects = projects.slice(startIndex, endIndex);
+
+  const handlePrevPage = () => {
+    if (currentPage > 1) {
+      setCurrentPage(currentPage - 1);
+    }
+  };
+
+  const handleNextPage = () => {
+    if (currentPage < totalPages) {
+      setCurrentPage(currentPage + 1);
+    }
+  };
 
   return (
-    <div className="min-h-screen pt-24 px-4 sm:px-6 lg:px-8 pb-20 flex items-center justify-center">
-      comming soon...
-      {/* <div className="max-w-6xl mx-auto">
+    <div className="min-h-screen pt-24 px-4 sm:px-6 lg:px-8 pb-20">
+      <div className="max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-12">
           Projects
         </h1>
@@ -40,6 +40,7 @@ export default function ProjectsPage() {
           ))}
         </div>
 
+        {/* Pagination */}
         <div className="flex items-center justify-center gap-4">
           <button
             onClick={handlePrevPage}
@@ -63,7 +64,7 @@ export default function ProjectsPage() {
             <ChevronRight className="w-5 h-5 text-foreground" />
           </button>
         </div>
-      </div> */}
+      </div>
     </div>
   );
 }
@@ -72,12 +73,13 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <div className="group relative rounded-xl border border-foreground/10 bg-background overflow-hidden hover:border-foreground/20 transition-all duration-300">
       {/* Preview Image */}
-      <div className="relative h-64 overflow-hidden bg-gradient-to-br from-foreground/5 to-foreground/10">
-        <div className={`absolute inset-0 bg-gradient-to-br ${project.bgColor} opacity-60`} />
-        <img
+      <div className="relative aspect-4/3 overflow-hidden bg-linear-to-br from-foreground/5 to-foreground/10">
+        <div className={`absolute inset-0 bg-linear-to-br ${project.bgColor} opacity-60`} />
+        <Image
           src={project.image}
           alt={project.title}
-          className="w-full h-full object-cover mix-blend-overlay"
+          fill
+          className="object-cover mix-blend-overlay"
         />
 
         {/* Live Badge */}
@@ -97,7 +99,13 @@ function ProjectCard({ project }: { project: Project }) {
             className="p-1.5 bg-background/90 backdrop-blur-sm border border-foreground/20 rounded-lg hover:bg-background transition-all"
             aria-label="View on GitHub"
           >
-            <img src="/tools/github.svg" alt="GitHub" className="w-4 h-4 opacity-80" />
+            <Image
+              src="/tools/github.svg"
+              alt="GitHub"
+              width={16}
+              height={16}
+              className="w-4 h-4 opacity-80 object-contain"
+            />
           </a>
         </div>
 
