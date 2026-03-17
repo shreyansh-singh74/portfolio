@@ -7,7 +7,6 @@ import { SiNodedotjs, SiCloudinary, SiEslint } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
 import { CiMail } from "react-icons/ci";
 import { FiArrowRight, FiChevronDown, FiSettings } from "react-icons/fi";
-import { featuredProjects } from "@/lib/projects";
 import { MdVerified } from "react-icons/md";
 import { HiMiniSpeakerWave } from "react-icons/hi2";
 import Image from "next/image";

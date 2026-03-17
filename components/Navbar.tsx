@@ -9,7 +9,6 @@ export default function Navbar() {
 
   const navLinks = [
     { href: "/experience", label: "Experience" },
-    { href: "/projects", label: "Projects" },
     { href: "/contact", label: "Contact" },
   ];
 
