@@ -51,26 +51,26 @@ export default function HeroSection() {
 
   return (
     <section className="flex items-center justify-center relative py-10 px-4 sm:px-6 lg:px-8">
-      <div className="w-full max-w-lg sm:max-w-xl md:max-w-2xl lg:max-w-[832px]">
+      <div className="w-full max-w-[832px] sm:max-w-[832px] md:max-w-2xl lg:max-w-[862px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* ── Hero Profile Card ── */}
-        <div className="mb-8 w-full overflow-hidden border border-foreground/10 rounded-2xl">
+        <div className="mb-8 w-full overflow-hidden border border-dashed border-foreground/20 bg-foreground/5 dark:bg-white/5 ">
           <div className="flex flex-col md:flex-row items-center md:items-center gap-4 md:gap-6">
             {/* Left — Avatar column */}
             <div className="flex items-center justify-center p-3 md:p-3 md:pr-0 shrink-0">
               <div className="relative">
-                <div className="w-16 h-16 md:w-20 md:h-20 rounded-full overflow-hidden border-2 border-foreground/20 shadow-xl">
+                <div className="w-25 h-25 sm:w-24 sm:h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 rounded-full overflow-hidden border-2 border-foreground/20 shadow-xl">
                   <Image
                     src={Img_Shreyansh_Light}
                     alt="Shreyansh Singh"
-                    width={80}
-                    height={80}
+                    width={120}
+                    height={120}
                     className="w-full h-full rounded-full object-cover dark:hidden"
                   />
                   <Image
                     src={Img_Shreyansh_Dark}
                     alt="Shreyansh Singh"
-                    width={80}
-                    height={80}
+                    width={120}
+                    height={120}
                     className="hidden w-full h-full rounded-full object-cover dark:block opacity-70"
                   />
                 </div>
@@ -188,7 +188,7 @@ export default function HeroSection() {
               return (
                 <span
                   key={tech.name}
-                  className="flex items-center justify-center w-9 h-9 md:w-11 md:h-11 hover:scale-110 transition-transform duration-300 drop-shadow-sm"
+                  className="flex items-center justify-center w-10 h-10 md:w-12 md:h-12 lg:w-14 lg:h-14 hover:scale-110 transition-transform duration-300 drop-shadow-sm"
                   title={tech.name}
                 >
                   {tech.image ? (
