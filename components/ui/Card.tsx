@@ -2,31 +2,24 @@
 
 import React from "react";
 import { cn } from "@/lib/utils";
-import type { BadgeProps } from "@/types";
+import type { CardProps } from "@/types";
 
-export const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>(
-  ({ className, variant = "default", size = "md", ...props }, ref) => {
+export const Card = React.forwardRef<HTMLDivElement, CardProps>(
+  ({ className, variant = "default", ...props }, ref) => {
     const baseStyles =
-      "inline-flex items-center font-medium rounded-full transition-colors";
+      "rounded-xl border bg-foreground/5 dark:bg-white/5 transition-all duration-200";
 
     const variants = {
-      default: "bg-foreground/10 border border-foreground/20 text-foreground",
-      success:
-        "bg-emerald-500/20 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300",
-      warning:
-        "bg-yellow-500/20 border border-yellow-500/30 text-yellow-700 dark:text-yellow-300",
-      error:
-        "bg-red-500/20 border border-red-500/30 text-red-700 dark:text-red-300",
-    };
-
-    const sizes = {
-      sm: "px-2 py-0.5 text-xs",
-      md: "px-3 py-1 text-sm",
+      default: "border-foreground/10 hover:border-foreground/20",
+      hover:
+        "border-foreground/10 hover:border-foreground/20 hover:bg-foreground/10 cursor-pointer",
+      interactive:
+        "border-foreground/10 hover:border-foreground/30 hover:shadow-lg hover:bg-foreground/10",
     };
 
     return (
-      <span
-        className={cn(baseStyles, variants[variant], sizes[size], className)}
+      <div
+        className={cn(baseStyles, variants[variant], className)}
         ref={ref}
         {...props}
       />
@@ -34,4 +27,63 @@ export const Badge = React.forwardRef<HTMLSpanElement, BadgeProps>(
   }
 );
 
-Badge.displayName = "Badge";
+Card.displayName = "Card";
+
+export const CardHeader = React.forwardRef<
+  HTMLDivElement,
+  React.HTMLAttributes<HTMLDivElement>
+>(({ className, ...props }, ref) => (
+  <div
+    ref={ref}
+    className={cn("flex flex-col space-y-1.5 p-6", className)}
+    {...props}
+  />
+));
+CardHeader.displayName = "CardHeader";
+
+export const CardTitle = React.forwardRef<
+  HTMLHeadingElement,
+  React.HTMLAttributes<HTMLHeadingElement>
+>(({ className, ...props }, ref) => (
+  <h2
+    ref={ref}
+    className={cn(
+      "text-2xl font-semibold leading-none tracking-tight",
+      className
+    )}
+    {...props}
+  />
+));
+CardTitle.displayName = "CardTitle";
+
+export const CardDescription = React.forwardRef<
+  HTMLParagraphElement,
+  React.HTMLAttributes<HTMLParagraphElement>
+>(({ className, ...props }, ref) => (
+  <p
+    ref={ref}
+    className={cn("text-sm text-foreground/60", className)}
+    {...props}
+  />
+));
+CardDescription.displayName = "CardDescription";
+
+export const CardContent = React.forwardRef<
+  HTMLDivElement,
+  React.HTMLAttributes<HTMLDivElement>
+>(({ className, ...props }, ref) => (
+  <div ref={ref} className={cn("p-6 pt-0", className)} {...props} />
+));
+CardContent.displayName = "CardContent";
+
+export const CardFooter = React.forwardRef<
+  HTMLDivElement,
+  React.HTMLAttributes<HTMLDivElement>
+>(({ className, ...props }, ref) => (
+  <div
+    ref={ref}
+    className={cn("flex items-center p-6 pt-0", className)}
+    {...props}
+  />
+));
+CardFooter.displayName = "CardFooter";
