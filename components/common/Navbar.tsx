@@ -2,21 +2,17 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import ThemeToggle from "./ThemeToggle";
+import { ThemeToggle } from "../theme/ThemeToggle";
+import { Container } from "@/components/ui";
+import { NAV_LINKS } from "@/constants";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
-  const navLinks = [
-    { href: "/experience", label: "Experience" },
-    { href: "/contact", label: "Contact" },
-  ];
-
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm  border-foreground/10">
-      <div className="max-w-[832px] mx-auto px-4 sm:px-6 lg:px-8">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b border-foreground/10">
+      <Container>
         <div className="flex justify-between items-center h-16">
-          
           <Link
             href="/"
             className="text-xl font-bold text-foreground hover:opacity-80 transition-opacity"
@@ -25,7 +21,7 @@ export default function Navbar() {
           </Link>
 
           <div className="hidden md:flex items-center space-x-8">
-            {navLinks.map((link) => (
+            {NAV_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
@@ -66,7 +62,7 @@ export default function Navbar() {
         {isMenuOpen && (
           <div className="md:hidden py-4 border-t border-foreground/10">
             <div className="flex flex-col space-y-4">
-              {navLinks.map((link) => (
+              {NAV_LINKS.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
@@ -79,7 +75,7 @@ export default function Navbar() {
             </div>
           </div>
         )}
-      </div>
+      </Container>
     </nav>
   );
 }

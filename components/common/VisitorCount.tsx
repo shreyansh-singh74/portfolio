@@ -3,11 +3,11 @@
 import { Footprints, User, Users } from "lucide-react";
 import { useEffect, useState } from "react";
 
-type VisitorCountProps = {
+interface VisitorCountProps {
   variant?: "inline" | "badge";
-};
+}
 
-export default function VisitorCount({ variant = "inline" }: VisitorCountProps) {
+export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
   const [count, setCount] = useState<number | null>(null);
   const [loading, setLoading] = useState(true);
 
@@ -85,5 +85,4 @@ export default function VisitorCount({ variant = "inline" }: VisitorCountProps) 
       </span>
     </div>
   );
-
 }

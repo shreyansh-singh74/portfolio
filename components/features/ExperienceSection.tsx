@@ -4,14 +4,16 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ChevronDown, ChevronUp } from "lucide-react";
-import { experiences, type ExperienceItem, type TechItem } from "@/lib/experience";
+import { Container, Button } from "@/components/ui";
+import { experiences } from "@/lib/data/experience";
+import type { ExperienceItem, TechItem } from "@/types";
 
-type ExperienceSectionProps = {
+interface ExperienceSectionProps {
   limit?: number;
   showMoreButton?: boolean;
-};
+}
 
-export default function ExperienceSection({
+export function ExperienceSection({
   limit,
   showMoreButton = false,
 }: ExperienceSectionProps) {
@@ -19,7 +21,7 @@ export default function ExperienceSection({
 
   return (
     <section className="py-16">
-      <div className="w-full max-w-[832px] sm:max-w-[832px] md:max-w-2xl lg:max-w-[862px] mx-auto px-4 sm:px-6 lg:px-8">
+      <Container>
         <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
           Experience
         </h2>
@@ -30,16 +32,15 @@ export default function ExperienceSection({
         </div>
         {showMoreButton && experiences.length > (limit ?? 0) && (
           <div className="mt-8 flex justify-center">
-            <Link
-              href="/experience"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-foreground/5 hover:bg-foreground/10 border border-foreground/20 hover:border-foreground/30  font-medium transition-all duration-200"
-            >
-              Show more
-              <ChevronDown className="w-4 h-4" />
+            <Link href="/experience">
+              <Button>
+                Show more
+                <ChevronDown className="w-4 h-4 ml-2" />
+              </Button>
             </Link>
           </div>
         )}
-      </div>
+      </Container>
     </section>
   );
 }
@@ -52,7 +53,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left hover:bg-foreground/5 transition-colors"
+        className="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left hover:bg-foreground/10 transition-colors"
       >
         <div className="flex items-center gap-4 min-w-0">
           {experience.logo ? (
@@ -79,7 +80,9 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
                 <ChevronDown className="w-4 h-4 text-foreground/60 shrink-0" />
               )}
             </p>
-            <p className="text-sm text-foreground/60 truncate">{experience.role}</p>
+            <p className="text-sm text-foreground/60 truncate">
+              {experience.role}
+            </p>
           </div>
         </div>
         <div className="hidden sm:block text-right shrink-0">
@@ -131,10 +134,9 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
 }
 
 function TechTag({ tech }: { tech: TechItem }) {
-  const Icon = tech.icon;
   return (
     <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-foreground/10 border border-foreground/20 text-sm font-medium">
-      {tech.image ? (
+      {tech.image && (
         <Image
           src={tech.image}
           alt={tech.name}
@@ -142,9 +144,7 @@ function TechTag({ tech }: { tech: TechItem }) {
           height={16}
           className="w-4 h-4 shrink-0 object-contain"
         />
-      ) : Icon ? (
-        <Icon className="w-4 h-4 shrink-0 text-foreground/70" />
-      ) : null}
+      )}
       {tech.name}
     </span>
   );

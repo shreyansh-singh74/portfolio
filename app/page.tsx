@@ -1,6 +1,6 @@
-import HeroSection from "@/components/HeroSection";
-import ExperienceSection from "@/components/ExperienceSection";
-import GithubContribution from "@/components/GithubContribution";
+import { HeroSection } from "@/components/features/HeroSection";
+import { ExperienceSection } from "@/components/features/ExperienceSection";
+import { GithubContribution } from "@/components/features/GithubContribution";
 
 export default function Home() {
   return (

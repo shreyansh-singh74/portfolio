@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import { Navbar } from "@/components/common/Navbar";
+import { Footer } from "@/components/common/Footer";
 import { Poppins } from "next/font/google";
-import { ThemeProvider } from "@/components/ThemeProvider";
-import LenisProvider from "@/components/LenisProvider";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
+import { LenisProvider } from "@/components/theme/LenisProvider";
 
 
 const geistSans = Geist({

@@ -1,42 +1,54 @@
+"use client";
+
 import Image from "next/image";
 import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
+import { Container } from "@/components/ui";
 
-export default function Page() {
-  const socialLinks: { name: string; username: string; url: string; bgColor: string; icon?: any; image?: string }[] = [
-    {
-      name: "GitHub",
-      username: "shreyansh-singh74",
-      image: "/tools/github.svg",
-      url: "https://github.com/shreyansh-singh74",
-      bgColor: "hover:bg-gray-800/10 dark:hover:bg-gray-200/10",
-    },
-    {
-      name: "LeetCode",
-      username: "sriyanshdon2005",
-      icon: SiLeetcode,
-      url: "https://leetcode.com/u/sriyanshdon2005/",
-      bgColor: "hover:bg-orange-500/10",
-    },
-    {
-      name: "LinkedIn",
-      username: "shreyansh-singh-74",
-      icon: FaLinkedin,
-      url: "https://linkedin.com/in/shreyansh-singh-74",
-      bgColor: "hover:bg-blue-500/10",
-    },
-    {
-      name: "X (Formerly Twitter)",
-      username: "@ShreyanshWorks",
-      icon: FaXTwitter,
-      url: "https://x.com/ShreyanshWorks",
-      bgColor: "hover:bg-gray-800/10 dark:hover:bg-gray-200/10",
-    },
-  ];
+interface SocialLink {
+  name: string;
+  username: string;
+  url: string;
+  bgColor: string;
+  icon?: React.ComponentType<{ className?: string }>;
+  image?: string;
+}
 
+const SOCIAL_LINKS: SocialLink[] = [
+  {
+    name: "GitHub",
+    username: "shreyansh-singh74",
+    image: "/tools/github.svg",
+    url: "https://github.com/shreyansh-singh74",
+    bgColor: "hover:bg-gray-800/10 dark:hover:bg-gray-200/10",
+  },
+  {
+    name: "LeetCode",
+    username: "sriyanshdon2005",
+    icon: SiLeetcode,
+    url: "https://leetcode.com/u/sriyanshdon2005/",
+    bgColor: "hover:bg-orange-500/10",
+  },
+  {
+    name: "LinkedIn",
+    username: "shreyansh-singh-74",
+    icon: FaLinkedin,
+    url: "https://linkedin.com/in/shreyansh-singh-74",
+    bgColor: "hover:bg-blue-500/10",
+  },
+  {
+    name: "X (Formerly Twitter)",
+    username: "@ShreyanshWorks",
+    icon: FaXTwitter,
+    url: "https://x.com/ShreyanshWorks",
+    bgColor: "hover:bg-gray-800/10 dark:hover:bg-gray-200/10",
+  },
+];
+
+export default function ContactPage() {
   return (
-    <div className="min-h-screen pt-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto">
+    <div className="min-h-screen pt-24 pb-20">
+      <Container size="lg">
         <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
           Get in Touch
         </h1>
@@ -45,7 +57,7 @@ export default function Page() {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {socialLinks.map((link) => {
+          {SOCIAL_LINKS.map((link) => {
             const Icon = link.icon;
             return (
               <a
@@ -89,7 +101,7 @@ export default function Page() {
             );
           })}
         </div>
-      </div>
+      </Container>
     </div>
   );
 }

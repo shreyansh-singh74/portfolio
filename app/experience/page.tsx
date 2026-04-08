@@ -1,4 +1,4 @@
-import ExperienceSection from "@/components/ExperienceSection";
+import { ExperienceSection } from "@/components/features/ExperienceSection";
 
 export default function ExperiencePage() {
   return (

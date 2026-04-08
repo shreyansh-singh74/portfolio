@@ -3,10 +3,9 @@
 import { useTheme } from "next-themes";
 import { useMemo } from "react";
 import { GitHubCalendar } from "react-github-calendar";
+import { Container } from "@/components/ui";
 
-
-
-export default function GithubContribution() {
+export function GithubContribution() {
   const { resolvedTheme } = useTheme();
 
   const lightTheme = useMemo(
@@ -27,7 +26,7 @@ export default function GithubContribution() {
 
   return (
     <section className="py-16">
-      <div className="mx-auto w-full max-w-[832px] px-4 sm:px-6 lg:px-8">
+      <Container>
         <h2 className="text-2xl md:text-3xl font-bold text-left text-foreground">
           GitHub Contribution
         </h2>
@@ -49,7 +48,7 @@ export default function GithubContribution() {
         <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
           Recent activity over the last 12 months
         </p>
-      </div>
+      </Container>
     </section>
   );
 }

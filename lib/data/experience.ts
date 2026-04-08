@@ -1,4 +1,3 @@
-import type { ComponentType } from "react";
 import {
   SiMongodb,
   SiPostgresql,
@@ -6,23 +5,7 @@ import {
   SiAmazon,
   SiCodeforces,
 } from "react-icons/si";
-
-export type TechItem = {
-  name: string;
-  icon?: ComponentType<{ className?: string }>;
-  image?: string;
-};
-
-export type ExperienceItem = {
-  id: string;
-  company: string;
-  role: string;
-  logo?: string;
-  dates: string;
-  location?: string;
-  technologies: TechItem[];
-  contributions: string[];
-};
+import type { ExperienceItem, TechItem } from "@/types";
 
 export const experiences: ExperienceItem[] = [
   {
