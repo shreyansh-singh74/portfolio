@@ -4,6 +4,8 @@ import Image from "next/image";
 import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
 import { Container } from "@/components/ui";
+import { dancing } from "@/fonts";
+import { cn } from "@/lib/utils";
 
 interface SocialLink {
   name: string;
@@ -47,14 +49,26 @@ const SOCIAL_LINKS: SocialLink[] = [
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen pt-24 pb-20">
+    <div className="min-h-screen pb-20">
       <Container size="lg">
-        <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-          Get in Touch
-        </h1>
-        <p className="text-lg text-foreground/70 mb-12">
-          Feel free to reach out through any of these platforms
-        </p>
+
+        {/* ── Page Header ── */}
+        <div className="text-center pt-16 md:pt-24 mb-16 md:mb-24">
+          <p
+            className={cn(
+              dancing.className,
+              "text-orange-400 text-2xl md:text-3xl mb-5 tracking-wide"
+            )}
+          >
+            let&apos;s build something.
+          </p>
+          <h1 className="leading-[0.9] text-[clamp(2rem,7vw,5.5rem)] font-black tracking-tight text-foreground uppercase whitespace-nowrap">
+            GET IN{" "}
+            <span className="font-serif italic font-light text-foreground/25 normal-case">
+              Touch
+            </span>
+          </h1>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {SOCIAL_LINKS.map((link) => {

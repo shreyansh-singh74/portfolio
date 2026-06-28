@@ -11,20 +11,24 @@ import type { ExperienceItem, TechItem } from "@/types";
 interface ExperienceSectionProps {
   limit?: number;
   showMoreButton?: boolean;
+  hideHeading?: boolean;
 }
 
 export function ExperienceSection({
   limit,
   showMoreButton = false,
+  hideHeading = false,
 }: ExperienceSectionProps) {
   const items = limit ? experiences.slice(0, limit) : experiences;
 
   return (
     <section className="py-16">
       <Container>
-        <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
-          Experience
-        </h2>
+        {!hideHeading && (
+          <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
+            Experience
+          </h2>
+        )}
         <div className="space-y-4">
           {items.map((exp) => (
             <ExperienceCard key={exp.id} experience={exp} />

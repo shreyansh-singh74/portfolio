@@ -7,8 +7,7 @@ html {
 
 html,
 body {
-  height: 100%;
-  overflow: visible;
+  min-height: 100%;
 }
 
 @custom-variant dark (&:where(.dark, .dark *));
