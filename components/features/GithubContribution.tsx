@@ -25,7 +25,7 @@ export function GithubContribution() {
   );
 
   return (
-    <section className="py-16">
+    <section className="py-8">
       <Container>
         <h2 className="text-2xl md:text-3xl font-bold text-left text-foreground">
           GitHub Contribution

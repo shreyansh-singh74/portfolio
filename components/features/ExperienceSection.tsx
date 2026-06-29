@@ -22,7 +22,7 @@ export function ExperienceSection({
   const items = limit ? experiences.slice(0, limit) : experiences;
 
   return (
-    <section className="py-16">
+    <section className="py-8">
       <Container>
         {!hideHeading && (
           <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-8">
