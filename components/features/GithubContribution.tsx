@@ -27,11 +27,11 @@ export function GithubContribution() {
   return (
     <section className="py-8">
       <Container>
-        <h2 className="text-2xl md:text-3xl font-bold text-left text-foreground">
+        <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-left text-foreground mb-8">
           GitHub Contribution
         </h2>
 
-        <div className="mt-5 rounded-xl border border-zinc-200/70 bg-zinc-50/70 p-3 dark:border-zinc-800 dark:bg-zinc-900/70">
+        <div className="rounded-xl border border-foreground/10 bg-foreground/5 p-3">
           <div className="overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
             <GitHubCalendar
               username="shreyansh-singh74"
@@ -45,7 +45,7 @@ export function GithubContribution() {
             />
           </div>
         </div>
-        <p className="mt-3 text-xs text-zinc-500 dark:text-zinc-400">
+        <p className="mt-3 text-xs text-foreground/50">
           Recent activity over the last 12 months
         </p>
       </Container>
