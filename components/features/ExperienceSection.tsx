@@ -51,12 +51,15 @@ export function ExperienceSection({
 
 function ExperienceCard({ experience }: { experience: ExperienceItem }) {
   const [isOpen, setIsOpen] = useState(false);
+  const panelId = `exp-panel-${experience.id}`;
 
   return (
     <div className="rounded-xl border border-foreground/10 bg-foreground/5 overflow-hidden">
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
+        aria-expanded={isOpen}
+        aria-controls={panelId}
         className="w-full flex items-center justify-between gap-4 p-4 sm:p-5 text-left hover:bg-foreground/10 transition-colors"
       >
         <div className="flex items-center gap-4 min-w-0">
@@ -71,7 +74,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
               />
             </div>
           ) : (
-            <div className="w-12 h-12 rounded-full bg-foreground/10 flex items-center justify-center shrink-0 text-foreground/50 font-bold text-lg">
+            <div className="w-12 h-12 rounded-full bg-foreground/10 flex items-center justify-center shrink-0 text-foreground/60 font-bold text-lg">
               {experience.company.charAt(0)}
             </div>
           )}
@@ -79,9 +82,9 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
             <p className="font-semibold text-foreground truncate flex items-center gap-1">
               {experience.company}
               {isOpen ? (
-                <ChevronUp className="w-4 h-4 text-foreground/60 shrink-0" />
+                <ChevronUp className="w-4 h-4 text-foreground/60 shrink-0" aria-hidden />
               ) : (
-                <ChevronDown className="w-4 h-4 text-foreground/60 shrink-0" />
+                <ChevronDown className="w-4 h-4 text-foreground/60 shrink-0" aria-hidden />
               )}
             </p>
             <p className="text-sm text-foreground/60 truncate">
@@ -99,7 +102,7 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
         </div>
       </button>
       {isOpen && (
-        <div className="border-t border-foreground/10 p-4 sm:p-5 space-y-6">
+        <div id={panelId} role="region" className="border-t border-foreground/10 p-4 sm:p-5 space-y-6">
           <div className="sm:hidden">
             <p className="text-sm font-medium text-foreground/70">
               {experience.dates}
@@ -138,17 +141,21 @@ function ExperienceCard({ experience }: { experience: ExperienceItem }) {
 }
 
 function TechTag({ tech }: { tech: TechItem }) {
+  const Icon = tech.icon;
   return (
-    <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-foreground/10 border border-foreground/20 text-sm font-medium">
-      {tech.image && (
+    <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-foreground/10 border border-foreground/15 text-sm font-medium">
+      {Icon ? (
+        <Icon className="w-4 h-4 shrink-0" aria-hidden />
+      ) : tech.image ? (
         <Image
           src={tech.image}
           alt={tech.name}
           width={16}
           height={16}
           className="w-4 h-4 shrink-0 object-contain"
+          aria-hidden
         />
-      )}
+      ) : null}
       {tech.name}
     </span>
   );

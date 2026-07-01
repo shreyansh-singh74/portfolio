@@ -21,11 +21,10 @@ export type Project = {
   id: string;
   title: string;
   description: string;
-  image?: string;
-  bgColor?: string;
+  image: string;
   technologies: string[];
+  githubUrl: string;
   liveUrl?: string;
-  githubUrl?: string;
   featured?: boolean;
 };
 
@@ -33,6 +32,15 @@ export type Project = {
 export type NavLink = {
   href: string;
   label: string;
+};
+
+// Social Types
+export type SocialLink = {
+  name: string;
+  username: string;
+  url: string;
+  icon?: React.ComponentType<{ className?: string }>;
+  image?: string;
 };
 
 // Component Props Types

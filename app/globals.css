@@ -33,9 +33,21 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  /* Theme transition lives here only — NOT globally on every element. */
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-* {
-  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+/* Visible keyboard focus on every interactive element. */
+:where(a, button, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 2px;
+  border-radius: 2px;
 }
+
+/*
+ * ── Type scale (reference, applied via Tailwind utilities) ──────────────────
+ *   Section/page heading : text-2xl md:text-3xl font-semibold tracking-tight
+ *   Eyebrow / label      : text-xs font-mono uppercase tracking-wider text-foreground/50
+ *   Body                 : text-sm md:text-base text-foreground/70 leading-relaxed
+ *   Decorative minimum   : text-foreground/50 (never below — /25,/30 fail WCAG AA)
+ */

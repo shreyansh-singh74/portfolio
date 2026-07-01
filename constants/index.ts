@@ -1,31 +1,15 @@
+import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
+import { SiLeetcode } from "react-icons/si";
+import type { NavLink, SocialLink } from "@/types";
+
 // Navigation
-export const NAV_LINKS = [
+export const NAV_LINKS: readonly NavLink[] = [
   { href: "/experience", label: "Experience" },
   { href: "/projects", label: "Projects" },
   { href: "/contact", label: "Contact" },
-] as const;
-
-// Theme
-export const THEME_COLORS = {
-  light: {
-    background: "#ffffff",
-    foreground: "#171717",
-  },
-  dark: {
-    background: "#0a0a0a",
-    foreground: "#ededed",
-  },
-} as const;
+];
 
 // Tech Stack
-export const HIGHLIGHTED_TECHS = [
-  { name: "React", image: "/languages/react.svg" },
-  { name: "NextJS", image: "/languages/NextJs.svg" },
-  { name: "TailwindCSS", image: "/languages/tailwind.svg" },
-  { name: "TypeScript", image: "/languages/typescript.svg" },
-  { name: "NodeJS", image: "/languages/nodejs.svg" },
-] as const;
-
 export const TECH_STACK = [
   { name: "C++", image: "/languages/c++.svg" },
   { name: "Python", image: "/languages/python.svg" },
@@ -45,33 +29,33 @@ export const TECH_STACK = [
   { name: "Linux", image: "/tools/linux.svg" },
 ] as const;
 
-// Social Links
-export const SOCIAL_LINKS = [
+// Social Links (single source of truth)
+export const SOCIAL_LINKS: SocialLink[] = [
   {
     name: "GitHub",
-    url: "https://github.com",
-    icon: "FiGithub",
+    username: "shreyansh-singh74",
+    image: "/tools/github.svg",
+    url: "https://github.com/shreyansh-singh74",
+  },
+  {
+    name: "LeetCode",
+    username: "sriyanshdon2005",
+    icon: SiLeetcode,
+    url: "https://leetcode.com/u/sriyanshdon2005/",
   },
   {
     name: "LinkedIn",
-    url: "https://linkedin.com",
-    icon: "FiLinkedin",
+    username: "shreyansh-singh-74",
+    icon: FaLinkedin,
+    url: "https://linkedin.com/in/shreyansh-singh-74",
   },
   {
-    name: "Twitter",
-    url: "https://twitter.com",
-    icon: "FiTwitter",
+    name: "X (Formerly Twitter)",
+    username: "@ShreyanshWorks",
+    icon: FaXTwitter,
+    url: "https://x.com/ShreyanshWorks",
   },
-] as const;
+];
 
 // Site Metadata
 export const SITE_NAME = "Shreyansh Singh";
-export const SITE_DESCRIPTION = "Full Stack Developer & AI Enthusiast";
-export const SITE_URL = "https://shreyansh.dev";
-
-// Animation
-export const ANIMATION_DURATION = {
-  fast: 150,
-  normal: 300,
-  slow: 500,
-} as const;

@@ -12,7 +12,7 @@ export const Container = React.forwardRef<HTMLDivElement, ContainerProps>(
     const sizes = {
       sm: "max-w-[640px]",
       md: "max-w-[832px]",
-      lg: "max-w-2xl",
+      lg: "max-w-5xl",
       full: "max-w-full",
     };
 

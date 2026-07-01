@@ -7,7 +7,6 @@ import { Poppins } from "next/font/google";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { LenisProvider } from "@/components/theme/LenisProvider";
 
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -18,15 +17,32 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// Poppins is only needed for the Devanagari nav logo (Geist has no Devanagari).
+// Two weights only — down from nine.
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin", "devanagari"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+  weight: ["600", "700"],
 });
 
+const SITE_URL = "https://shreyansh.dev";
+
 export const metadata: Metadata = {
-  title: "Shreyansh Singh",
-  description: "Shreyansh Portfolio ",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Shreyansh Singh",
+    template: "%s — Shreyansh Singh",
+  },
+  description:
+    "Software engineer building fast, correct backend systems and AI-powered products in C++, Python, and TypeScript.",
+  openGraph: {
+    title: "Shreyansh Singh",
+    description:
+      "Software engineer building fast, correct backend systems and AI-powered products.",
+    url: SITE_URL,
+    siteName: "Shreyansh Singh",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

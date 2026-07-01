@@ -5,7 +5,7 @@ import {
   SiAmazon,
   SiCodeforces,
 } from "react-icons/si";
-import type { ExperienceItem, TechItem } from "@/types";
+import type { ExperienceItem } from "@/types";
 
 export const experiences: ExperienceItem[] = [
   {

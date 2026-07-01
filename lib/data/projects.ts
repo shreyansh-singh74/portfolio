@@ -1,13 +1,4 @@
-export interface Project {
-  id: string;
-  title: string;
-  description: string;
-  technologies: string[];
-  githubUrl: string;
-  liveUrl: string;
-  image: string;
-  bgColor: string;
-}
+import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
@@ -29,7 +20,6 @@ export const projects: Project[] = [
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=800&fit=crop",
-    bgColor: "from-blue-500/20 to-cyan-500/20",
   },
   {
     id: "2",
@@ -49,7 +39,6 @@ export const projects: Project[] = [
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&h=800&fit=crop",
-    bgColor: "from-violet-500/20 to-fuchsia-500/20",
   },
   {
     id: "3",
@@ -67,7 +56,6 @@ export const projects: Project[] = [
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1200&h=800&fit=crop",
-    bgColor: "from-slate-500/20 to-indigo-500/20",
   },
   {
     id: "4",
@@ -79,7 +67,6 @@ export const projects: Project[] = [
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1568667256549-094345857637?w=1200&h=800&fit=crop",
-    bgColor: "from-emerald-500/20 to-teal-500/20",
   },
   {
     id: "5",
@@ -99,7 +86,6 @@ export const projects: Project[] = [
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1200&h=800&fit=crop",
-    bgColor: "from-orange-500/20 to-red-500/20",
   },
   {
     id: "6",
@@ -111,7 +97,6 @@ export const projects: Project[] = [
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=1200&h=800&fit=crop",
-    bgColor: "from-yellow-500/20 to-orange-500/20",
   },
   {
     id: "7",
@@ -128,7 +113,6 @@ export const projects: Project[] = [
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=800&fit=crop",
-    bgColor: "from-purple-500/20 to-pink-500/20",
   },
 ];
 
