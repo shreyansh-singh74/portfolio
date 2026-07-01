@@ -22,6 +22,7 @@ export type Project = {
   title: string;
   description: string;
   image: string;
+  bgColor: string;
   technologies: string[];
   githubUrl: string;
   liveUrl?: string;
