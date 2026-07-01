@@ -1,11 +1,5 @@
 import Image from "next/image";
-import { FaLinkeश्रेयांश
-Experience
-Projects
-Contact
-LOADING
-...
-din, FaXTwitter } from "react-icons/fa6";
+import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import { SiLeetcode } from "react-icons/si";
 import { Container } from "@/components/ui";
 import { dancing } from "@/fonts";
