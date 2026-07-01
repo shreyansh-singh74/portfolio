@@ -12,43 +12,41 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    let cancelled = false;
+
     const fetchCount = async () => {
       try {
-        const res = await fetch("/api/visitors"); 
+        const res = await fetch("/api/visitors");
+        if (!res.ok) throw new Error("fetch failed");
         const data = await res.json();
-
-        if(!res.ok){
-            throw new Error(data.error || 'Failed to fetch count');
+        if (!cancelled) {
+          setCount(data.count);
+          setLoading(false);
         }
-
-        setCount(data.count);
-        setLoading(false);
       } catch (error) {
         console.error("Failed to fetch visitor count: ", error);
-        setLoading(false);
+        if (!cancelled) setLoading(false);
       }
     };
 
-    const IncrementCount = async () => {
-        try{
-            const res = await fetch('/api/visitors',{
-                method: 'POST',
-            });
-            const data = await res.json();
-
-            if(data.incremented){
-                setCount(data.count);
-            }else{
-                setCount(data.count);
-            }
-        }catch(error){
-            console.error('Failed to increment visitor count:',error);
-        }
+    const incrementCount = async () => {
+      try {
+        const res = await fetch("/api/visitors", { method: "POST" });
+        if (!res.ok) return; // keep last-known count on failure
+        const data = await res.json();
+        if (!cancelled) setCount(data.count);
+      } catch (error) {
+        console.error("Failed to increment visitor count:", error);
+      }
     };
 
     fetchCount();
-    IncrementCount();
-  },[]);
+    incrementCount();
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const displayCount = count ?? 0;
 
