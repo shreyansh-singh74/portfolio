@@ -1,5 +1,3 @@
-"use client";
-
 import { VisitorCount } from "./VisitorCount";
 import { Container } from "@/components/ui";
 import { SITE_NAME } from "@/constants";

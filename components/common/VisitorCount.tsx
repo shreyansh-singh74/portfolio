@@ -41,7 +41,12 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
     };
 
     fetchCount();
-    incrementCount();
+    // Increment once per browser session — the footer mounts on every page,
+    // but a visitor should only count once until the tab/session closes.
+    if (!sessionStorage.getItem("visitor_counted")) {
+      incrementCount();
+      sessionStorage.setItem("visitor_counted", "1");
+    }
 
     return () => {
       cancelled = true;
@@ -52,7 +57,7 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
 
   if (loading) {
     return variant === "badge" ? (
-      <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-foreground/10">
+      <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-foreground/10">
         <Users className="w-3.5 h-3.5 text-foreground/50 animate-pulse" />
         <span className="text-xs text-foreground/50">...</span>
       </div>
@@ -66,7 +71,7 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
 
   if (variant === "badge") {
     return (
-      <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-foreground/10 text-foreground/70">
+      <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-foreground/10 text-foreground/70">
         <Footprints className="w-3.5 h-3.5 shrink-0" />
         <span className="text-xs font-medium">
           Visitor <span className="font-bold text-foreground">#{displayCount.toLocaleString()}</span>

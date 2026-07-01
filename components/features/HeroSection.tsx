@@ -1,59 +1,70 @@
-"use client";
-
 import Image from "next/image";
-import { MdVerified } from "react-icons/md";
+import { FileDown } from "lucide-react";
 import { Container } from "@/components/ui";
+import { CopyMailButton } from "@/components/common/CopyMailButton";
 import { TECH_STACK } from "@/constants";
-import Img_Shreyansh_Light from "../../public/light.svg";
-import Img_Shreyansh_Dark from "../../public/dark.svg";
+import Img_Shreyansh_Light from "../../public/light.png";
+import Img_Shreyansh_Dark from "../../public/dark.png";
 
 export function HeroSection() {
   return (
     <section className="flex items-center justify-center relative py-10">
       <Container>
         {/* ── Profile Card ── */}
-        <div className="mb-8 w-full overflow-hidden border border-foreground/10 bg-foreground/5 dark:bg-white/5">
+        <div className="mb-8 w-full overflow-hidden rounded-xl border border-foreground/10 bg-foreground/5 dark:bg-white/5">
           <div className="flex flex-col md:flex-row items-stretch">
             {/* Avatar */}
-            <div className="flex items-center justify-center p-6 md:p-8 shrink-0">
-              <div className="w-24 h-24 md:w-28 md:h-28 lg:w-32 lg:h-32 rounded-full overflow-hidden border border-foreground/10 shadow-xl">
+            <div className="flex flex-col items-center justify-center gap-2.5 p-5 md:p-6 shrink-0">
+              <div className="w-20 h-20 md:w-24 md:h-24 lg:w-28 lg:h-28 overflow-hidden rounded-xl border border-foreground/10 shadow-xl">
                 <Image
                   src={Img_Shreyansh_Light}
                   alt="Shreyansh Singh"
                   width={128}
                   height={128}
                   priority
-                  className="w-full h-full rounded-full object-cover dark:hidden"
+                  className="w-full h-full object-cover dark:hidden"
                 />
                 <Image
                   src={Img_Shreyansh_Dark}
                   alt="Shreyansh Singh"
                   width={128}
                   height={128}
-                  className="hidden w-full h-full rounded-full object-cover dark:block opacity-70"
+                  className="hidden w-full h-full object-cover dark:block opacity-70"
                 />
+              </div>
+              {/* Availability */}
+              <div className="flex flex-col items-center text-center">
+                <div className="flex items-center gap-1.5">
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full bg-emerald-400 opacity-75" />
+                    <span className="relative inline-flex h-2 w-2 bg-emerald-500" />
+                  </span>
+                  <span className="text-sm font-medium text-foreground/50">Available for</span>
+                </div>
+                <span
+                  className="text-xl text-foreground/50"
+                  style={{ fontFamily: "var(--font-dancing)", fontWeight: 600, lineHeight: 1, marginTop: "-4px" }}
+                >
+                  opportunities
+                </span>
               </div>
             </div>
 
             {/* Separators */}
-            <div className="md:hidden h-px bg-foreground/10 mx-6" />
-            <div className="hidden md:block w-px bg-foreground/10 my-6 shrink-0" />
+            <div className="md:hidden h-px bg-foreground/10 mx-5" />
+            <div className="hidden md:block w-px bg-foreground/10 my-5 shrink-0" />
 
             {/* Info */}
-            <div className="flex flex-col justify-center flex-1 p-6 md:p-8">
+            <div className="flex flex-col justify-center flex-1 p-5 md:p-6">
               {/* Name */}
               <div className="flex items-center gap-2">
                 <span className="text-xl md:text-2xl font-bold tracking-tight text-foreground">
                   Shreyansh Singh
                 </span>
-                <MdVerified
-                  className="w-5 h-5 text-blue-500 shrink-0"
-                  title="Verified"
-                />
               </div>
 
               {/* Role */}
-              <div className="flex items-center gap-2 mt-1.5">
+              <div className="flex items-center gap-2 mt-1">
                 <span className="text-sm font-medium text-foreground/60">
                   Software Engineer
                 </span>
@@ -63,10 +74,10 @@ export function HeroSection() {
                 </span>
               </div>
 
-              <div className="border-t border-foreground/10 my-4" />
+              <div className="border-t border-foreground/10 my-3" />
 
               {/* Tagline */}
-              <p className="text-sm md:text-base text-foreground/60 leading-relaxed">
+              <p className="text-sm text-foreground/60 leading-relaxed">
                 <span className="text-foreground/40 font-mono mr-2">&gt;</span>
                 I build things that are{" "}
                 <span className="text-foreground font-semibold">
@@ -74,15 +85,18 @@ export function HeroSection() {
                 </span>
               </p>
 
-              {/* Availability */}
-              <div className="mt-3 inline-flex items-center gap-1.5">
-                <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-                </span>
-                <span className="text-xs text-foreground/60">
-                  Available for opportunities
-                </span>
+              {/* Actions */}
+              <div className="mt-4 flex flex-wrap items-center gap-2.5">
+                <a
+                  href="https://drive.google.com/file/d/1W0Drgi5gVvIKbDuRpOc0pAqm3_ES2lff/view?usp=sharing"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium border border-foreground/20 bg-foreground/5 hover:bg-foreground/10 text-foreground/70 hover:text-foreground transition-colors"
+                >
+                  <FileDown className="w-4 h-4" />
+                  Resume / CV
+                </a>
+                <CopyMailButton email="shreyansh.workid@gmail.com" />
               </div>
             </div>
           </div>
@@ -111,7 +125,7 @@ export function HeroSection() {
           <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-foreground mb-8">
             Tech Stack
           </h2>
-          <div className="flex flex-wrap justify-center gap-5 md:gap-6 p-6 border border-foreground/10 bg-foreground/5 dark:bg-white/5">
+          <div className="flex flex-wrap justify-center gap-5 md:gap-6 p-6 rounded-xl border border-foreground/10 bg-foreground/5 dark:bg-white/5">
             {TECH_STACK.map((tech) => (
               <span
                 key={tech.name}

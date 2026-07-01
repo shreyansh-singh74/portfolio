@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Poppins, Dancing_Script } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/common/Navbar";
 import { Footer } from "@/components/common/Footer";
-import { Poppins } from "next/font/google";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { LenisProvider } from "@/components/theme/LenisProvider";
 
@@ -22,6 +21,12 @@ const geistMono = Geist_Mono({
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin", "devanagari"],
+  weight: ["600", "700"],
+});
+
+const dancingScript = Dancing_Script({
+  variable: "--font-dancing",
+  subsets: ["latin"],
   weight: ["600", "700"],
 });
 
@@ -53,7 +58,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${poppins.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${poppins.variable} ${dancingScript.variable} antialiased`}
       >
         <LenisProvider>
           <ThemeProvider

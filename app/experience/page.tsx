@@ -1,5 +1,3 @@
-"use client";
-
 import { cn } from "@/lib/utils";
 import { dancing } from "@/fonts";
 import { ExperienceSection } from "@/components/features/ExperienceSection";

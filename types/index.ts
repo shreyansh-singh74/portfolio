@@ -50,12 +50,3 @@ export type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
   size?: "sm" | "md" | "lg";
   isLoading?: boolean;
 };
-
-export type CardProps = React.HTMLAttributes<HTMLDivElement> & {
-  variant?: "default" | "hover" | "interactive";
-};
-
-export type BadgeProps = React.HTMLAttributes<HTMLSpanElement> & {
-  variant?: "default" | "success" | "warning" | "error";
-  size?: "sm" | "md";
-};
