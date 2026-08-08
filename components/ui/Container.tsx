@@ -8,9 +8,9 @@ interface ContainerProps extends React.HTMLAttributes<HTMLDivElement> {
 export const Container = React.forwardRef<HTMLDivElement, ContainerProps>(
   ({ className, size = "md", ...props }, ref) => {
     const sizes = {
-      sm: "max-w-[640px]",
-      md: "max-w-[832px]",
-      lg: "max-w-5xl",
+      sm: "max-w-[62ch]",
+      md: "max-w-[70ch]",
+      lg: "max-w-[78ch]",
       full: "max-w-full",
     };
 
@@ -18,7 +18,7 @@ export const Container = React.forwardRef<HTMLDivElement, ContainerProps>(
       <div
         ref={ref}
         className={cn(
-          "w-full mx-auto px-4 sm:px-6 lg:px-8",
+          "w-full mx-auto px-5 sm:px-6",
           sizes[size],
           className
         )}

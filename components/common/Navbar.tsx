@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ThemeToggle } from "../theme/ThemeToggle";
 import { Container } from "@/components/ui";
 import { NAV_LINKS } from "@/constants";
 
@@ -10,12 +9,12 @@ export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm border-b border-foreground/10">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 border-b border-border">
       <Container>
         <div className="flex justify-between items-center h-16">
           <Link
             href="/"
-            className="text-xl font-bold text-foreground hover:opacity-80 transition-opacity"
+            className="font-poppins text-[clamp(1.05rem,0.95rem+0.5vw,1.35rem)] font-bold text-accent-primary hover:text-accent-secondary transition-colors"
           >
             श्रेयांश
           </Link>
@@ -25,48 +24,32 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-foreground/80 hover:text-foreground transition-colors font-medium"
+                className="font-ui text-sm text-muted hover:text-accent-primary transition-colors"
               >
                 {link.label}
               </Link>
             ))}
-            <ThemeToggle />
           </div>
 
-          <div className="md:hidden flex items-center gap-3">
-            <ThemeToggle />
+          <div className="md:hidden">
             <button
-              className="md:hidden text-foreground focus:outline-none"
+              className="font-ui text-sm text-muted hover:text-accent-primary transition-colors"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-label="Toggle menu"
             >
-              <svg
-                className="h-6 w-6"
-                fill="none"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth="2"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                {isMenuOpen ? (
-                  <path d="M6 18L18 6M6 6l12 12" />
-                ) : (
-                  <path d="M4 6h16M4 12h16M4 18h16" />
-                )}
-              </svg>
+              {isMenuOpen ? "Close" : "Menu"}
             </button>
           </div>
         </div>
 
         {isMenuOpen && (
-          <div className="md:hidden py-4 border-t border-foreground/10">
+          <div className="md:hidden py-4 border-t border-border">
             <div className="flex flex-col space-y-4">
               {NAV_LINKS.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="text-foreground/80 hover:text-foreground transition-colors font-medium"
+                  className="font-ui text-sm text-muted hover:text-accent-primary transition-colors"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   {link.label}

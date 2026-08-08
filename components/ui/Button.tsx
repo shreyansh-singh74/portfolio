@@ -8,17 +8,17 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     ref
   ) => {
     const baseStyles =
-      "inline-flex items-center justify-center font-medium rounded-xl transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed";
+      "inline-flex items-center justify-center font-ui font-medium transition-colors duration-200 focus-visible:outline-none disabled:opacity-50 disabled:cursor-not-allowed";
 
     const variants = {
       primary:
-        "bg-foreground/10 hover:bg-foreground/20 border border-foreground/20 hover:border-foreground/30 text-foreground",
+        "border border-border bg-tag text-foreground hover:border-accent-primary hover:text-accent-primary",
       secondary:
-        "bg-foreground/5 hover:bg-foreground/10 border border-foreground/10 hover:border-foreground/20 text-foreground/80",
+        "border border-border bg-background text-muted hover:text-foreground hover:border-accent-secondary",
       ghost:
-        "hover:bg-foreground/10 text-foreground/80 hover:text-foreground",
+        "text-muted hover:text-accent-primary",
       outline:
-        "border border-foreground/20 hover:border-foreground/30 text-foreground hover:bg-foreground/5",
+        "border border-border text-foreground hover:border-accent-primary hover:text-accent-primary",
     };
 
     const sizes = {

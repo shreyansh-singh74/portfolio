@@ -1,6 +1,5 @@
 "use client";
 
-import { Footprints, User, Users } from "lucide-react";
 import { useEffect, useState } from "react";
 
 interface VisitorCountProps {
@@ -57,13 +56,13 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
 
   if (loading) {
     return variant === "badge" ? (
-      <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-foreground/10">
-        <Users className="w-3.5 h-3.5 text-foreground/50 animate-pulse" />
-        <span className="text-xs text-foreground/50">...</span>
+      <div className="font-ui inline-flex items-center gap-2 rounded-full bg-tag px-3 py-1 text-xs text-muted">
+        <span aria-hidden>◌</span>
+        <span>...</span>
       </div>
     ) : (
-      <div className="flex items-center gap-2 text-foreground/60">
-        <Users className="w-4 h-4 animate-pulse" />
+      <div className="font-ui flex items-center gap-2 text-muted">
+        <span aria-hidden>◌</span>
         <span className="text-sm font-medium">...</span>
       </div>
     );
@@ -71,18 +70,18 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
 
   if (variant === "badge") {
     return (
-      <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-foreground/10 text-foreground/70">
-        <Footprints className="w-3.5 h-3.5 shrink-0" />
+      <div className="font-ui inline-flex items-center gap-2 rounded-full bg-tag px-3 py-1 text-xs text-muted">
+        <span aria-hidden>◌</span>
         <span className="text-xs font-medium">
-          Visitor <span className="font-bold text-foreground">#{displayCount.toLocaleString()}</span>
+          Visitor <span className="font-semibold text-foreground">#{displayCount.toLocaleString()}</span>
         </span>
       </div>
     );
   }
 
   return (
-    <div className="flex items-center gap-2 text-foreground/70">
-      <User className="w-4 h-4" />
+    <div className="font-ui flex items-center gap-2 text-muted">
+      <span aria-hidden>◌</span>
       <span className="text-sm font-medium">
         {displayCount.toLocaleString()} visitors
       </span>

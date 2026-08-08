@@ -1,56 +1,55 @@
+"use client";
+
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { useState } from "react";
 import { Container } from "@/components/ui";
 import { featuredProjects } from "@/lib";
+import { ProjectSidebar } from "./ProjectSidebar";
+import type { Project } from "@/types";
 
-/**
- * Compact featured-project cards for the home page.
- * Quiet, monochrome: title, one-line description, mono tech tags, a link out.
- */
 export function FeaturedProjects() {
-  return (
-    <section className="py-8">
-      <Container>
-        <div className="flex items-baseline justify-between mb-8">
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-foreground">
-            Projects
-          </h2>
-          <Link
-            href="/projects"
-            className="inline-flex items-center gap-1 text-sm font-medium text-foreground/60 hover:text-foreground transition-colors"
-          >
-            View all
-            <ArrowRight className="w-4 h-4" aria-hidden />
-          </Link>
-        </div>
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {featuredProjects.map((project) => (
+  return (
+    <>
+      <section className="py-8">
+        <Container>
+          <div className="mb-6 flex items-baseline justify-between">
+            <h2 className="text-[clamp(1.75rem,1.35rem+2vw,3rem)] text-foreground">
+              Projects
+            </h2>
             <Link
-              key={project.id}
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group flex flex-col rounded-xl border border-foreground/10 bg-foreground/5 p-5 transition-colors hover:bg-foreground/10"
+              href="/projects"
+              className="font-ui text-sm font-medium text-accent-primary transition-colors hover:text-accent-secondary"
             >
-              <h3 className="font-semibold text-foreground">{project.title}</h3>
-              <p className="mt-2 text-sm text-foreground/60 leading-relaxed flex-1">
-                {project.description}
-              </p>
-              <div className="mt-4 flex flex-wrap gap-1.5">
-                {project.technologies.slice(0, 3).map((tech) => (
-                  <span
-                    key={tech}
-                    className="text-[11px] font-mono uppercase tracking-wider text-foreground/50"
-                  >
-                    {tech}
-                  </span>
-                ))}
-              </div>
+              View all →
             </Link>
-          ))}
-        </div>
-      </Container>
-    </section>
+          </div>
+
+          <div className="border-b border-border">
+            {featuredProjects.map((project) => (
+              <button
+                key={project.id}
+                onClick={() => setSelectedProject(project)}
+                className="group w-full border-t border-border py-5 text-left transition-colors hover:text-accent-primary"
+              >
+                <p className="font-ui mb-2 text-xs text-accent-secondary">✦ Featured project</p>
+                <h3 className="text-[clamp(1.15rem,1.02rem+0.7vw,1.55rem)] text-foreground transition-colors group-hover:text-accent-primary">
+                  {project.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted">
+                  {project.description}
+                </p>
+              </button>
+            ))}
+          </div>
+        </Container>
+      </section>
+
+      <ProjectSidebar
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
+    </>
   );
 }

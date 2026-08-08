@@ -4,11 +4,11 @@ import { SITE_NAME } from "@/constants";
 
 export function Footer() {
   return (
-    <footer className="border-t border-foreground/10 bg-background/50">
+    <footer className="border-t border-border bg-background">
       <Container>
-        <div className="flex flex-col items-center gap-6 py-8">
+        <div className="flex flex-col items-start gap-4 py-8">
           <VisitorCount variant="badge" />
-          <p className="text-sm text-foreground/50">
+          <p className="font-ui text-sm text-muted">
             © {new Date().getFullYear()} {SITE_NAME}
           </p>
         </div>

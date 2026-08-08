@@ -5,18 +5,18 @@ export default function NotFound() {
   return (
     <Container>
       <div className="flex flex-col items-center justify-center py-32 text-center">
-        <p className="text-xs font-mono uppercase tracking-wider text-foreground/50 mb-3">
+        <p className="font-ui mb-3 text-xs uppercase tracking-[0.12em] text-muted">
           404
         </p>
-        <h1 className="text-2xl md:text-3xl font-semibold tracking-tight text-foreground">
+        <h1 className="text-[clamp(1.75rem,1.35rem+2vw,3rem)] text-foreground">
           Page not found
         </h1>
-        <p className="mt-3 text-sm text-foreground/60">
+        <p className="mt-3 text-sm text-muted">
           The page you&apos;re looking for doesn&apos;t exist.
         </p>
         <Link
           href="/"
-          className="mt-8 inline-flex items-center bg-foreground text-background font-semibold px-5 py-2.5 rounded-full text-sm transition-opacity hover:opacity-85"
+          className="font-ui mt-8 inline-flex items-center border-b border-accent-primary text-sm font-semibold text-accent-primary transition-colors hover:border-accent-secondary hover:text-accent-secondary"
         >
           Back home
         </Link>

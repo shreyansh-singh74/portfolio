@@ -1,6 +1,6 @@
-import { Dancing_Script } from "next/font/google";
+import { Fraunces } from "next/font/google";
 
-export const dancing = Dancing_Script({
+export const editorial = Fraunces({
   subsets: ["latin"],
-  weight: ["400", "500"],
+  weight: ["500", "600"],
 });

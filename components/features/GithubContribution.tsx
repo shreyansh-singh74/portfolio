@@ -10,16 +10,16 @@ export function GithubContribution() {
 
   const lightTheme = useMemo(
     () => ({
-      light: ["#ebf0f7", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
-      dark: ["#ebf0f7", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
+      light: ["#F0EDE4", "#D9D1BE", "#BE7355", "#6F7654", "#3F5D44"],
+      dark: ["#F0EDE4", "#D9D1BE", "#BE7355", "#6F7654", "#3F5D44"],
     }),
     []
   );
 
   const darkTheme = useMemo(
     () => ({
-      light: ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
-      dark: ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
+      light: ["#F0EDE4", "#D9D1BE", "#BE7355", "#6F7654", "#3F5D44"],
+      dark: ["#F0EDE4", "#D9D1BE", "#BE7355", "#6F7654", "#3F5D44"],
     }),
     []
   );
@@ -27,11 +27,11 @@ export function GithubContribution() {
   return (
     <section className="py-8">
       <Container>
-        <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-left text-foreground mb-8">
+        <h2 className="mb-6 text-left text-[clamp(1.75rem,1.35rem+2vw,3rem)] text-foreground">
           GitHub Contribution
         </h2>
 
-        <div className="rounded-xl border border-foreground/10 bg-foreground/5 p-3">
+        <div className="border-y border-border py-4">
           <div className="overflow-x-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
             <GitHubCalendar
               username="shreyansh-singh74"
@@ -45,7 +45,7 @@ export function GithubContribution() {
             />
           </div>
         </div>
-        <p className="mt-3 text-xs text-foreground/50">
+        <p className="font-ui mt-3 text-xs text-muted">
           Recent activity over the last 12 months
         </p>
       </Container>
