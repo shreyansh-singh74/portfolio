@@ -4,12 +4,13 @@ import Link from "next/link";
 import { useState } from "react";
 import { Container } from "@/components/ui";
 import { NAV_LINKS } from "@/constants";
+import { ThemeToggle } from "@/components/theme/ThemeToggle";
 
 export default function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 border-b border-border">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 border-b border-border backdrop-blur-sm">
       <Container>
         <div className="flex justify-between items-center h-16">
           <Link
@@ -29,11 +30,13 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+            <ThemeToggle />
           </div>
 
-          <div className="md:hidden">
+          <div className="flex items-center space-x-3 md:hidden">
+            <ThemeToggle />
             <button
-              className="font-ui text-sm text-muted hover:text-accent-primary transition-colors"
+              className="font-ui text-sm text-muted hover:text-accent-primary transition-colors p-2"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               aria-label="Toggle menu"
             >
@@ -62,3 +65,4 @@ export default function Navbar() {
     </nav>
   );
 }
+

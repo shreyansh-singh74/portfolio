@@ -3,6 +3,7 @@ import { Container } from "@/components/ui";
 import { CopyMailButton } from "@/components/common/CopyMailButton";
 import { TECH_STACK } from "@/constants";
 import Img_Shreyansh_Light from "../../public/light.png";
+import Img_Shreyansh_Dark from "../../public/dark.png";
 
 export function HeroSection() {
   return (
@@ -17,9 +18,18 @@ export function HeroSection() {
                 width={128}
                 height={128}
                 priority
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover dark:hidden"
+              />
+              <Image
+                src={Img_Shreyansh_Dark}
+                alt="Shreyansh Singh"
+                width={128}
+                height={128}
+                priority
+                className="hidden h-full w-full object-cover dark:block"
               />
             </div>
+
             <div>
               <p className="font-ui text-sm text-muted">
                 ● Available for opportunities
@@ -30,7 +40,7 @@ export function HeroSection() {
             </div>
           </div>
 
-          <h1 className="text-[clamp(3rem,12vw,6.75rem)] leading-[0.95] text-foreground">
+          <h1 className="text-7xl leading-[0.95] text-foreground">
             Shreyansh Singh
           </h1>
 

@@ -10,6 +10,17 @@ body {
   min-height: 100%;
 }
 
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* Scoped to AnimatedThemeToggler — the toggler sets the data-attribute and the variable only during a theme toggle. */
+html[data-magicui-theme-vt="active"]::view-transition-group(root) {
+  animation-duration: var(--magicui-theme-toggle-vt-duration);
+}
+
 @custom-variant dark (&:where(.dark, .dark *));
 :root {
   --background: #FAF9F6;
@@ -22,14 +33,15 @@ body {
 }
 
 :root.dark {
-  --background: #FAF9F6;
-  --foreground: #211F1D;
-  --muted: #6B6963;
-  --accent-primary: #3F5D44;
-  --accent-secondary: #BE7355;
-  --border: #E5E2DA;
-  --tag-bg: #F0EDE4;
+  --background: #111412;
+  --foreground: #F4F3EF;
+  --muted: #9BA39B;
+  --accent-primary: #6DB37E;
+  --accent-secondary: #E08A68;
+  --border: #232B25;
+  --tag-bg: #1A211C;
 }
+
 
 @theme inline {
   --color-background: var(--background);

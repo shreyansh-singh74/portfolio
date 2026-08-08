@@ -18,11 +18,12 @@ export function GithubContribution() {
 
   const darkTheme = useMemo(
     () => ({
-      light: ["#F0EDE4", "#D9D1BE", "#BE7355", "#6F7654", "#3F5D44"],
-      dark: ["#F0EDE4", "#D9D1BE", "#BE7355", "#6F7654", "#3F5D44"],
+      light: ["#1A211C", "#243528", "#33543B", "#4A7853", "#6DB37E"],
+      dark: ["#1A211C", "#243528", "#33543B", "#4A7853", "#6DB37E"],
     }),
     []
   );
+
 
   return (
     <section className="py-8">

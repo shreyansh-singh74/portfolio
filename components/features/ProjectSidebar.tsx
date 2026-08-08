@@ -34,7 +34,7 @@ export function ProjectSidebar({ project, onClose }: ProjectSidebarProps) {
   return (
     <div className="fixed inset-0 z-[100] flex">
       <div
-        className="absolute inset-0 bg-foreground/20"
+        className="absolute inset-0 bg-black/40 backdrop-blur-xs"
         onClick={onClose}
       />
 
