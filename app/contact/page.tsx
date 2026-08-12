@@ -1,38 +1,6 @@
+import Image from "next/image";
 import { Container } from "@/components/ui";
-
-interface SocialLink {
-  name: string;
-  username: string;
-  url: string;
-  marker: string;
-}
-
-const SOCIAL_LINKS: SocialLink[] = [
-  {
-    name: "GitHub",
-    username: "shreyansh-singh74",
-    url: "https://github.com/shreyansh-singh74",
-    marker: "⌘",
-  },
-  {
-    name: "LeetCode",
-    username: "sriyanshdon2005",
-    url: "https://leetcode.com/u/sriyanshdon2005/",
-    marker: "◒",
-  },
-  {
-    name: "LinkedIn",
-    username: "shreyansh-singh-74",
-    url: "https://linkedin.com/in/shreyansh-singh-74",
-    marker: "§",
-  },
-  {
-    name: "X (Formerly Twitter)",
-    username: "@ShreyanshWorks",
-    url: "https://x.com/ShreyanshWorks",
-    marker: "✎",
-  },
-];
+import { SOCIAL_LINKS } from "@/constants";
 
 export default function ContactPage() {
   return (
@@ -57,8 +25,16 @@ export default function ContactPage() {
               className="group flex items-center justify-between gap-5 border-t border-border py-5 transition-colors hover:text-accent-primary"
             >
               <div className="flex items-center gap-4">
-                <span className="font-ui text-sm text-accent-secondary" aria-hidden>
-                  {link.marker}
+                <span className="w-10 h-10 shrink-0" aria-hidden>
+                  {link.marker && (
+                    <Image
+                      src={link.marker}
+                      alt=""
+                      width={40}
+                      height={40}
+                      className="h-full w-full object-contain"
+                    />
+                  )}
                 </span>
                 <div>
                   <h3 className="text-[clamp(1.1rem,1rem+0.45vw,1.35rem)] text-foreground group-hover:text-accent-primary">

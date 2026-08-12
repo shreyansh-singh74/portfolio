@@ -102,6 +102,17 @@ export function ProjectSidebar({ project, onClose }: ProjectSidebarProps) {
                 Live Demo
               </Link>
             )}
+
+            {project.link && (
+              <Link
+                href={project.link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-ui border-b border-accent-secondary text-sm font-medium text-accent-secondary transition-colors hover:border-accent-primary hover:text-accent-primary"
+              >
+                {project.link.label}
+              </Link>
+            )}
           </div>
         </div>
       </div>

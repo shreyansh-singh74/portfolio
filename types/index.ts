@@ -26,6 +26,7 @@ export type Project = {
   technologies: string[];
   githubUrl: string;
   liveUrl?: string;
+  link?: { label: string; url: string };
   featured?: boolean;
 };
 
@@ -42,6 +43,7 @@ export type SocialLink = {
   url: string;
   icon?: React.ComponentType<{ className?: string }>;
   image?: string;
+  marker?: string;
 };
 
 // Component Props Types

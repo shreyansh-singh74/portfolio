@@ -1,6 +1,6 @@
 import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
-import { SiLeetcode } from "react-icons/si";
-import type { NavLink, SocialLink } from "@/types";
+import { SiLeetcode, SiMysql, SiPostgresql, SiMongodb, SiGithubactions } from "react-icons/si";
+import type { NavLink, SocialLink, TechItem } from "@/types";
 
 // Navigation
 export const NAV_LINKS: readonly NavLink[] = [
@@ -10,10 +10,11 @@ export const NAV_LINKS: readonly NavLink[] = [
 ];
 
 // Tech Stack
-export const TECH_STACK = [
+export const TECH_STACK: readonly TechItem[] = [
   { name: "C++", image: "/languages/c++.svg" },
   { name: "Python", image: "/languages/python.svg" },
   { name: "TypeScript", image: "/languages/typescript.svg" },
+  { name: "SQL" },
   { name: "React", image: "/languages/react.svg" },
   { name: "Next.js", image: "/languages/NextJs.svg" },
   { name: "Tailwind", image: "/languages/tailwind.svg" },
@@ -21,11 +22,15 @@ export const TECH_STACK = [
   { name: "Express", image: "/languages/express.svg" },
   { name: "Django", image: "/languages/django.svg" },
   { name: "FastAPI", image: "/languages/fastapi.svg" },
+  { name: "PostgreSQL", icon: SiPostgresql },
+  { name: "MySQL", icon: SiMysql },
+  { name: "MongoDB", icon: SiMongodb },
+  { name: "Redis", image: "/tools/redis.svg" },
   { name: "Docker", image: "/languages/docker.svg" },
   { name: "Git", image: "/tools/git.svg" },
   { name: "GitHub", image: "/tools/github.svg" },
+  { name: "GitHub Actions", icon: SiGithubactions },
   { name: "Postman", image: "/tools/postman.svg" },
-  { name: "Redis", image: "/tools/redis.svg" },
   { name: "Linux", image: "/tools/linux.svg" },
 ] as const;
 
@@ -35,24 +40,28 @@ export const SOCIAL_LINKS: SocialLink[] = [
     name: "GitHub",
     username: "shreyansh-singh74",
     image: "/tools/github.svg",
+    marker: "/github.svg",
     url: "https://github.com/shreyansh-singh74",
   },
   {
     name: "LeetCode",
     username: "sriyanshdon2005",
     icon: SiLeetcode,
+    marker: "/leetcode.svg",
     url: "https://leetcode.com/u/sriyanshdon2005/",
   },
   {
     name: "LinkedIn",
-    username: "shreyansh-singh-74",
+    username: "shreyansh-singh74",
     icon: FaLinkedin,
-    url: "https://linkedin.com/in/shreyansh-singh-74",
+    marker: "/linkedin.svg",
+    url: "https://linkedin.com/in/shreyansh-singh74",
   },
   {
     name: "X (Formerly Twitter)",
     username: "@ShreyanshWorks",
     icon: FaXTwitter,
+    marker: "/twitter.svg",
     url: "https://x.com/ShreyanshWorks",
   },
 ];

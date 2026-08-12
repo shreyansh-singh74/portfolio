@@ -45,11 +45,11 @@ export const metadata: Metadata = {
     template: "%s — Shreyansh Singh",
   },
   description:
-    "Software engineer building fast, correct backend systems and AI-powered products in C++, Python, and TypeScript.",
+    "Software engineer building fast, correct backend systems and AI-powered products in C++, Python, and TypeScript — from high-throughput booking APIs to real-time AI voice coaching.",
   openGraph: {
     title: "Shreyansh Singh",
     description:
-      "Software engineer building fast, correct backend systems and AI-powered products.",
+      "Software engineer building fast, correct backend systems and AI-powered products in C++, Python, and TypeScript.",
     url: SITE_URL,
     siteName: "Shreyansh Singh",
     type: "website",

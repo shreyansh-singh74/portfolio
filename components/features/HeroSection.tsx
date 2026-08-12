@@ -60,10 +60,6 @@ export function HeroSection() {
               <span className="font-ui text-accent-secondary">TypeScript</span>{" "}
               — whatever the job needs.
             </p>
-            <p className="text-[clamp(1rem,0.96rem+0.25vw,1.15rem)] leading-[1.7] text-muted">
-              I care about systems that are fast for real reasons, not just
-              because the benchmark looked good.
-            </p>
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-5">
@@ -98,6 +94,9 @@ export function HeroSection() {
                     height={14}
                     className="h-3.5 w-3.5 object-contain"
                   />
+                )}
+                {tech.icon && (
+                  <tech.icon className="h-3.5 w-3.5 shrink-0" aria-hidden />
                 )}
                 {tech.name}
               </span>

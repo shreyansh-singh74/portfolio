@@ -5,22 +5,28 @@ export const projects: Project[] = [
     id: "1",
     title: "TalkFlow",
     description:
-      "A real-time team communication platform featuring messaging, voice/video calling, workspace collaboration, and modern authentication.",
+      "An AI pronunciation and speaking coach with a real-time voice pipeline: audio streams over WebSockets from Next.js 15 to a FastAPI backend with sub-second round-trip latency, phoneme-level scoring via Wav2Vec2 ASR aligned with CMUDict, conversational tutoring through OpenRouter LLMs, and spoken feedback via Google Cloud TTS.",
     technologies: [
-      "Next.js",
+      "Next.js 15",
       "TypeScript",
-      "Node.js",
+      "FastAPI",
+      "Python",
+      "WebSockets",
+      "Wav2Vec2",
+      "OpenRouter LLM",
+      "Google TTS",
       "PostgreSQL",
-      "Prisma",
-      "LiveKit",
-      "Clerk",
-      "Tailwind CSS",
+      "Drizzle ORM",
+      "Better Auth",
+      "TanStack Query",
+      "AWS",
     ],
     githubUrl: "https://github.com/shreyansh-singh74/TalkFlow",
     liveUrl: "",
     image:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&h=800&fit=crop",
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&h=800&fit=crop",
     bgColor: "from-blue-500/20 to-cyan-500/20",
+    featured: true,
   },
   {
     id: "2",
@@ -44,24 +50,44 @@ export const projects: Project[] = [
   },
   {
     id: "3",
-    title: "PocketVault",
+    title: "Obsin",
     description:
-      "A local-first web client for browsing Obsidian vaults directly from GitHub with offline support, fast search, and wiki-link navigation.",
+      "An offline-first web client for Obsidian vaults stored on GitHub. Syncs via IndexedDB (Dexie) with SHA-diffing against the Git Trees API, renders full markdown (wiki-links, callouts, backlinks, frontmatter) with react-markdown, and searches the entire vault instantly client-side with FlexSearch — zero backend calls after first sync.",
     technologies: [
       "Next.js",
       "TypeScript",
-      "IndexedDB",
+      "IndexedDB (Dexie)",
       "GitHub API",
+      "Cloudflare Workers",
+      "FlexSearch",
+      "react-markdown",
       "Tailwind CSS",
     ],
-    githubUrl: "https://github.com/shreyansh-singh74/PocketVault",
+    githubUrl: "https://github.com/shreyansh-singh74/Obsin",
     liveUrl: "",
     image:
       "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1200&h=800&fit=crop",
     bgColor: "from-slate-500/20 to-indigo-500/20",
+    featured: true,
   },
   {
     id: "4",
+    title: "FastCRUD",
+    description:
+      "Open-source contribution to the FastCRUD FastAPI package: implemented cursor-based pagination validation that enforces column type constraints before query execution, preventing runtime database errors. Added type-aware validation for Integer (INT16/32/64), datetime, and UUID cursor types using SQLAlchemy metadata — database-agnostic and merged into main.",
+    technologies: ["Python", "FastAPI", "SQLAlchemy", "Pydantic", "Open Source"],
+    githubUrl: "https://github.com/benavlabs/fastcrud",
+    link: {
+      label: "PR #309",
+      url: "https://github.com/benavlabs/fastcrud/pull/309",
+    },
+    image:
+      "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=800&fit=crop",
+    bgColor: "from-emerald-500/20 to-teal-500/20",
+    featured: true,
+  },
+  {
+    id: "5",
     title: "VeriHub",
     description:
       "A document verification platform built to securely validate and manage digital records with an intuitive user experience.",
@@ -73,7 +99,7 @@ export const projects: Project[] = [
     bgColor: "from-emerald-500/20 to-teal-500/20",
   },
   {
-    id: "5",
+    id: "6",
     title: "RAG Chat App",
     description:
       "An AI chatbot that answers questions from uploaded documents using Retrieval-Augmented Generation (RAG) with semantic search.",
@@ -93,7 +119,7 @@ export const projects: Project[] = [
     bgColor: "from-orange-500/20 to-red-500/20",
   },
   {
-    id: "6",
+    id: "7",
     title: "AlgoSensei",
     description:
       "An AI-powered coding assistant that evaluates programming solutions and provides personalized feedback for improvement.",
@@ -105,7 +131,7 @@ export const projects: Project[] = [
     bgColor: "from-yellow-500/20 to-orange-500/20",
   },
   {
-    id: "7",
+    id: "8",
     title: "VectorDB",
     description:
       "An educational deep-dive into vector databases, exploring semantic search, embeddings, and similarity search algorithms from scratch.",
@@ -123,4 +149,4 @@ export const projects: Project[] = [
   },
 ];
 
-export const featuredProjects = projects.slice(0, 3);
+export const featuredProjects = projects.filter((p) => p.featured);
