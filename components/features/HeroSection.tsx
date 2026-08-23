@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Container } from "@/components/ui";
 import { CopyMailButton } from "@/components/common/CopyMailButton";
 import { TECH_STACK } from "@/constants";
@@ -63,14 +64,12 @@ export function HeroSection() {
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-5">
-            <a
-              href="https://drive.google.com/drive/folders/1yFZ9HrCyAJSoN32gE1jtCAZ539wgYGRR?usp=sharing"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/resume"
               className="font-ui border-b border-accent-primary text-sm font-medium text-accent-primary transition-colors hover:border-accent-secondary hover:text-accent-secondary"
             >
               Resume / CV
-            </a>
+            </Link>
             <CopyMailButton email="shreyansh.workid@gmail.com" />
           </div>
         </div>

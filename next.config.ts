@@ -25,7 +25,10 @@ const nextConfig: NextConfig = {
       {
         source: "/:path*",
         headers: [
-          { key: "X-Frame-Options", value: "DENY" },
+          // SAMEORIGIN, not DENY: /resume embeds /resume.pdf in an iframe, and
+          // DENY blocks framing even from our own origin. Cross-origin framing
+          // (the clickjacking vector) is still refused.
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           {
@@ -41,7 +44,7 @@ const nextConfig: NextConfig = {
               "img-src 'self' data: https://images.unsplash.com",
               "font-src 'self' https://fonts.gstatic.com",
               "connect-src 'self' https://github-contributions-api.jogruber.de",
-              "frame-ancestors 'none'",
+              "frame-ancestors 'self'", // 'none' would block /resume framing its own PDF
               "base-uri 'self'",
               "form-action 'self'",
             ].join("; "),

@@ -15,6 +15,8 @@ export const experiences: ExperienceItem[] = [
     dates: "Jan 2026 - Jun 2026",
     location: "Hybrid (Mumbai, India)",
     technologies: [
+      { name: "Node.js", image: "/languages/nodejs.svg" },
+      { name: "Express", image: "/languages/express.svg" },
       { name: "MySQL", icon: SiMysql },
       { name: "Postman", image: "/tools/postman.svg" },
       { name: "Redis", image: "/tools/redis.svg" },
@@ -23,9 +25,10 @@ export const experiences: ExperienceItem[] = [
       { name: "Git", image: "/tools/git.svg" },
     ],
     contributions: [
-      "Designed and implemented 20+ RESTful APIs for a cinema booking platform serving 20,000+ users under concurrent load, following software engineering best practices.",
-      "Optimized MySQL query performance through table partitioning and indexing, reducing data fetch latency by 80% while improving scalability for real-time booking workloads.",
-      "Applied secure coding practices by auditing 40+ production APIs, implementing parameterized SQL queries, schema validation, and input sanitization to eliminate SQL injection and type validation vulnerabilities.",
+      "Built and shipped 20+ RESTful APIs on Node.js and Express for a cinema booking platform serving 20,000+ users under concurrent seat-selection load.",
+      "Cut data-fetch latency by 80% by partitioning and indexing high-volume MySQL tables, sustaining real-time seat-availability queries through peak booking windows.",
+      "Added a Redis caching layer for showtime and seat-map reads, cutting repeat database round-trips on the hottest endpoints.",
+      "Hardened 40+ production APIs in a security audit — parameterized SQL, schema validation and input sanitization — closing SQL injection and type-validation vulnerabilities.",
     ],
   },
   {
@@ -42,9 +45,9 @@ export const experiences: ExperienceItem[] = [
       { name: "MongoDB", icon: SiMongodb },
     ],
     contributions: [
-      "Built ValueCalc, an AI-powered sales automation platform that automated repetitive workflows and improved operational efficiency by 30%.",
-      "Designed scalable FastAPI microservices following modular software architecture principles, reducing request latency by 45%.",
-      "Integrated RAG pipelines and LLMs to generate strategic business insights, reducing manual content creation for sales teams.",
+      "Built ValueCalc, an AI sales-automation platform that replaced manual lead research and proposal drafting, cutting repetitive analyst workflow time by 30%.",
+      "Designed modular FastAPI microservices with async request handling, reducing request latency by 45%.",
+      "Built RAG pipelines over client and market data with LLM summarization, generating strategic account insights that replaced hand-written sales briefs.",
     ],
   },
   {

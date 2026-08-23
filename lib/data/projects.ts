@@ -5,7 +5,7 @@ export const projects: Project[] = [
     id: "1",
     title: "TalkFlow",
     description:
-      "An AI pronunciation and speaking coach with a real-time voice pipeline: audio streams over WebSockets from Next.js 15 to a FastAPI backend with sub-second round-trip latency, phoneme-level scoring via Wav2Vec2 ASR aligned with CMUDict, conversational tutoring through OpenRouter LLMs, and spoken feedback via Google Cloud TTS.",
+      "An AI pronunciation and speaking coach with a real-time voice pipeline: audio streams over WebSockets from Next.js 15 to a FastAPI backend with sub-second round-trip latency, phoneme-level scoring via Wav2Vec2 ASR aligned with CMUDict, conversational tutoring through OpenRouter LLMs, and spoken feedback via Google Cloud TTS. Better Auth handles GitHub and Google OAuth over Drizzle ORM and PostgreSQL (Neon); deployed on AWS.",
     technologies: [
       "Next.js 15",
       "TypeScript",
@@ -22,7 +22,7 @@ export const projects: Project[] = [
       "AWS",
     ],
     githubUrl: "https://github.com/shreyansh-singh74/TalkFlow",
-    liveUrl: "",
+    liveUrl: "https://talk-flow-black.vercel.app",
     image:
       "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&h=800&fit=crop",
     bgColor: "from-blue-500/20 to-cyan-500/20",
@@ -52,7 +52,7 @@ export const projects: Project[] = [
     id: "3",
     title: "Obsin",
     description:
-      "An offline-first web client for Obsidian vaults stored on GitHub. Syncs via IndexedDB (Dexie) with SHA-diffing against the Git Trees API, renders full markdown (wiki-links, callouts, backlinks, frontmatter) with react-markdown, and searches the entire vault instantly client-side with FlexSearch — zero backend calls after first sync.",
+      "An offline-first web client for Obsidian vaults stored on GitHub. A local-first sync engine on IndexedDB (Dexie) SHA-diffs against the Git Trees API to fetch only changed blobs, a Cloudflare Worker runs the GitHub OAuth flow so the client secret never touches the device, and react-markdown renders full markdown (wiki-links, callouts, backlinks, frontmatter) with FlexSearch searching the entire vault client-side — zero backend calls after first sync.",
     technologies: [
       "Next.js",
       "TypeScript",
@@ -64,7 +64,7 @@ export const projects: Project[] = [
       "Tailwind CSS",
     ],
     githubUrl: "https://github.com/shreyansh-singh74/Obsin",
-    liveUrl: "",
+    liveUrl: "https://obsin.vercel.app",
     image:
       "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=1200&h=800&fit=crop",
     bgColor: "from-slate-500/20 to-indigo-500/20",

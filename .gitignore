@@ -42,3 +42,11 @@ yarn-error.log*
 next-env.d.ts
 
 .pnpm-store/
+
+# latex build artifacts (resume/resume.pdf and public/resume.pdf are committed)
+resume/*.aux
+resume/*.log
+resume/*.out
+resume/*.fls
+resume/*.fdb_latexmk
+resume/*.synctex.gz
