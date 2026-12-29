@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect } from "react";
-import { Container } from "@/components/ui";
 
 export default function Error({
   error,
@@ -15,24 +14,23 @@ export default function Error({
   }, [error]);
 
   return (
-    <Container>
-      <div className="flex flex-col items-center justify-center py-32 text-center">
-        <p className="font-ui mb-3 text-xs uppercase tracking-[0.12em] text-muted">
-          Error
-        </p>
-        <h1 className="text-[clamp(1.75rem,1.35rem+2vw,3rem)] text-foreground">
-          Something went wrong
-        </h1>
-        <p className="mt-3 text-sm text-muted">
-          An unexpected error occurred. Try again.
-        </p>
-        <button
-          onClick={reset}
-          className="font-ui mt-8 inline-flex items-center border-b border-accent-primary text-sm font-semibold text-accent-primary transition-colors hover:border-accent-secondary hover:text-accent-secondary"
-        >
-          Try again
-        </button>
-      </div>
-    </Container>
+    <section className="flex flex-col items-center justify-center py-24 text-center sm:py-32">
+      <span className="mb-3 inline-flex items-center rounded-full bg-[#fff1e6] px-3 py-1 text-xs font-semibold text-[#784126]">
+        Unexpected error
+      </span>
+      <h1 className="font-display text-[clamp(28px,4vw,42px)] font-semibold tracking-[-0.035em] text-[#222]">
+        Something went wrong
+      </h1>
+      <p className="mt-2.5 max-w-[38ch] text-[15px] text-[#575757]">
+        An unexpected error occurred while rendering this page.
+      </p>
+      <button
+        type="button"
+        onClick={reset}
+        className="pressable mt-7 inline-flex min-h-[40px] items-center rounded-[11px] bg-[#222] px-4 py-2 text-[14px] font-semibold text-white hover:bg-[#383838]"
+      >
+        Try again
+      </button>
+    </section>
   );
 }

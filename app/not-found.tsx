@@ -1,26 +1,31 @@
 import Link from "next/link";
-import { Container } from "@/components/ui";
 
 export default function NotFound() {
   return (
-    <Container>
-      <div className="flex flex-col items-center justify-center py-32 text-center">
-        <p className="font-ui mb-3 text-xs uppercase tracking-[0.12em] text-muted">
-          404
-        </p>
-        <h1 className="text-[clamp(1.75rem,1.35rem+2vw,3rem)] text-foreground">
-          Page not found
-        </h1>
-        <p className="mt-3 text-sm text-muted">
-          The page you&apos;re looking for doesn&apos;t exist.
-        </p>
+    <section className="flex flex-col items-center justify-center py-24 text-center sm:py-32">
+      <span className="mb-3 inline-flex items-center rounded-full bg-[#ebf3ff] px-3 py-1 text-xs font-semibold text-[#234f99]">
+        404 · Not found
+      </span>
+      <h1 className="font-display text-[clamp(28px,4vw,42px)] font-semibold tracking-[-0.035em] text-[#222]">
+        Page not found
+      </h1>
+      <p className="mt-2.5 max-w-[38ch] text-[15px] text-[#575757]">
+        That route doesn&apos;t exist on this site. Head back home or browse the project archive.
+      </p>
+      <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
         <Link
           href="/"
-          className="font-ui mt-8 inline-flex items-center border-b border-accent-primary text-sm font-semibold text-accent-primary transition-colors hover:border-accent-secondary hover:text-accent-secondary"
+          className="pressable inline-flex min-h-[40px] items-center rounded-[11px] bg-[#222] px-4 py-2 text-[14px] font-semibold text-white hover:bg-[#383838]"
         >
           Back home
         </Link>
+        <Link
+          href="/projects"
+          className="pressable inline-flex min-h-[40px] items-center rounded-[11px] border border-[#e2e2e2] bg-white px-4 py-2 text-[14px] font-medium text-[#222] hover:bg-[#f2f2f3]"
+        >
+          All 12 projects
+        </Link>
       </div>
-    </Container>
+    </section>
   );
 }

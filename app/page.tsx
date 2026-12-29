@@ -1,15 +1,17 @@
-import { HeroSection } from "@/components/features/HeroSection";
-import { ExperienceSection } from "@/components/features/ExperienceSection";
-import { FeaturedProjects } from "@/components/features/FeaturedProjects";
-import { GithubContribution } from "@/components/features/GithubContribution";
+import { ContactPostcard } from "@/components/home/ContactPostcard";
+import { ExperienceTimeline } from "@/components/home/ExperienceTimeline";
+import { HeroIntro } from "@/components/home/HeroIntro";
+import { ProofLedger } from "@/components/home/ProofLedger";
+import { SpotlightWorkbench } from "@/components/home/SpotlightWorkbench";
 
 export default function Home() {
   return (
-    <div>
-      <HeroSection />
-      <ExperienceSection limit={2} showMoreButton />
-      <FeaturedProjects />
-      <GithubContribution />
+    <div className="space-y-14 pb-4 sm:space-y-18">
+      <HeroIntro />
+      <SpotlightWorkbench />
+      <ExperienceTimeline />
+      <ProofLedger />
+      <ContactPostcard />
     </div>
   );
 }

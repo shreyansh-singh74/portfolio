@@ -52,38 +52,39 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
     };
   }, []);
 
-  const displayCount = count ?? 0;
-
-  if (loading) {
-    return variant === "badge" ? (
-      <div className="font-ui inline-flex items-center gap-2 rounded-full bg-tag px-3 py-1 text-xs text-muted">
-        <span aria-hidden>◌</span>
-        <span>...</span>
-      </div>
-    ) : (
-      <div className="font-ui flex items-center gap-2 text-muted">
-        <span aria-hidden>◌</span>
-        <span className="text-sm font-medium">...</span>
-      </div>
-    );
-  }
+  const displayCount = typeof count === "number" && count > 0 ? count : 0;
 
   if (variant === "badge") {
     return (
-      <div className="font-ui inline-flex items-center gap-2 rounded-full bg-tag px-3 py-1 text-xs text-muted">
-        <span aria-hidden>◌</span>
-        <span className="text-xs font-medium">
-          Visitor <span className="font-semibold text-foreground">#{displayCount.toLocaleString()}</span>
-        </span>
+      <div className="inline-flex min-h-[30px] items-center gap-2 rounded-full border border-[#e2e2e2] bg-white px-3 py-1 text-[12.5px] leading-[1.2] font-medium tracking-[-0.01em] text-[#575757]">
+        <span
+          className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#2b9e86]"
+          aria-hidden="true"
+        />
+        {!loading && displayCount > 0 ? (
+          <span>
+            Visitor{" "}
+            <span className="font-semibold text-[#222222] tabular-nums">
+              #{displayCount.toLocaleString()}
+            </span>
+          </span>
+        ) : (
+          <span>Visitors · Live</span>
+        )}
       </div>
     );
   }
 
   return (
-    <div className="font-ui flex items-center gap-2 text-muted">
-      <span aria-hidden>◌</span>
-      <span className="text-sm font-medium">
-        {displayCount.toLocaleString()} visitors
+    <div className="inline-flex items-center gap-2 text-sm font-medium text-[#575757]">
+      <span
+        className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#2b9e86]"
+        aria-hidden="true"
+      />
+      <span>
+        {!loading && displayCount > 0
+          ? `${displayCount.toLocaleString()} visitors`
+          : "Visitors · Live"}
       </span>
     </div>
   );

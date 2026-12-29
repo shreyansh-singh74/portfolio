@@ -1,44 +1,96 @@
 import { FaLinkedin, FaXTwitter } from "react-icons/fa6";
-import { SiLeetcode, SiMysql, SiPostgresql, SiMongodb, SiGithubactions } from "react-icons/si";
-import type { NavLink, SocialLink, TechItem } from "@/types";
+import { SiLeetcode } from "react-icons/si";
+import type { FactRow, NavLink, SocialLink, StackGroup, TechItem } from "@/types";
 
-// Navigation
+export const SITE_NAME = "Shreyansh Singh";
+export const SITE_URL = "https://www.shreyanshh.me";
+export const CONTACT_EMAIL = "shreyansh.workid@gmail.com";
+export const LOCATION = "Mumbai, India";
+
 export const NAV_LINKS: readonly NavLink[] = [
   { href: "/experience", label: "Experience" },
   { href: "/projects", label: "Projects" },
+  { href: "/resume", label: "Resume" },
   { href: "/contact", label: "Contact" },
 ];
 
-// Tech Stack
-export const TECH_STACK: readonly TechItem[] = [
-  { name: "C++", image: "/languages/c++.svg" },
-  { name: "Python", image: "/languages/python.svg" },
-  { name: "TypeScript", image: "/languages/typescript.svg" },
-  { name: "SQL" },
-  { name: "React", image: "/languages/react.svg" },
-  { name: "Next.js", image: "/languages/NextJs.svg" },
-  { name: "Tailwind", image: "/languages/tailwind.svg" },
-  { name: "Node.js", image: "/languages/nodejs.svg" },
-  { name: "Express", image: "/languages/express.svg" },
-  { name: "WebSockets" },
-  { name: "Django", image: "/languages/django.svg" },
-  { name: "FastAPI", image: "/languages/fastapi.svg" },
-  { name: "SQLAlchemy" },
-  { name: "PostgreSQL", icon: SiPostgresql },
-  { name: "MySQL", icon: SiMysql },
-  { name: "MongoDB", icon: SiMongodb },
-  { name: "Redis", image: "/tools/redis.svg" },
-  { name: "AWS" },
-  { name: "Cloudflare Workers" },
-  { name: "Docker", image: "/languages/docker.svg" },
-  { name: "Git", image: "/tools/git.svg" },
-  { name: "GitHub", image: "/tools/github.svg" },
-  { name: "GitHub Actions", icon: SiGithubactions },
-  { name: "Postman", image: "/tools/postman.svg" },
-  { name: "Linux", image: "/tools/linux.svg" },
-] as const;
+export const STACK_GROUPS: readonly StackGroup[] = [
+  {
+    label: "Languages",
+    items: ["C++", "Python", "SQL", "JavaScript", "TypeScript", "HTML/CSS"],
+  },
+  {
+    label: "Frameworks & APIs",
+    items: [
+      "FastAPI",
+      "Node.js",
+      "Express.js",
+      "React.js",
+      "Next.js",
+      "REST APIs",
+      "WebSockets",
+    ],
+  },
+  {
+    label: "Databases & Retrieval",
+    items: [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "DynamoDB",
+      "ChromaDB",
+      "Embeddings",
+      "RAG",
+    ],
+  },
+  {
+    label: "Developer Tools",
+    items: [
+      "Linux",
+      "Git",
+      "Docker",
+      "GitHub Actions (CI/CD)",
+      "AWS (EC2, S3, Lambda)",
+      "CMake",
+      "CTest",
+      "pytest",
+    ],
+  },
+];
 
-// Social Links (single source of truth)
+export const TECH_STACK: readonly TechItem[] = STACK_GROUPS.flatMap((group) =>
+  group.items.map((name) => ({ name }))
+);
+
+export const PROFILE_FACTS: readonly FactRow[] = [
+  {
+    label: "Education",
+    value: "B.E. Information Technology, CGPA 8.6/10",
+    detail:
+      "Thakur College of Engineering and Technology, Mumbai (2023 – 2027). Relevant coursework: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks.",
+  },
+  {
+    label: "LeetCode",
+    value: "1,600+ solved · 1,746 contest rating",
+    detail: "1,600+ DSA problems solved on LeetCode with a contest rating of 1,746.",
+    href: "https://leetcode.com/u/sriyanshdon2005/",
+  },
+  {
+    label: "Open source",
+    value: "FastCRUD PR #309 (merged)",
+    detail:
+      "Type-aware cursor pagination validation merged into benavlabs/fastcrud (+687 / -8 lines across 8 files).",
+    href: "https://github.com/shreyansh-singh74",
+  },
+  {
+    label: "Recognition",
+    value: "3rd of 259 teams, InnovGenius 2026",
+    detail:
+      "National-level ideathon organized by ACM-TCET and TCS. Editorialist at Shastra Coding Club (TCET), writing algorithm editorials and technical documentation.",
+  },
+];
+
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     name: "GitHub",
@@ -62,13 +114,10 @@ export const SOCIAL_LINKS: SocialLink[] = [
     url: "https://linkedin.com/in/shreyansh-singh74",
   },
   {
-    name: "X (Formerly Twitter)",
+    name: "X",
     username: "@ShreyanshWorks",
     icon: FaXTwitter,
     marker: "/twitter.svg",
     url: "https://x.com/ShreyanshWorks",
   },
 ];
-
-// Site Metadata
-export const SITE_NAME = "Shreyansh Singh";

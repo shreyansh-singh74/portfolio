@@ -110,16 +110,18 @@ export function ProjectsList({
                   </div>
                 </div>
 
-                <div
-                  className="w-full cursor-pointer transition-opacity hover:opacity-85"
-                  onClick={() => setSelectedProject(project)}
-                >
-                  <BrowserMockup
-                    src={project.image}
-                    alt={project.title}
-                    slug={slug}
-                  />
-                </div>
+                {project.image && (
+                  <div
+                    className="w-full cursor-pointer transition-opacity hover:opacity-85"
+                    onClick={() => setSelectedProject(project)}
+                  >
+                    <BrowserMockup
+                      src={project.image}
+                      alt={project.imageAlt ?? project.title}
+                      slug={slug}
+                    />
+                  </div>
+                )}
               </div>
             </div>
           );

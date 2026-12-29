@@ -101,7 +101,7 @@
 shreyansh.workid@gmail.com $|$
 \ulink{https://linkedin.com/in/shreyansh-singh74}{linkedin.com/in/shreyansh-singh74} $|$
 \ulink{https://github.com/shreyansh-singh74}{github.com/shreyansh-singh74} $|$
-\ulink{https://shreyansh.dev}{shreyansh.dev}
+\ulink{https://www.shreyanshh.me}{shreyanshh.me}
 \end{tabularx}
 
 % ------------------------
@@ -124,9 +124,9 @@ B.E. in Information Technology - \textbf{CGPA: 8.6/10} & & Mumbai, India \\
 \section{{T}\scalebox{0.8}{ECHNICAL} {S}\scalebox{0.8}{KILLS}}
 \textbf{Languages:} C++, Python, TypeScript, JavaScript, SQL \\[2pt]
 \textbf{Backend:} Node.js, Express.js, FastAPI, REST APIs, WebSockets, SQLAlchemy, Pydantic \\[2pt]
-\textbf{Databases:} MySQL, PostgreSQL, MongoDB, Redis \\[2pt]
-\textbf{Cloud \& DevOps:} AWS, Docker, Linux, Git, GitHub Actions (CI/CD), Cloudflare Workers \\[2pt]
-\textbf{Frontend:} React.js, Next.js, Tailwind CSS \\[2pt]
+\textbf{Databases:} MySQL, PostgreSQL, MongoDB, Redis, Amazon DynamoDB \\[2pt]
+\textbf{Cloud \& DevOps:} AWS (Lambda, API Gateway, DynamoDB Streams, Amplify), Docker, Linux, Git, GitHub Actions (CI/CD), Traefik \\[2pt]
+\textbf{Frontend:} React.js, Next.js, Vite, Tailwind CSS \\[2pt]
 \textbf{Core CS:} Data Structures \& Algorithms, OOP, DBMS, Operating Systems, Computer Networks
 
 % ------------------------
@@ -170,19 +170,28 @@ B.E. in Information Technology - \textbf{CGPA: 8.6/10} & & Mumbai, India \\
 
 \vspace{-4pt}
 \begin{itemize}[nosep,after=\strut,leftmargin=2em,itemsep=3pt]
-    \item Engineered a real-time audio pipeline using Next.js 15, React 19, FastAPI, and \textbf{WebSockets}, achieving sub-500ms feedback latency, deployed on \textbf{AWS}.
-    \item Built a phoneme-scoring engine using \textbf{Wav2Vec2 ASR} and g2p-en/CMUDict phoneme alignment, layered with OpenRouter LLM conversational tutoring and Google Cloud TTS for spoken feedback.
-    % Was "across 3+ auth providers" while naming two. Corrected.
-    \item Implemented Better Auth (GitHub/Google OAuth) and Drizzle ORM over PostgreSQL (Neon), with TanStack Query handling data fetching and cache invalidation.
+    \item Engineered a real-time audio pipeline using Next.js 15, React 19, FastAPI, and HMAC-authenticated \textbf{WebSockets}, backed by 267 unit tests and Docker Compose deployment.
+    \item Built acoustic phoneme scoring using \textbf{WavLM-Large CTC} ASR and phoneme-CTC with Needleman--Wunsch alignment against ARPAbet (CMUDict/g2p\_en), layered with OpenRouter LLM coaching and Google Cloud TTS.
+    \item Benchmarked CPU fp32 inference on a 2-vCPU host: switching to base-plus cut ASR latency 2.9$\times$ (3.21s to 1.12s, 3.6 GB to 2.9 GB peak RSS) with an identical 89.57 pronunciation score.
+    \item Implemented Better Auth (GitHub/Google OAuth) and Drizzle ORM over PostgreSQL with TanStack Query handling cache invalidation.
 \end{itemize}
 
-% FastCRUD (Open Source)
-\textbf{FastCRUD} - Open Source Contribution \hfill \faGithub\ \ulink{https://github.com/igorbenav/fastcrud/pull/309}{PR \#309}
+% SevaLink
+\textbf{{SevaLink}} - Serverless Winter Blanket Drive Dispatcher \hfill \faGithub\ \ulink{https://github.com/shreyansh-singh74/SevaLink}{GitHub} \ $|$ \ \faExternalLinkAlt\ \ulink{https://main.d1qij4zbiauvby.amplifyapp.com/}{Live}
 
 \vspace{-4pt}
 \begin{itemize}[nosep,after=\strut,leftmargin=2em,itemsep=3pt]
-    \item Implemented \textbf{cursor-based pagination validation} to enforce column type constraints before query execution, preventing runtime database errors; merged into main.
-    \item Added type-aware validation for Integer (INT16/32/64), datetime, and UUID cursor types using \textbf{SQLAlchemy} metadata, keeping the solution database-agnostic.
+    \item Built an AWS serverless system (\textbf{Lambda, API Gateway, DynamoDB + Streams, Amplify}) in ap-south-1 where conditional writes on versioned records prevent two volunteers from double-claiming the same pickup load.
+    \item Implemented deterministic min-cost max-flow allocation across 383 DUSIB Delhi shelter records (simulated supply/demand) and Telegram Bot API dispatch via expiring, role-scoped /trip links.
+\end{itemize}
+
+% FastCRUD (Open Source)
+\textbf{FastCRUD} - Open Source Contribution \hfill \faGithub\ \ulink{https://github.com/benavlabs/fastcrud/pull/309}{PR \#309}
+
+\vspace{-4pt}
+\begin{itemize}[nosep,after=\strut,leftmargin=2em,itemsep=3pt]
+    \item Implemented \textbf{cursor-based pagination validation} (+687/-8 lines across 8 files) in benavlabs/fastcrud (1,600+ stars) to enforce column type constraints before query execution; merged Jan 2026.
+    \item Added type-aware validation for Integer (INT16/32/64), datetime, and UUID cursor types using \textbf{SQLAlchemy} metadata, with boundary and overflow tests.
 \end{itemize}
 
 % Obsin
@@ -190,9 +199,9 @@ B.E. in Information Technology - \textbf{CGPA: 8.6/10} & & Mumbai, India \\
 
 \vspace{-4pt}
 \begin{itemize}[nosep,after=\strut,leftmargin=2em,itemsep=3pt]
-    \item Built a serverless, local-first sync engine using \textbf{IndexedDB (Dexie)} and GitHub's Git Trees API, with SHA-diffing to fetch only changed files, cutting resync payload size on repeat visits.
-    \item Designed a \textbf{GitHub OAuth} flow via \textbf{Cloudflare Worker}, keeping notes fully offline-capable after first sync while enabling quick edits synced back via GitHub's Contents API.
-    \item Rendered Obsidian markdown (wiki-links, callouts, backlinks, frontmatter) via react-markdown, with \textbf{FlexSearch} enabling instant full-text search across the entire vault client-side, with zero backend calls.
+    \item Built a local-first, read-first sync engine using React 19, Vite, \textbf{IndexedDB (Dexie)}, and GitHub's Git Trees API, SHA-diffing blobs to download only changed Markdown files and removing deleted ghost notes.
+    \item Implemented \textbf{GitHub OAuth with PKCE} via \textbf{Vercel serverless functions} and short-lived HttpOnly cookies so client secrets stay off the browser.
+    \item Rendered Obsidian markdown (wiki-links, callouts, backlinks, KaTeX, D3 force graph) with \textbf{FlexSearch} enabling instant offline full-text search with zero backend queries.
 \end{itemize}
 
 % ------------------------
@@ -215,7 +224,7 @@ B.E. in Information Technology - \textbf{CGPA: 8.6/10} & & Mumbai, India \\
 \section{{A}\scalebox{0.8}{CHIEVEMENTS}}
 \begin{itemize}[nosep,after=\strut,leftmargin=2em,itemsep=3pt]
     \item Secured \textbf{3rd place out of 259 teams} at InnovGenius 2026, a national-level ideathon organized by ACM-TCET and TCS.
-    \item Solved \textbf{1200+ problems} across platforms and achieved a \ulink{https://leetcode.com/u/sriyanshdon2005/}{LeetCode} contest rating of \textbf{1617}.
+    \item Solved \textbf{1,227 LeetCode problems} (347 Easy, 687 Medium, 193 Hard) and achieved a \ulink{https://leetcode.com/u/sriyanshdon2005/}{LeetCode} contest rating of \textbf{1,746} (top 11.18\% across 61 contests).
 \end{itemize}
 
 \end{document}

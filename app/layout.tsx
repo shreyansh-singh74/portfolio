@@ -1,57 +1,44 @@
 import type { Metadata } from "next";
-import { Fraunces, Lora, Inter, Geist_Mono, Poppins } from "next/font/google";
+import { Bricolage_Grotesque, Geist_Mono, Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/common/Navbar";
-import { Footer } from "@/components/common/Footer";
-import { ThemeProvider } from "@/components/theme/ThemeProvider";
-import { LenisProvider } from "@/components/theme/LenisProvider";
+import { Navbar } from "@/components/shell/Navbar";
+import { Footer } from "@/components/shell/Footer";
+import { SITE_NAME, SITE_URL } from "@/constants";
 
-const fraunces = Fraunces({
-  variable: "--font-fraunces",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
 });
 
-const lora = Lora({
-  variable: "--font-lora",
+const hanken = Hanken_Grotesk({
+  variable: "--font-hanken",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  display: "swap",
 });
-
-// Poppins is only needed for the Devanagari nav logo (Geist has no Devanagari).
-// Two weights only — down from nine.
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin", "devanagari"],
-  weight: ["600", "700"],
-});
-
-const SITE_URL = "https://shreyansh.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Shreyansh Singh",
-    template: "%s — Shreyansh Singh",
+    default: SITE_NAME,
+    template: `%s | ${SITE_NAME}`,
   },
   description:
-    "Software engineer building fast, correct backend systems and AI-powered products in C++, Python, and TypeScript — from high-throughput booking APIs to real-time AI voice coaching.",
+    "Shreyansh Singh is a developer in Mumbai building C++ vector search engines, acoustic pronunciation coaches, and serverless AWS backends.",
   openGraph: {
-    title: "Shreyansh Singh",
+    title: SITE_NAME,
     description:
-      "Software engineer building fast, correct backend systems and AI-powered products in C++, Python, and TypeScript.",
+      "Developer in Mumbai — built a C++ search engine (VectoRex), a pronunciation coach (TalkFlow), and AWS serverless workflows.",
     url: SITE_URL,
-    siteName: "Shreyansh Singh",
+    siteName: SITE_NAME,
     type: "website",
   },
 };
@@ -62,22 +49,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${fraunces.variable} ${lora.variable} ${inter.variable} ${geistMono.variable} ${poppins.variable} antialiased`}
-      >
-        <LenisProvider>
-          <ThemeProvider
-            attribute="class"
-            defaultTheme="system"
-            enableSystem
-            disableTransitionOnChange={false}
-          >
-            <Navbar />
-            <main className="pt-16">{children}</main>
-            <Footer />
-          </ThemeProvider>
-        </LenisProvider>
+    <html
+      lang="en"
+      className={`${bricolage.variable} ${hanken.variable} ${geistMono.variable}`}
+    >
+      <body className="min-h-dvh bg-[#f8f8f8] text-[#222] antialiased">
+        <div id="top" className="site-stage flex min-h-dvh flex-col py-5 sm:py-8">
+          <Navbar />
+          <main className="site-wrap flex-1">{children}</main>
+          <Footer />
+        </div>
       </body>
     </html>
   );

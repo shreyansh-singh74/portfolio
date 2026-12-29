@@ -1,98 +1,178 @@
 @import "tailwindcss";
-@import "@theme-toggles/react/css/Classic.css";
 
-html {
-  scroll-behavior: auto !important;
-}
-
-html,
-body {
-  min-height: 100%;
-}
-
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
-}
-
-/* Scoped to AnimatedThemeToggler — the toggler sets the data-attribute and the variable only during a theme toggle. */
-html[data-magicui-theme-vt="active"]::view-transition-group(root) {
-  animation-duration: var(--magicui-theme-toggle-vt-duration);
-}
-
-@custom-variant dark (&:where(.dark, .dark *));
 :root {
-  --background: #FAF9F6;
-  --foreground: #211F1D;
-  --muted: #6B6963;
-  --accent-primary: #3F5D44;
-  --accent-secondary: #BE7355;
-  --border: #E5E2DA;
-  --tag-bg: #F0EDE4;
-}
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 
-:root.dark {
-  --background: #111412;
-  --foreground: #F4F3EF;
-  --muted: #9BA39B;
-  --accent-primary: #6DB37E;
-  --accent-secondary: #E08A68;
-  --border: #232B25;
-  --tag-bg: #1A211C;
-}
+  --paper: #f8f8f8;
+  --surface: #ffffff;
+  --surface-soft: #f2f2f3;
+  --line: #e2e2e2;
+  --line-soft: #ececec;
+  --ink: #222222;
+  --muted-ink: #575757;
+  --soft-ink: #6b6b6b;
 
+  /* Locked 4-pastel dock palette */
+  --blue-bg: #ebf3ff;
+  --blue-deep: #dceaff;
+  --blue-border: #c9ddfb;
+  --blue-stroke: #bdd6ff;
+  --blue-ink: #234f99;
+  --blue-text: #27496f;
+
+  --mint-bg: #e3f5ef;
+  --mint-deep: #cfede3;
+  --mint-border: #b6e3d4;
+  --mint-stroke: #a8e4d6;
+  --mint-ink: #175045;
+  --mint-text: #205b50;
+
+  --apricot-bg: #fff1e6;
+  --apricot-deep: #ffe2cc;
+  --apricot-border: #f3d0b3;
+  --apricot-stroke: #f5c8a2;
+  --apricot-ink: #784126;
+  --apricot-text: #6c3b22;
+
+  --lav-bg: #f0eafd;
+  --lav-deep: #e3d7fb;
+  --lav-border: #d6c7f7;
+  --lav-stroke: #d1bdf8;
+  --lav-ink: #5b3c90;
+  --lav-text: #4e347d;
+
+  /* Compatibility aliases for any legacy components */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --muted: var(--muted-ink);
+  --subtle: var(--soft-ink);
+  --paper-2: var(--surface-soft);
+  --border: var(--line);
+  --border-strong: #d0d0d4;
+  --tag-bg: #eff0f2;
+  --accent-primary: var(--ink);
+}
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-muted: var(--muted);
-  --color-accent-primary: var(--accent-primary);
-  --color-accent-secondary: var(--accent-secondary);
-  --color-border: var(--border);
+  --color-background: var(--paper);
+  --color-foreground: var(--ink);
+  --color-muted: var(--muted-ink);
+  --color-subtle: var(--soft-ink);
+  --color-surface: var(--surface);
+  --color-border: var(--line);
   --color-tag: var(--tag-bg);
-  --font-sans: var(--font-inter);
-  --font-serif: var(--font-lora);
-  --font-display: var(--font-fraunces);
-  --font-mono: var(--font-geist-mono);
-  --font-poppins: var(--font-poppins);
-  --animate-slide-in: slide-in-from-right 0.28s ease-out;
+  --font-display: var(--font-bricolage), var(--font-hanken), system-ui, sans-serif;
+  --font-sans: var(--font-hanken), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-@keyframes slide-in-from-right {
-  from { opacity: 0; transform: translateX(1.25rem); }
-  to { opacity: 1; transform: translateX(0); }
+html {
+  color-scheme: light;
+  background: var(--paper);
+  scroll-padding-top: 2rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-lora), Georgia, serif;
-  font-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
-  line-height: 1.7;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100dvh;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-hanken), system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-fraunces), Georgia, serif;
-  font-weight: 600;
-  letter-spacing: 0;
+::selection {
+  background: var(--blue-deep);
+  color: var(--blue-ink);
 }
 
-a,
-button,
-small,
-.font-ui {
-  font-family: var(--font-inter), Arial, sans-serif;
+:where(a, button, input, textarea, select, [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 2px solid #3a3a3a;
+  outline-offset: 3px;
+  border-radius: 7px;
 }
 
-/* Visible keyboard focus on every interactive element. */
-:where(a, button, [tabindex]:not([tabindex="-1"])):focus-visible {
-  outline: 2px solid var(--accent-primary);
-  outline-offset: 2px;
-  border-radius: 0;
+.font-display {
+  font-family: var(--font-bricolage), var(--font-hanken), system-ui, sans-serif;
 }
 
-/* Fluid type is applied with clamp() utilities in the page components. */
+.font-mono-code {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Primary container matching locked 1080px stage proportions */
+.site-stage {
+  width: 100%;
+  max-width: 1176px;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 48px);
+  container-type: inline-size;
+}
+
+.site-wrap {
+  width: 100%;
+  max-width: 1080px;
+  margin-inline: auto;
+}
+
+.tactile-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02), 0 4px 14px -9px rgba(0, 0, 0, 0.12);
+}
+
+/* Press & icon shift micro-interactions */
+.pressable {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    transform 150ms var(--ease-out);
+}
+
+.pressable:active {
+  transform: scale(0.97);
+}
+
+.ext-arrow {
+  transition: transform 160ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .ext-arrow,
+  a:hover > .ext-arrow,
+  button:hover > .ext-arrow {
+    transform: translate(1.5px, -1.5px);
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .pressable:active {
+    transform: none !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  nav {
+    display: none !important;
+  }
+}

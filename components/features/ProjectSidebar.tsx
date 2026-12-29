@@ -47,15 +47,17 @@ export function ProjectSidebar({ project, onClose }: ProjectSidebarProps) {
           Close
         </button>
 
-        <div className="relative aspect-16/10 overflow-hidden border-b border-border">
-          <Image
-            src={project.image}
-            alt={project.title}
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 50vw"
-          />
-        </div>
+        {project.image && (
+          <div className="relative aspect-16/10 overflow-hidden border-b border-border">
+            <Image
+              src={project.image}
+              alt={project.imageAlt ?? project.title}
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+            />
+          </div>
+        )}
 
         <div className="space-y-6 p-6">
           <h2 className="text-[clamp(2rem,1.45rem+2.5vw,3.25rem)] leading-tight text-foreground">

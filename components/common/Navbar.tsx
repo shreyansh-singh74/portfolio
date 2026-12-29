@@ -1,44 +1,63 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { Container } from "@/components/ui";
 import { NAV_LINKS } from "@/constants";
 import { ThemeToggle } from "@/components/theme/ThemeToggle";
 
 export default function Navbar() {
+  const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 border-b border-border backdrop-blur-sm">
-      <Container>
-        <div className="flex justify-between items-center h-16">
+    <header className="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/90 backdrop-blur-md">
+      <div className="editorial-wrap">
+        <div className="flex h-16 items-center justify-between gap-4">
           <Link
             href="/"
-            className="font-poppins text-[clamp(1.05rem,0.95rem+0.5vw,1.35rem)] font-bold text-accent-primary hover:text-accent-secondary transition-colors"
+            className="flex items-center gap-2.5 text-foreground transition-colors hover:text-accent-primary"
+            onClick={() => setIsMenuOpen(false)}
           >
-            श्रेयांश
+            <span className="font-poppins text-[1.2rem] font-bold leading-none tracking-tight text-accent-primary">
+              श्रेयांश
+            </span>
+            <span className="hidden font-mono-meta text-[11px] uppercase tracking-[0.08em] text-subtle sm:inline">
+              / mumbai
+            </span>
           </Link>
 
-          <div className="hidden md:flex items-center space-x-8">
-            {NAV_LINKS.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="font-ui text-sm text-muted hover:text-accent-primary transition-colors"
-              >
-                {link.label}
-              </Link>
-            ))}
+          <nav className="hidden items-center gap-7 md:flex" aria-label="Primary">
+            {NAV_LINKS.map((link) => {
+              const active =
+                link.href === "/"
+                  ? pathname === "/"
+                  : pathname.startsWith(link.href);
+              return (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="pixel-nav-link"
+                  aria-current={active ? "page" : undefined}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
+            <span className="h-4 w-px bg-border" aria-hidden />
             <ThemeToggle />
-          </div>
+          </nav>
 
-          <div className="flex items-center space-x-3 md:hidden">
-            <ThemeToggle />
+          <div className="flex items-center gap-2 md:hidden">
+            <div className="inline-flex min-h-10 min-w-10 items-center justify-center">
+              <ThemeToggle />
+            </div>
             <button
-              className="font-ui text-sm text-muted hover:text-accent-primary transition-colors p-2"
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              aria-label="Toggle menu"
+              type="button"
+              className="font-mono-meta min-h-10 rounded-md border border-border px-3 py-1.5 text-[11.5px] uppercase tracking-[0.06em] text-foreground transition-colors hover:border-foreground"
+              onClick={() => setIsMenuOpen((v) => !v)}
+              aria-label="Toggle navigation menu"
+              aria-expanded={isMenuOpen}
             >
               {isMenuOpen ? "Close" : "Menu"}
             </button>
@@ -46,23 +65,34 @@ export default function Navbar() {
         </div>
 
         {isMenuOpen && (
-          <div className="md:hidden py-4 border-t border-border">
-            <div className="flex flex-col space-y-4">
-              {NAV_LINKS.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="font-ui text-sm text-muted hover:text-accent-primary transition-colors"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  {link.label}
-                </Link>
-              ))}
+          <nav
+            className="border-t border-border py-4 md:hidden"
+            aria-label="Mobile navigation"
+          >
+            <div className="flex flex-col gap-3">
+              {NAV_LINKS.map((link) => {
+                const active =
+                  link.href === "/"
+                    ? pathname === "/"
+                    : pathname.startsWith(link.href);
+                return (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className={`font-mono-meta py-1 text-sm ${
+                      active ? "text-accent-primary font-semibold" : "text-muted"
+                    }`}
+                    aria-current={active ? "page" : undefined}
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    {link.label}
+                  </Link>
+                );
+              })}
             </div>
-          </div>
+          </nav>
         )}
-      </Container>
-    </nav>
+      </div>
+    </header>
   );
 }
-

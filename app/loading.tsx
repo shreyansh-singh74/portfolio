@@ -1,11 +1,9 @@
 export default function Loading() {
   return (
-    <div className="flex items-center justify-center py-32">
-      <div className="flex flex-col items-center gap-4">
-        <div className="h-5 w-5 animate-pulse border border-border bg-tag" />
-        <span className="font-ui text-xs uppercase tracking-[0.12em] text-muted">
-          Loading
-        </span>
+    <div className="flex items-center justify-center py-28" role="status" aria-live="polite">
+      <div className="inline-flex items-center gap-2.5 rounded-full border border-[#e2e2e2] bg-white px-4 py-2 text-[13px] font-medium text-[#575757]">
+        <span className="h-2 w-2 rounded-full bg-[#a8e4d6]" aria-hidden />
+        <span>Loading…</span>
       </div>
     </div>
   );

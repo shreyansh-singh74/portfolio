@@ -29,10 +29,10 @@ export function CopyMailButton({ email }: CopyMailButtonProps) {
   return (
     <button
       onClick={handleCopy}
-      className="font-ui inline-flex items-center gap-2 border-b border-accent-secondary text-sm font-medium text-accent-secondary transition-colors hover:text-accent-primary hover:border-accent-primary"
+      className="sweep-link font-mono-meta text-xs uppercase tracking-[0.06em] text-muted"
     >
-      <span aria-hidden>{copied ? "✓" : "✉"}</span>
-      {copied ? "Copied!" : "Copy mail"}
+      <span aria-hidden>{copied ? "✓" : "⧉"}</span>
+      {copied ? "Copied" : "Copy email"}
     </button>
   );
 }

@@ -21,7 +21,7 @@ async function getRedisClient() {
 }
 
 /** Generic failure → never leak internals, just return a zero count. */
-function failCount(status = 500) {
+function failCount(status = 200) {
   return NextResponse.json({ count: 0 }, { status });
 }
 
