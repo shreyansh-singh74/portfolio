@@ -113,7 +113,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
     <div
       role="group"
       aria-label="VectoRex search mode toggle"
-      className="inline-flex max-w-full flex-none items-center gap-0.5 rounded-[10px] border border-[#c9ddfb] bg-white/70 p-0.5"
+      className="inline-flex max-w-full flex-none items-center gap-0.5 rounded-[10px] border border-[var(--blue-border)] bg-[var(--surface)] p-0.5"
     >
       {(
         [
@@ -132,8 +132,8 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
               "min-h-[40px] sm:min-h-[36px] cursor-pointer touch-manipulation select-none whitespace-nowrap rounded-[7.5px] px-2 min-[360px]:px-2.5 text-[11.5px] sm:text-[12px] leading-[1.15] font-semibold tracking-[-0.01em] [-webkit-tap-highlight-color:transparent]",
               "transition-[background-color,color,box-shadow,scale,transform] duration-[150ms] ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.97] motion-reduce:active:scale-100",
               active
-                ? "bg-white text-[#234f99] shadow-[0_1px_2px_rgba(0,0,0,0.08)]"
-                : "text-[#27496f] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-white/55 [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#234f99]",
+                ? "bg-[var(--surface)] text-[var(--blue-ink)] shadow-[0_1px_2px_rgba(0,0,0,0.08)]"
+                : "text-[var(--blue-text)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--blue-ink)]",
             ].join(" ")}
           >
             {label}
@@ -148,7 +148,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
       ref={readoutRef}
       aria-live="polite"
       className={[
-        "inline-flex min-w-0 max-w-full items-center gap-1.5 rounded-full border border-[#c9ddfb] bg-white/88 font-semibold tabular-nums text-[#234f99] whitespace-nowrap overflow-hidden text-ellipsis",
+        "inline-flex min-w-0 max-w-full items-center gap-1.5 rounded-full border border-[var(--blue-border)] bg-[var(--surface)] font-semibold tabular-nums text-[var(--blue-ink)] whitespace-nowrap overflow-hidden text-ellipsis",
         "transition-[background-color,border-color,color] duration-[170ms] ease-[cubic-bezier(0.23,1,0.32,1)]",
         isCard
           ? "px-2 py-0.5 text-[11px] leading-[1.3] @[460px]:px-[9px] @[460px]:py-[3px] @[460px]:text-[11.4px]"
@@ -192,9 +192,9 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
         width="374"
         height="100"
         rx="10"
-        fill="#ffffff"
+        fill="var(--surface)"
         fillOpacity={0.86}
-        stroke="#c9ddfb"
+        stroke="var(--blue-border)"
         strokeWidth={1.2}
       />
 
@@ -232,8 +232,8 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
               cx={x}
               cy={y}
               r={4.3}
-              fill="#bdd6ff"
-              stroke="#234f99"
+              fill="var(--blue-stroke)"
+              stroke="var(--blue-ink)"
               strokeWidth={1.35}
             />
           ))}
@@ -247,7 +247,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
               cx={x}
               cy={y}
               r={3.4}
-              fill="#dceaff"
+              fill="var(--blue-deep)"
               stroke="#8db2ed"
               strokeWidth={1.1}
             />
@@ -264,14 +264,14 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
         >
           <path
             d={HNSW_PATH}
-            stroke="#9ec0f7"
+            stroke="var(--blue-stroke)"
             strokeWidth={7}
             opacity={0.55}
           />
           <path
             ref={routeRef}
             d={HNSW_PATH}
-            stroke="#234f99"
+            stroke="var(--blue-ink)"
             strokeWidth={2.5}
             style={{ transformBox: "fill-box", transformOrigin: "center" }}
           />
@@ -281,8 +281,8 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
               cx={POINTS[idx][0]}
               cy={POINTS[idx][1]}
               r={4.6}
-              fill="#ffffff"
-              stroke="#234f99"
+              fill="var(--surface)"
+              stroke="var(--blue-ink)"
               strokeWidth={1.7}
             />
           ))}
@@ -308,8 +308,8 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
             width={36}
             height={15}
             rx={4.5}
-            fill="#ebf3ff"
-            stroke="#c9ddfb"
+            fill="var(--blue-bg)"
+            stroke="var(--blue-border)"
             strokeWidth={1}
           />
           <text
@@ -318,7 +318,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
             textAnchor="middle"
             fontSize={9.2}
             fontWeight={700}
-            fill="#234f99"
+            fill="var(--blue-ink)"
             fontFamily={FONT_SANS}
           >
             top-k
@@ -331,7 +331,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
             cx={34}
             cy={74}
             r={8}
-            fill="#ffffff"
+            fill="var(--surface)"
             stroke="#383942"
             strokeWidth={1.5}
           />
@@ -359,8 +359,8 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
             width={82}
             height={18}
             rx={5.5}
-            fill="#ebf3ff"
-            stroke="#c9ddfb"
+            fill="var(--blue-bg)"
+            stroke="var(--blue-border)"
             strokeWidth={1}
           />
           <text
@@ -369,7 +369,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
             textAnchor="middle"
             fontSize={9.4}
             fontWeight={600}
-            fill="#234f99"
+            fill="var(--blue-ink)"
             fontFamily={FONT_SANS}
           >
             5 hops · 6/18
@@ -386,8 +386,8 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
             width={92}
             height={18}
             rx={5.5}
-            fill="#dceaff"
-            stroke="#9ec0f7"
+            fill="var(--blue-deep)"
+            stroke="var(--blue-stroke)"
             strokeWidth={1}
           />
           <text
@@ -411,7 +411,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
       <div
         data-lab="vectorex"
         data-state={mode}
-        className="@container relative grid h-[184px] grid-cols-1 grid-rows-[auto_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 border-b border-[#c9ddfb] bg-[#ebf3ff] px-[9px] py-[7px] @[460px]:h-[176px] @[460px]:grid-cols-[auto_minmax(0,1fr)] @[460px]:grid-rows-[auto_minmax(0,1fr)] @[460px]:gap-y-[7px] @[460px]:px-[11px] @[460px]:pt-[9px] @[460px]:pb-[8px]"
+        className="@container relative grid h-[184px] grid-cols-1 grid-rows-[auto_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 border-b border-[var(--blue-border)] bg-[var(--blue-bg)] px-[9px] py-[7px] @[460px]:h-[176px] @[460px]:grid-cols-[auto_minmax(0,1fr)] @[460px]:grid-rows-[auto_minmax(0,1fr)] @[460px]:gap-y-[7px] @[460px]:px-[11px] @[460px]:pt-[9px] @[460px]:pb-[8px]"
       >
         <div className="col-start-1 row-start-1 justify-self-start">{controls}</div>
         <div className="col-start-1 row-start-3 min-w-0 max-w-full justify-self-start @[460px]:col-start-2 @[460px]:row-start-1 @[460px]:justify-self-end">
@@ -428,7 +428,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
     <div
       data-lab="vectorex"
       data-state={mode}
-      className="@container flex h-full w-full min-w-0 flex-col justify-between gap-2.5 bg-[#ebf3ff] p-3.5 sm:gap-3 sm:p-[18px] sm:pb-4"
+      className="@container flex h-full w-full min-w-0 flex-col justify-between gap-2.5 bg-[var(--blue-bg)] p-3.5 sm:gap-3 sm:p-[18px] sm:pb-4"
     >
       <div className="grid min-w-0 grid-cols-1 items-center gap-2 @[490px]:grid-cols-[auto_minmax(0,1fr)]">
         <div className="justify-self-start">{controls}</div>
@@ -439,7 +439,7 @@ export function VectorSearchLab({ size = "spotlight" }: VectorSearchLabProps) {
       <div className="flex min-h-[104px] min-w-0 flex-1 items-center justify-center overflow-hidden sm:min-h-[142px]">
         {svg}
       </div>
-      <p className="m-0 text-[12.5px] leading-[1.4] font-normal text-[#27496f]/90 [text-wrap:pretty]">
+      <p className="m-0 text-[12.5px] leading-[1.4] font-normal text-[var(--blue-text)] [text-wrap:pretty]">
         Toggle search mode to compare 5-hop graph traversal against a full 18-point linear scan.
       </p>
     </div>

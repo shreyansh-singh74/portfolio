@@ -28,8 +28,8 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         width={396}
         height={162}
         rx={10}
-        fill="#ffffff"
-        stroke="#c9ddfb"
+        fill="var(--surface)"
+        stroke="var(--blue-border)"
         strokeWidth={1.2}
       />
 
@@ -39,7 +39,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         y={22}
         fontSize={9.5}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_MONO}
       >
         .DAT BINARY HEADER (0x00 – 0x18+)
@@ -63,7 +63,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         width={78}
         height={44}
         rx={7}
-        fill="#ebf3ff"
+        fill="var(--blue-bg)"
         stroke="#4986e9"
         strokeWidth={1.35}
       />
@@ -73,7 +73,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.4}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_MONO}
       >
         0x00 · u32
@@ -84,7 +84,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.6}
         fontWeight={700}
-        fill="#222222"
+        fill="var(--ink)"
         fontFamily={FONT_MONO}
       >
         &quot;VREX&quot;
@@ -96,8 +96,8 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         width={54}
         height={44}
         rx={7}
-        fill="#f5f9ff"
-        stroke="#9ec0f7"
+        fill="var(--blue-bg)"
+        stroke="var(--blue-stroke)"
         strokeWidth={1.25}
       />
       <text
@@ -106,7 +106,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.3}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_MONO}
       >
         0x04
@@ -117,7 +117,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.3}
         fontWeight={700}
-        fill="#222222"
+        fill="var(--ink)"
         fontFamily={FONT_MONO}
       >
         ver=1
@@ -129,8 +129,8 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         width={60}
         height={44}
         rx={7}
-        fill="#f5f9ff"
-        stroke="#9ec0f7"
+        fill="var(--blue-bg)"
+        stroke="var(--blue-stroke)"
         strokeWidth={1.25}
       />
       <text
@@ -139,7 +139,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.3}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_MONO}
       >
         0x08
@@ -150,7 +150,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.2}
         fontWeight={700}
-        fill="#222222"
+        fill="var(--ink)"
         fontFamily={FONT_MONO}
       >
         dim:u64
@@ -162,8 +162,8 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         width={62}
         height={44}
         rx={7}
-        fill="#f5f9ff"
-        stroke="#9ec0f7"
+        fill="var(--blue-bg)"
+        stroke="var(--blue-stroke)"
         strokeWidth={1.25}
       />
       <text
@@ -172,7 +172,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.3}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_MONO}
       >
         0x10
@@ -183,7 +183,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.2}
         fontWeight={700}
-        fill="#222222"
+        fill="var(--ink)"
         fontFamily={FONT_MONO}
       >
         cnt:u64
@@ -195,8 +195,8 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         width={98}
         height={44}
         rx={7}
-        fill="#dceaff"
-        stroke="#234f99"
+        fill="var(--blue-deep)"
+        stroke="var(--blue-ink)"
         strokeWidth={1.35}
         strokeDasharray="3.5 2.5"
       />
@@ -206,7 +206,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.3}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_MONO}
       >
         0x18 · payload
@@ -231,7 +231,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         y={108}
         fontSize={9.5}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_SANS}
       >
         100K 64-d query latency (vs exact brute force)
@@ -242,7 +242,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         y={128}
         fontSize={9.5}
         fontWeight={600}
-        fill="#575757"
+        fill="var(--muted-ink)"
         fontFamily={FONT_SANS}
       >
         Exact scan
@@ -254,7 +254,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         height={14}
         rx={5}
         fill="#e6eefc"
-        stroke="#c9ddfb"
+        stroke="var(--blue-border)"
         strokeWidth={1}
       />
       <text
@@ -262,7 +262,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         y={128.5}
         fontSize={9.5}
         fontWeight={700}
-        fill="#575757"
+        fill="var(--muted-ink)"
         fontFamily={FONT_MONO}
       >
         13.0 ms
@@ -273,7 +273,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         y={150}
         fontSize={9.5}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_SANS}
       >
         HNSW index
@@ -285,7 +285,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         height={14}
         rx={5}
         fill="#4986e9"
-        stroke="#234f99"
+        stroke="var(--blue-ink)"
         strokeWidth={1}
       />
       <text
@@ -293,7 +293,7 @@ function VectoRexSchematic({ titleId }: { titleId: string }) {
         y={150.5}
         fontSize={9.5}
         fontWeight={700}
-        fill="#234f99"
+        fill="var(--blue-ink)"
         fontFamily={FONT_MONO}
       >
         6.5 ms · 90% Recall@10
@@ -322,8 +322,8 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         width={396}
         height={162}
         rx={10}
-        fill="#ffffff"
-        stroke="#b6e3d4"
+        fill="var(--surface)"
+        stroke="var(--mint-border)"
         strokeWidth={1.2}
       />
       <text
@@ -331,7 +331,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         y={22}
         fontSize={9.5}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_MONO}
       >
         ACOUSTIC ALIGNMENT PIPELINE
@@ -342,7 +342,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="end"
         fontSize={9}
         fontWeight={600}
-        fill="#205b50"
+        fill="var(--mint-text)"
         fontFamily={FONT_SANS}
       >
         HMAC WebSockets
@@ -355,7 +355,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         width={84}
         height={58}
         rx={8}
-        fill="#e3f5ef"
+        fill="var(--mint-bg)"
         stroke="#383942"
         strokeWidth={1.35}
       />
@@ -365,7 +365,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.6}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_SANS}
       >
         16 kHz PCM16
@@ -376,7 +376,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.7}
         fontWeight={600}
-        fill="#205b50"
+        fill="var(--mint-text)"
         fontFamily={FONT_SANS}
       >
         NumPy VAD
@@ -394,10 +394,10 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
       </text>
 
       {/* Fork arrows */}
-      <path d="M98 74 C114 74, 114 54, 130 54" stroke="#175045" strokeWidth={1.5} />
-      <path d="M126 50.8 131.5 54 126 57.2" stroke="#175045" strokeWidth={1.5} />
-      <path d="M98 92 C114 92, 114 112, 130 112" stroke="#175045" strokeWidth={1.5} />
-      <path d="M126 108.8 131.5 112 126 115.2" stroke="#175045" strokeWidth={1.5} />
+      <path d="M98 74 C114 74, 114 54, 130 54" stroke="var(--mint-ink)" strokeWidth={1.5} />
+      <path d="M126 50.8 131.5 54 126 57.2" stroke="var(--mint-ink)" strokeWidth={1.5} />
+      <path d="M98 92 C114 92, 114 112, 130 112" stroke="var(--mint-ink)" strokeWidth={1.5} />
+      <path d="M126 108.8 131.5 112 126 115.2" stroke="var(--mint-ink)" strokeWidth={1.5} />
 
       {/* Upper branch: WavLM ASR */}
       <rect
@@ -407,7 +407,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         height={42}
         rx={8}
         fill="#f6fcfa"
-        stroke="#a8e4d6"
+        stroke="var(--mint-stroke)"
         strokeWidth={1.25}
       />
       <text
@@ -416,7 +416,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.5}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_SANS}
       >
         WavLM CTC ASR
@@ -427,7 +427,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.5}
         fontWeight={600}
-        fill="#575757"
+        fill="var(--muted-ink)"
         fontFamily={FONT_MONO}
       >
         base-plus 1.12 s
@@ -450,7 +450,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.4}
         fontWeight={700}
-        fill="#9a3412"
+        fill="var(--danger-ink)"
         fontFamily={FONT_SANS}
       >
         wav2vec2 phoneme-CTC
@@ -468,9 +468,9 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
       </text>
 
       {/* Join arrows */}
-      <path d="M262 55 C277 55, 277 83, 292 83" stroke="#175045" strokeWidth={1.5} />
+      <path d="M262 55 C277 55, 277 83, 292 83" stroke="var(--mint-ink)" strokeWidth={1.5} />
       <path d="M262 113 C277 113, 277 83, 292 83" stroke="#b43e25" strokeWidth={1.5} />
-      <path d="M287.5 79.8 293.5 83 287.5 86.2" stroke="#175045" strokeWidth={1.55} />
+      <path d="M287.5 79.8 293.5 83 287.5 86.2" stroke="var(--mint-ink)" strokeWidth={1.55} />
 
       {/* Output Alignment & Score */}
       <rect
@@ -479,7 +479,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         width={91}
         height={72}
         rx={8}
-        fill="#cfede3"
+        fill="var(--mint-deep)"
         stroke="#383942"
         strokeWidth={1.35}
       />
@@ -489,7 +489,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_SANS}
       >
         CMUDict + NW
@@ -500,7 +500,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.5}
         fontWeight={600}
-        fill="#205b50"
+        fill="var(--mint-text)"
         fontFamily={FONT_SANS}
       >
         GOP align
@@ -511,8 +511,8 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         width={67}
         height={19}
         rx={5}
-        fill="#ffffff"
-        stroke="#87ceb8"
+        fill="var(--surface)"
+        stroke="var(--mint-stroke)"
         strokeWidth={1}
       />
       <text
@@ -521,7 +521,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.4}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_MONO}
       >
         89.57
@@ -535,7 +535,7 @@ function TalkFlowSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.8}
         fontWeight={600}
-        fill="#205b50"
+        fill="var(--mint-text)"
         fontFamily={FONT_SANS}
       >
         Gates: 80 / 88 / 93 · Unmeasured metrics return null · 267 offline unit tests
@@ -564,8 +564,8 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={396}
         height={162}
         rx={10}
-        fill="#ffffff"
-        stroke="#f3d0b3"
+        fill="var(--surface)"
+        stroke="var(--apricot-border)"
         strokeWidth={1.2}
       />
       <text
@@ -573,7 +573,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         y={22}
         fontSize={9.5}
         fontWeight={700}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_MONO}
       >
         AWS MUMBAI (ap-south-1) DISPATCH
@@ -584,7 +584,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="end"
         fontSize={9}
         fontWeight={600}
-        fill="#6c3b22"
+        fill="var(--apricot-text)"
         fontFamily={FONT_SANS}
       >
         383 DUSIB records
@@ -597,7 +597,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={104}
         height={58}
         rx={8}
-        fill="#fff1e6"
+        fill="var(--apricot-bg)"
         stroke="#383942"
         strokeWidth={1.35}
       />
@@ -607,7 +607,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.4}
         fontWeight={700}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_SANS}
       >
         Python Lambda
@@ -618,7 +618,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.5}
         fontWeight={600}
-        fill="#6c3b22"
+        fill="var(--apricot-text)"
         fontFamily={FONT_SANS}
       >
         Min-cost max-flow
@@ -629,15 +629,15 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8}
         fontWeight={700}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_MONO}
       >
         CRIT→HIGH→MED
       </text>
 
       {/* Arrow 1 */}
-      <path d="M118 67h20" stroke="#784126" strokeWidth={1.6} />
-      <path d="M133 63.5 139 67 133 70.5" stroke="#784126" strokeWidth={1.6} />
+      <path d="M118 67h20" stroke="var(--apricot-ink)" strokeWidth={1.6} />
+      <path d="M133 63.5 139 67 133 70.5" stroke="var(--apricot-ink)" strokeWidth={1.6} />
 
       {/* Step 2: DynamoDB conditional lock */}
       <rect
@@ -646,7 +646,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={114}
         height={64}
         rx={8}
-        fill="#ffe2cc"
+        fill="var(--apricot-deep)"
         stroke="#383942"
         strokeWidth={1.4}
       />
@@ -656,7 +656,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.5}
         fontWeight={700}
-        fill="#222222"
+        fill="var(--ink)"
         fontFamily={FONT_SANS}
       >
         DynamoDB
@@ -667,7 +667,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.6}
         fontWeight={700}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_MONO}
       >
         if version == v
@@ -678,7 +678,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={86}
         height={16}
         rx={4.5}
-        fill="#ffffff"
+        fill="var(--surface)"
         stroke="#e8b891"
         strokeWidth={1}
       />
@@ -688,7 +688,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.4}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_SANS}
       >
         1 atomic claim
@@ -705,7 +705,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={108}
         height={58}
         rx={8}
-        fill="#e3f5ef"
+        fill="var(--mint-bg)"
         stroke="#1b7f69"
         strokeWidth={1.35}
       />
@@ -715,7 +715,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.4}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_SANS}
       >
         DDB Streams
@@ -726,7 +726,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.6}
         fontWeight={600}
-        fill="#205b50"
+        fill="var(--mint-text)"
         fontFamily={FONT_SANS}
       >
         Alerts Lambda
@@ -737,7 +737,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.5}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_MONO}
       >
         → Telegram Bot
@@ -750,7 +750,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         y={130}
         fontSize={8.8}
         fontWeight={700}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_SANS}
       >
         Separate /trip confirmations (shortages stay visible):
@@ -762,8 +762,8 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={104}
         height={20}
         rx={5.5}
-        fill="#fffaf5"
-        stroke="#f3d0b3"
+        fill="var(--apricot-bg)"
+        stroke="var(--apricot-border)"
         strokeWidth={1}
       />
       <text
@@ -772,7 +772,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.7}
         fontWeight={600}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_SANS}
       >
         1. Volunteer delivery
@@ -784,8 +784,8 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={108}
         height={20}
         rx={5.5}
-        fill="#fffaf5"
-        stroke="#f3d0b3"
+        fill="var(--apricot-bg)"
+        stroke="var(--apricot-border)"
         strokeWidth={1}
       />
       <text
@@ -794,7 +794,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.7}
         fontWeight={600}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_SANS}
       >
         2. Shelter receipt
@@ -806,8 +806,8 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         width={108}
         height={20}
         rx={5.5}
-        fill="#fffaf5"
-        stroke="#f3d0b3"
+        fill="var(--apricot-bg)"
+        stroke="var(--apricot-border)"
         strokeWidth={1}
       />
       <text
@@ -816,7 +816,7 @@ function SevaLinkSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.7}
         fontWeight={600}
-        fill="#784126"
+        fill="var(--apricot-ink)"
         fontFamily={FONT_SANS}
       >
         3. Handout log
@@ -845,8 +845,8 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         width={396}
         height={162}
         rx={10}
-        fill="#ffffff"
-        stroke="#d6c7f7"
+        fill="var(--surface)"
+        stroke="var(--lav-border)"
         strokeWidth={1.2}
       />
       <text
@@ -854,7 +854,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         y={22}
         fontSize={9.5}
         fontWeight={700}
-        fill="#5b3c90"
+        fill="var(--lav-ink)"
         fontFamily={FONT_MONO}
       >
         PRE-SQL CURSOR GUARD (PR #309)
@@ -865,7 +865,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="end"
         fontSize={9}
         fontWeight={600}
-        fill="#5b3c90"
+        fill="var(--lav-ink)"
         fontFamily={FONT_SANS}
       >
         +687 / -8 · 8 files
@@ -878,7 +878,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         width={84}
         height={54}
         rx={8}
-        fill="#faf7ff"
+        fill="var(--lav-bg)"
         stroke="#383942"
         strokeWidth={1.35}
       />
@@ -888,7 +888,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.4}
         fontWeight={700}
-        fill="#222222"
+        fill="var(--ink)"
         fontFamily={FONT_SANS}
       >
         FastAPI
@@ -899,7 +899,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.6}
         fontWeight={600}
-        fill="#5b3c90"
+        fill="var(--lav-ink)"
         fontFamily={FONT_MONO}
       >
         ?cursor=…
@@ -910,14 +910,14 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.2}
         fontWeight={600}
-        fill="#6b6b6b"
+        fill="var(--soft-ink)"
         fontFamily={FONT_SANS}
       >
         issue #296
       </text>
 
-      <path d="M98 81h20" stroke="#5b3c90" strokeWidth={1.6} />
-      <path d="M113 77.5 119 81 113 84.5" stroke="#5b3c90" strokeWidth={1.6} />
+      <path d="M98 81h20" stroke="var(--lav-ink)" strokeWidth={1.6} />
+      <path d="M113 77.5 119 81 113 84.5" stroke="var(--lav-ink)" strokeWidth={1.6} />
 
       {/* SQLAlchemy metadata inspector */}
       <rect
@@ -926,8 +926,8 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         width={134}
         height={86}
         rx={9}
-        fill="#f0eafd"
-        stroke="#5b3c90"
+        fill="var(--lav-bg)"
+        stroke="var(--lav-ink)"
         strokeWidth={1.45}
       />
       <text
@@ -936,7 +936,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.4}
         fontWeight={700}
-        fill="#4e347d"
+        fill="var(--lav-text)"
         fontFamily={FONT_SANS}
       >
         SQLAlchemy inspector
@@ -947,7 +947,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.4}
         fontWeight={600}
-        fill="#5b3c90"
+        fill="var(--lav-ink)"
         fontFamily={FONT_MONO}
       >
         INT16 · INT32 · INT64
@@ -958,7 +958,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.4}
         fontWeight={600}
-        fill="#5b3c90"
+        fill="var(--lav-ink)"
         fontFamily={FONT_MONO}
       >
         datetime · UUID
@@ -969,8 +969,8 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         width={106}
         height={19}
         rx={5}
-        fill="#ffffff"
-        stroke="#d6c7f7"
+        fill="var(--surface)"
+        stroke="var(--lav-border)"
         strokeWidth={1}
       />
       <text
@@ -979,7 +979,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.3}
         fontWeight={700}
-        fill="#4e347d"
+        fill="var(--lav-text)"
         fontFamily={FONT_SANS}
       >
         before query runs
@@ -994,7 +994,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         width={95}
         height={36}
         rx={7.5}
-        fill="#e3f5ef"
+        fill="var(--mint-bg)"
         stroke="#1b7f69"
         strokeWidth={1.3}
       />
@@ -1004,7 +1004,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={9.2}
         fontWeight={700}
-        fill="#175045"
+        fill="var(--mint-ink)"
         fontFamily={FONT_SANS}
       >
         Valid bounds
@@ -1015,7 +1015,7 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
         textAnchor="middle"
         fontSize={8.4}
         fontWeight={600}
-        fill="#205b50"
+        fill="var(--mint-text)"
         fontFamily={FONT_MONO}
       >
         → SQL executes
@@ -1063,14 +1063,14 @@ function FastCrudSchematic({ titleId }: { titleId: string }) {
       </text>
 
       {/* Bottom bar */}
-      <line x1={16} y1={142} x2={384} y2={142} stroke="#ece5fb" strokeWidth={1.1} />
+      <line x1={16} y1={142} x2={384} y2={142} stroke="var(--lav-border)" strokeWidth={1.1} />
       <text
         x={200}
         y={156}
         textAnchor="middle"
         fontSize={8.8}
         fontWeight={600}
-        fill="#5b3c90"
+        fill="var(--lav-ink)"
         fontFamily={FONT_SANS}
       >
         Merged Jan 27, 2026 into benavlabs/fastcrud (1,602 stars) · pytest suite

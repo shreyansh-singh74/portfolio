@@ -56,7 +56,7 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
 
   if (variant === "badge") {
     return (
-      <div className="inline-flex min-h-[30px] items-center gap-2 rounded-full border border-[#e2e2e2] bg-white px-3 py-1 text-[12.5px] leading-[1.2] font-medium tracking-[-0.01em] text-[#575757]">
+      <div className="inline-flex min-h-[30px] items-center gap-2 rounded-full border border-[var(--line)] bg-[var(--surface)] px-3 py-1 text-[12.5px] leading-[1.2] font-medium tracking-[-0.01em] text-[var(--muted-ink)]">
         <span
           className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#2b9e86]"
           aria-hidden="true"
@@ -64,7 +64,7 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
         {!loading && displayCount > 0 ? (
           <span>
             Visitor{" "}
-            <span className="font-semibold text-[#222222] tabular-nums">
+            <span className="font-semibold text-[var(--ink)] tabular-nums">
               #{displayCount.toLocaleString()}
             </span>
           </span>
@@ -76,7 +76,7 @@ export function VisitorCount({ variant = "inline" }: VisitorCountProps) {
   }
 
   return (
-    <div className="inline-flex items-center gap-2 text-sm font-medium text-[#575757]">
+    <div className="inline-flex items-center gap-2 text-sm font-medium text-[var(--muted-ink)]">
       <span
         className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#2b9e86]"
         aria-hidden="true"

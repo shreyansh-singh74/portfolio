@@ -15,10 +15,10 @@ export function Footer() {
   };
 
   return (
-    <footer className="site-wrap mt-14 flex flex-col gap-3 border-t border-[#e2e2e2] pt-6 pb-2 text-[13px] text-[#575757] sm:mt-16 sm:flex-row sm:items-center sm:justify-between">
+    <footer className="site-wrap mt-14 flex flex-col gap-3 border-t border-[var(--line)] pt-6 pb-2 text-[13px] text-[var(--muted-ink)] sm:mt-16 sm:flex-row sm:items-center sm:justify-between">
       <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 tracking-[-0.01em]">
         <span>© 2026 {SITE_NAME}</span>
-        <span className="text-[#a8a8a8]" aria-hidden="true">
+        <span className="text-[var(--soft-ink)]" aria-hidden="true">
           ·
         </span>
         <span>{LOCATION}</span>
@@ -29,7 +29,7 @@ export function Footer() {
         <button
           type="button"
           onClick={handleBackToTop}
-          className="group pressable inline-flex min-h-[40px] cursor-pointer items-center gap-[5px] rounded-[9px] border border-transparent px-[11px] text-[13px] font-[560] tracking-[-0.01em] text-[#222222] hover:border-[#e2e2e2] hover:bg-white sm:min-h-[34px]"
+          className="group pressable inline-flex min-h-[40px] cursor-pointer items-center gap-[5px] rounded-[9px] border border-transparent px-[11px] text-[13px] font-[560] tracking-[-0.01em] text-[var(--ink)] hover:border-[var(--line)] hover:bg-[var(--surface)] sm:min-h-[34px]"
         >
           <span>Back to top</span>
           <svg

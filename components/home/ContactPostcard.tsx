@@ -23,20 +23,20 @@ const SOCIAL_HOVER_CLASSES: Record<
   }
 > = {
   lav: {
-    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f0eafd] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#d6c7f7]",
-    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[#5b3c90]",
+    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--lav-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--lav-border)]",
+    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[var(--lav-ink)]",
   },
   apricot: {
-    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#fff1e6] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#f3d0b3]",
-    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[#784126]",
+    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--apricot-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--apricot-border)]",
+    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[var(--apricot-ink)]",
   },
   blue: {
-    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#ebf3ff] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#c9ddfb]",
-    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[#234f99]",
+    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--blue-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--blue-border)]",
+    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[var(--blue-ink)]",
   },
   mint: {
-    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#e3f5ef] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#b6e3d4]",
-    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[#175045]",
+    card: "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--mint-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--mint-border)]",
+    ink: "[@media(hover:hover)_and_(pointer:fine)]:group-hover:text-[var(--mint-ink)]",
   },
 };
 
@@ -174,7 +174,7 @@ export function ContactPostcard() {
     <section aria-labelledby="contact-postcard-heading" className="w-full">
       <div
         data-copied={copied}
-        className="grid grid-cols-1 overflow-hidden rounded-[20px] border border-[#e2e2e2] bg-white shadow-[0_2px_6px_rgba(0,0,0,0.02),0_10px_26px_-18px_rgba(0,0,0,0.095)] md:grid-cols-[minmax(0,1.42fr)_minmax(260px,0.88fr)]"
+        className="grid grid-cols-1 overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--surface)] shadow-[0_2px_6px_rgba(0,0,0,0.02),0_10px_26px_-18px_rgba(0,0,0,0.095)] md:grid-cols-[minmax(0,1.42fr)_minmax(260px,0.88fr)]"
       >
         {/* Mobile top mint stamp banner */}
         <div className="md:hidden">
@@ -183,7 +183,7 @@ export function ContactPostcard() {
 
         {/* Left content column */}
         <div className="flex min-w-0 flex-col gap-3.5 px-4 py-[18px] sm:gap-4 sm:px-[clamp(22px,3.4cqi,38px)] sm:py-[clamp(24px,3.2cqi,36px)]">
-          <div className="inline-flex items-center gap-2 self-start rounded-full border border-[#b6e3d4] bg-[#e3f5ef] px-3 py-[5px] text-[12.5px] leading-[1.25] font-[580] tracking-[-0.01em] text-[#175045]">
+          <div className="inline-flex items-center gap-2 self-start rounded-full border border-[var(--mint-border)] bg-[var(--mint-bg)] px-3 py-[5px] text-[12.5px] leading-[1.25] font-[580] tracking-[-0.01em] text-[var(--mint-ink)]">
             <span
               className="h-[7px] w-[7px] flex-none rounded-full bg-[#2a8c76]"
               aria-hidden="true"
@@ -193,19 +193,19 @@ export function ContactPostcard() {
 
           <h2
             id="contact-postcard-heading"
-            className="font-display text-[clamp(22px,3.3cqi,36px)] leading-[1.14] font-[580] tracking-[-0.034em] text-[#222222] [text-wrap:balance]"
+            className="font-display text-[clamp(22px,3.3cqi,36px)] leading-[1.14] font-[580] tracking-[-0.034em] text-[var(--ink)] [text-wrap:balance]"
           >
             Open for SDE&#8209;1 and backend roles.
           </h2>
 
-          <p className="-mt-1 text-[14px] leading-[1.48] font-[460] tracking-[-0.01em] text-[#575757] [text-wrap:pretty] sm:-mt-1.5 sm:text-[clamp(14.5px,1.5cqi,16px)]">
+          <p className="-mt-1 text-[14px] leading-[1.48] font-[460] tracking-[-0.01em] text-[var(--muted-ink)] [text-wrap:pretty] sm:-mt-1.5 sm:text-[clamp(14.5px,1.5cqi,16px)]">
             Also open to SDE intern roles. Email is the fastest way to reach me.
           </p>
 
           <div className="mt-0.5 flex flex-wrap items-center gap-2 sm:gap-[9px]">
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="pressable inline-flex min-h-[44px] w-full max-w-full items-center justify-center gap-2 rounded-[11px] bg-[#222222] px-3.5 text-[14px] leading-[1.2] font-[570] tracking-[-0.012em] text-white no-underline sm:min-h-[42px] sm:w-auto sm:px-4 [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#3a3a3a]"
+              className="pressable inline-flex min-h-[44px] w-full max-w-full items-center justify-center gap-2 rounded-[11px] bg-[var(--ink)] px-3.5 text-[14px] leading-[1.2] font-[570] tracking-[-0.012em] text-[var(--paper)] no-underline sm:min-h-[42px] sm:w-auto sm:px-4 [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--ink-hover)]"
             >
               <MailIcon />
               <span className="[overflow-wrap:anywhere]">{CONTACT_EMAIL}</span>
@@ -219,7 +219,7 @@ export function ContactPostcard() {
 
             <Link
               href="/resume"
-              className="group pressable inline-flex min-h-[42px] items-center gap-1.5 rounded-[11px] border border-transparent px-3 text-[13.5px] leading-[1.2] font-[560] tracking-[-0.012em] text-[#575757] no-underline sm:px-[13px] sm:text-[14px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#d6c7f7] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f0eafd] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#5b3c90]"
+              className="group pressable inline-flex min-h-[42px] items-center gap-1.5 rounded-[11px] border border-transparent px-3 text-[13.5px] leading-[1.2] font-[560] tracking-[-0.012em] text-[var(--muted-ink)] no-underline sm:px-[13px] sm:text-[14px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--lav-border)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--lav-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--lav-ink)]"
             >
               <DocIcon />
               <span>Résumé PDF</span>
@@ -229,7 +229,7 @@ export function ContactPostcard() {
 
           {/* 2x2 Social Grid */}
           <div
-            className="mt-1 grid grid-cols-1 gap-2 border-t border-[#ececec] pt-4 min-[350px]:grid-cols-2"
+            className="mt-1 grid grid-cols-1 gap-2 border-t border-[var(--line-soft)] pt-4 min-[350px]:grid-cols-2"
             aria-label="Social profiles"
           >
             {SOCIAL_LINKS.map((social) => {
@@ -241,26 +241,26 @@ export function ContactPostcard() {
                   href={social.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`group flex min-h-[54px] min-w-0 flex-col justify-center gap-1 rounded-[12px] border border-[#ececec] bg-[#f8f8f8] px-[11px] py-[9px] text-inherit no-underline transition-[background-color,border-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.98] motion-reduce:active:scale-100 sm:px-3 ${hover.card}`}
+                  className={`group flex min-h-[54px] min-w-0 flex-col justify-center gap-1 rounded-[12px] border border-[var(--line-soft)] bg-[var(--paper)] px-[11px] py-[9px] text-inherit no-underline transition-[background-color,border-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.98] motion-reduce:active:scale-100 sm:px-3 ${hover.card}`}
                 >
                   <span className="flex items-center justify-between gap-1.5">
                     <span className="inline-flex min-w-0 items-center gap-[7px]">
                       <SocialIcon
                         name={social.name}
-                        className={`h-[15px] w-[15px] flex-none text-[#575757] transition-colors duration-[150ms] ease-out ${hover.ink}`}
+                        className={`h-[15px] w-[15px] flex-none text-[var(--muted-ink)] transition-colors duration-[150ms] ease-out ${hover.ink}`}
                       />
                       <span
-                        className={`text-[13.5px] leading-[1.2] font-semibold tracking-[-0.012em] text-[#222222] transition-colors duration-[150ms] ease-out ${hover.ink}`}
+                        className={`text-[13.5px] leading-[1.2] font-semibold tracking-[-0.012em] text-[var(--ink)] transition-colors duration-[150ms] ease-out ${hover.ink}`}
                       >
                         {social.name}
                       </span>
                     </span>
                     <ExtArrowIcon
-                      className={`text-[#6b6b6b] transition-[transform,color] duration-[160ms] ease-[var(--ease-out)] ${hover.ink}`}
+                      className={`text-[var(--soft-ink)] transition-[transform,color] duration-[160ms] ease-[var(--ease-out)] ${hover.ink}`}
                     />
                   </span>
                   <span
-                    className={`truncate text-[12px] leading-[1.25] font-[460] text-[#6b6b6b] transition-colors duration-[150ms] ease-out sm:text-[12.5px] ${hover.ink}`}
+                    className={`truncate text-[12px] leading-[1.25] font-[460] text-[var(--soft-ink)] transition-colors duration-[150ms] ease-out sm:text-[12.5px] ${hover.ink}`}
                   >
                     {social.username}
                   </span>

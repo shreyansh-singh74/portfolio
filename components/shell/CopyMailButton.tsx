@@ -83,17 +83,17 @@ export function CopyMailButton({
   const variantClasses = (() => {
     if (variant === "lavender") {
       return copied
-        ? "min-h-[40px] rounded-[11px] border border-[#82cbb4] bg-[#e3f5ef] px-3.5 text-[13.5px] font-[580] tracking-[-0.012em] text-[#12443a] hover:bg-[#cfede3] hover:border-[#72c3aa]"
-        : "min-h-[40px] rounded-[11px] border border-[#d6c7f7] bg-[#f0eafd] px-3.5 text-[13.5px] font-[580] tracking-[-0.012em] text-[#4e347d] hover:bg-[#e3d7fb] hover:border-[#c3aef4]";
+        ? "min-h-[40px] rounded-[11px] border border-[var(--mint-stroke)] bg-[var(--mint-bg)] px-3.5 text-[13.5px] font-[580] tracking-[-0.012em] text-[var(--mint-ink)] hover:bg-[var(--mint-deep)] hover:border-[var(--mint-stroke)]"
+        : "min-h-[40px] rounded-[11px] border border-[var(--lav-border)] bg-[var(--lav-bg)] px-3.5 text-[13.5px] font-[580] tracking-[-0.012em] text-[var(--lav-text)] hover:bg-[var(--lav-deep)] hover:border-[var(--lav-stroke)]";
     }
     if (variant === "pill") {
       return copied
-        ? "min-h-[40px] rounded-full border border-[#84ccb6] bg-[#e3f5ef] px-3.5 text-[13px] font-[550] tracking-[-0.01em] text-[#175045] hover:bg-[#cfede3] hover:border-[#72c3aa]"
-        : "min-h-[40px] rounded-full border border-[#e2e2e2] bg-white px-3.5 text-[13px] font-[550] tracking-[-0.01em] text-[#575757] hover:border-[#b6e3d4] hover:bg-[#f5fcf9] hover:text-[#175045]";
+        ? "min-h-[40px] rounded-full border border-[var(--mint-stroke)] bg-[var(--mint-bg)] px-3.5 text-[13px] font-[550] tracking-[-0.01em] text-[var(--mint-ink)] hover:bg-[var(--mint-deep)] hover:border-[var(--mint-stroke)]"
+        : "min-h-[40px] rounded-full border border-[var(--line)] bg-[var(--surface)] px-3.5 text-[13px] font-[550] tracking-[-0.01em] text-[var(--muted-ink)] hover:border-[var(--mint-border)] hover:bg-[var(--mint-deep)] hover:text-[var(--mint-ink)]";
     }
     return copied
-      ? "min-h-[42px] rounded-[11px] border border-[#82cbb4] bg-[#e3f5ef] px-3.5 text-[14px] font-[580] tracking-[-0.012em] text-[#12443a] hover:bg-[#cfede3] hover:border-[#72c3aa]"
-      : "min-h-[42px] rounded-[11px] border border-[#b6e3d4] bg-white px-3.5 text-[14px] font-[580] tracking-[-0.012em] text-[#175045] hover:border-[#88cfba] hover:bg-[#f5fcf9]";
+      ? "min-h-[42px] rounded-[11px] border border-[var(--mint-stroke)] bg-[var(--mint-bg)] px-3.5 text-[14px] font-[580] tracking-[-0.012em] text-[var(--mint-ink)] hover:bg-[var(--mint-deep)] hover:border-[var(--mint-stroke)]"
+      : "min-h-[42px] rounded-[11px] border border-[var(--mint-border)] bg-[var(--surface)] px-3.5 text-[14px] font-[580] tracking-[-0.012em] text-[var(--mint-ink)] hover:border-[var(--mint-stroke)] hover:bg-[var(--mint-deep)]";
   })();
 
   return (

@@ -121,7 +121,7 @@ function RoleProofStrip({ id }: { id: string }) {
           <span className="text-[11px] font-bold tracking-[0.045em] text-[var(--apricot-ink)] uppercase">
             Cinema-ticketing report latency
           </span>
-          <span className="inline-flex items-center rounded-full border border-[var(--apricot-border)] bg-white px-2.5 py-[2.5px] text-[11.5px] font-semibold whitespace-nowrap text-[var(--apricot-ink)]">
+          <span className="inline-flex items-center rounded-full border border-[var(--apricot-border)] bg-[var(--surface)] px-2.5 py-[2.5px] text-[11.5px] font-semibold whitespace-nowrap text-[var(--apricot-ink)]">
             100+ reports fixed
           </span>
         </div>
@@ -131,7 +131,7 @@ function RoleProofStrip({ id }: { id: string }) {
             <span className="text-[12.5px] font-medium text-[var(--apricot-text)]">Before</span>
             <div
               aria-hidden="true"
-              className="col-span-2 flex h-[9px] items-center overflow-hidden rounded-full border border-[#f3d0b3]/75 bg-white/80 sm:col-span-1"
+              className="col-span-2 flex h-[9px] items-center overflow-hidden rounded-full border border-[var(--apricot-border)] bg-[var(--surface)] sm:col-span-1"
             >
               <span className="block h-full w-full rounded-full bg-[#dec4b0]" />
             </div>
@@ -146,7 +146,7 @@ function RoleProofStrip({ id }: { id: string }) {
             </span>
             <div
               aria-hidden="true"
-              className="col-span-2 flex h-[9px] items-center overflow-hidden rounded-full border border-[#f3d0b3]/75 bg-white/80 sm:col-span-1"
+              className="col-span-2 flex h-[9px] items-center overflow-hidden rounded-full border border-[var(--apricot-border)] bg-[var(--surface)] sm:col-span-1"
             >
               <span className="block h-full w-[13%] min-w-[22px] rounded-full bg-[#c46838]" />
             </div>
@@ -170,7 +170,7 @@ function RoleProofStrip({ id }: { id: string }) {
         <div className="flex flex-wrap items-center gap-1.5">
           {RAG_STEPS.map((step, idx) => (
             <div key={step.num} className="inline-flex items-center gap-1.5">
-              <span className="inline-flex items-center gap-1.5 rounded-[9px] border border-[var(--mint-border)] bg-white px-2.5 py-1.5 text-[12.5px] leading-[1.25] font-semibold text-[var(--mint-ink)]">
+              <span className="inline-flex items-center gap-1.5 rounded-[9px] border border-[var(--mint-border)] bg-[var(--surface)] px-2.5 py-1.5 text-[12.5px] leading-[1.25] font-semibold text-[var(--mint-ink)]">
                 <span className="rounded-[5px] bg-[var(--mint-bg)] px-[5px] py-[1px] text-[10.5px] font-bold text-[var(--mint-text)] tabular-nums">
                   {step.num}
                 </span>
@@ -178,7 +178,7 @@ function RoleProofStrip({ id }: { id: string }) {
               </span>
               {idx < RAG_STEPS.length - 1 ? (
                 <svg
-                  className="h-3.5 w-3.5 shrink-0 text-[var(--mint-ink)]/55"
+                  className="h-3.5 w-3.5 shrink-0 text-[var(--mint-ink)]"
                   viewBox="0 0 14 14"
                   fill="none"
                   aria-hidden="true"
@@ -210,7 +210,7 @@ function RoleProofStrip({ id }: { id: string }) {
         {SHASTRA_TOPICS.map((topic) => (
           <span
             key={topic}
-            className="inline-flex items-center rounded-full border border-[var(--lav-border)] bg-white px-[11px] py-[5px] text-[12.5px] leading-[1.25] font-semibold text-[var(--lav-ink)]"
+            className="inline-flex items-center rounded-full border border-[var(--lav-border)] bg-[var(--surface)] px-[11px] py-[5px] text-[12.5px] leading-[1.25] font-semibold text-[var(--lav-ink)]"
           >
             {topic}
           </span>
@@ -225,7 +225,7 @@ export default function ExperiencePage() {
 
   return (
     <div className="pt-6 pb-8 sm:pt-8 sm:pb-10">
-      <header className="mb-6 flex flex-wrap items-end justify-between gap-4 border-b border-[#e6e6e6] pb-6">
+      <header className="mb-6 flex flex-wrap items-end justify-between gap-4 border-b border-[var(--line-soft)] pb-6">
         <div className="min-w-0 flex-1 basis-[300px]">
           <span className="inline-flex items-center gap-[7px] rounded-full border border-[var(--apricot-border)] bg-[var(--apricot-bg)] px-[11px] py-1 text-[12px] leading-[1.25] font-semibold tracking-[-0.005em] text-[var(--apricot-ink)]">
             <span
@@ -234,10 +234,10 @@ export default function ExperiencePage() {
             />
             Timeline · Mumbai, India
           </span>
-          <h1 className="font-display mt-3 text-[clamp(30px,4.5cqi,44px)] leading-[1.05] font-semibold tracking-[-0.035em] text-[#222222]">
+          <h1 className="font-display mt-3 text-[clamp(30px,4.5cqi,44px)] leading-[1.05] font-semibold tracking-[-0.035em] text-[var(--ink)]">
             Experience
           </h1>
-          <p className="mt-2 max-w-[68ch] text-[15px] leading-[1.48] text-[#575757]">
+          <p className="mt-2 max-w-[68ch] text-[15px] leading-[1.48] text-[var(--muted-ink)]">
             Production backend optimization, RAG pipelines, and algorithm editorials.
           </p>
         </div>
@@ -300,7 +300,7 @@ export default function ExperiencePage() {
           return (
             <article
               key={exp.id}
-              className={`grid gap-4 rounded-[18px] border border-[#e2e2e2] bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.025)] transition-[border-color,box-shadow] duration-150 ease-out hover:shadow-[0_4px_14px_-6px_rgba(0,0,0,0.06)] sm:p-6 md:grid-cols-[190px_minmax(0,1fr)] md:gap-x-[22px] ${style.cardHover}`}
+              className={`grid gap-4 rounded-[18px] border border-[var(--line)] bg-[var(--surface)] p-5 shadow-[0_1px_2px_rgba(0,0,0,0.025)] transition-[border-color,box-shadow] duration-150 ease-out hover:shadow-[0_4px_14px_-6px_rgba(0,0,0,0.06)] sm:p-6 md:grid-cols-[190px_minmax(0,1fr)] md:gap-x-[22px] ${style.cardHover}`}
             >
               <aside className="flex min-w-0 flex-col items-start gap-2.5">
                 <div className="flex items-center gap-[9px]">
@@ -310,17 +310,17 @@ export default function ExperiencePage() {
                   >
                     {meta.monogram}
                   </span>
-                  <span className="text-[12px] font-semibold tracking-[0.04em] text-[#6b6b6b] tabular-nums">
+                  <span className="text-[12px] font-semibold tracking-[0.04em] text-[var(--soft-ink)] tabular-nums">
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                 </div>
 
                 <div className="flex min-w-0 flex-col gap-1">
-                  <div className="text-[13.5px] leading-[1.3] font-semibold text-[#222222] tabular-nums">
+                  <div className="text-[13.5px] leading-[1.3] font-semibold text-[var(--ink)] tabular-nums">
                     {exp.dates}
                   </div>
                   {exp.location ? (
-                    <div className="inline-flex items-center gap-1.5 text-[12.5px] leading-[1.35] text-[#6b6b6b]">
+                    <div className="inline-flex items-center gap-1.5 text-[12.5px] leading-[1.35] text-[var(--soft-ink)]">
                       <svg
                         className="h-[13px] w-[13px] shrink-0 opacity-75"
                         viewBox="0 0 14 14"
@@ -346,12 +346,12 @@ export default function ExperiencePage() {
                 </span>
               </aside>
 
-              <div className="min-w-0 border-t border-[#efefef] pt-4 md:border-t-0 md:border-l md:pt-0 md:pl-[22px]">
+              <div className="min-w-0 border-t border-[var(--line-soft)] pt-4 md:border-t-0 md:border-l md:pt-0 md:pl-[22px]">
                 <header className="mb-3.5">
-                  <h2 className="font-display text-[20px] leading-[1.2] font-semibold tracking-[-0.025em] text-[#222222]">
+                  <h2 className="font-display text-[20px] leading-[1.2] font-semibold tracking-[-0.025em] text-[var(--ink)]">
                     {exp.company}
                   </h2>
-                  <p className="mt-0.5 text-[14.5px] leading-[1.35] font-medium text-[#575757]">
+                  <p className="mt-0.5 text-[14.5px] leading-[1.35] font-medium text-[var(--muted-ink)]">
                     {exp.role}
                   </p>
                 </header>
@@ -362,7 +362,7 @@ export default function ExperiencePage() {
                   {exp.contributions.map((bullet, bulletIdx) => (
                     <li
                       key={bulletIdx}
-                      className="grid grid-cols-[12px_minmax(0,1fr)] gap-x-[9px] text-[14.5px] leading-[1.56] text-[#2d2d2d]"
+                      className="grid grid-cols-[12px_minmax(0,1fr)] gap-x-[9px] text-[14.5px] leading-[1.56] text-[var(--muted-ink)]"
                     >
                       <span
                         aria-hidden="true"
@@ -375,12 +375,12 @@ export default function ExperiencePage() {
 
                 <div
                   aria-label={`Technologies used at ${exp.company}`}
-                  className="mt-4 flex flex-wrap gap-1.5 border-t border-[#f0f0f0] pt-3.5"
+                  className="mt-4 flex flex-wrap gap-1.5 border-t border-[var(--line-soft)] pt-3.5"
                 >
                   {exp.technologies.map((tech) => (
                     <span
                       key={tech.name}
-                      className="inline-flex items-center rounded-[7px] border border-[#e8e8e8] bg-[#f6f6f6] px-[9px] py-[3px] text-[12px] leading-[1.35] font-medium text-[#4a4a4a]"
+                      className="inline-flex items-center rounded-[7px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-[9px] py-[3px] text-[12px] leading-[1.35] font-medium text-[var(--muted-ink)]"
                     >
                       {tech.name}
                     </span>
@@ -394,19 +394,19 @@ export default function ExperiencePage() {
 
       <section
         aria-label="Education, recognition, and core technical stack"
-        className="mt-7 grid items-stretch gap-4 border-t border-[#e6e6e6] pt-7 md:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]"
+        className="mt-7 grid items-stretch gap-4 border-t border-[var(--line-soft)] pt-7 md:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]"
       >
-        <div className="flex flex-col rounded-[18px] border border-[#e2e2e2] bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.025)] sm:p-6">
-          <div className="mb-4 flex items-baseline justify-between gap-2.5 border-b border-[#efefef] pb-3.5">
-            <h2 className="font-display text-[18px] font-semibold tracking-[-0.02em] text-[#222222]">
+        <div className="flex flex-col rounded-[18px] border border-[var(--line)] bg-[var(--surface)] p-5 shadow-[0_1px_2px_rgba(0,0,0,0.025)] sm:p-6">
+          <div className="mb-4 flex items-baseline justify-between gap-2.5 border-b border-[var(--line-soft)] pb-3.5">
+            <h2 className="font-display text-[18px] font-semibold tracking-[-0.02em] text-[var(--ink)]">
               Education &amp; recognition
             </h2>
-            <span className="text-[12px] font-semibold whitespace-nowrap text-[#6b6b6b] tabular-nums">
+            <span className="text-[12px] font-semibold whitespace-nowrap text-[var(--soft-ink)] tabular-nums">
               {PROFILE_FACTS.length} milestones
             </span>
           </div>
 
-          <div className="grid divide-y divide-[#f2f2f2]">
+          <div className="grid divide-y divide-[var(--surface-soft)]">
             {PROFILE_FACTS.map((fact) => {
               const tone = FACT_TONES[fact.label] ?? "blue";
               const style = TONE_STYLES[tone];
@@ -429,7 +429,7 @@ export default function ExperiencePage() {
                         href={fact.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`group inline-flex items-center gap-1.5 border-b pb-[1px] text-[15px] leading-[1.35] font-semibold text-[#222222] transition-[color,border-color] duration-150 ease-out ${style.linkUnderline} ${style.linkHover}`}
+                        className={`group inline-flex items-center gap-1.5 border-b pb-[1px] text-[15px] leading-[1.35] font-semibold text-[var(--ink)] transition-[color,border-color] duration-150 ease-out ${style.linkUnderline} ${style.linkHover}`}
                       >
                         <span>{fact.value}</span>
                         <svg
@@ -446,13 +446,13 @@ export default function ExperiencePage() {
                         </svg>
                       </a>
                     ) : (
-                      <span className="text-[15px] leading-[1.35] font-semibold text-[#222222]">
+                      <span className="text-[15px] leading-[1.35] font-semibold text-[var(--ink)]">
                         {fact.value}
                       </span>
                     )}
                   </div>
 
-                  <p className="mt-1.5 text-[13.5px] leading-[1.5] text-[#575757]">
+                  <p className="mt-1.5 text-[13.5px] leading-[1.5] text-[var(--muted-ink)]">
                     {fact.detail}
                   </p>
                 </div>
@@ -461,17 +461,17 @@ export default function ExperiencePage() {
           </div>
         </div>
 
-        <div className="flex flex-col rounded-[18px] border border-[#e2e2e2] bg-white p-5 shadow-[0_1px_2px_rgba(0,0,0,0.025)] sm:p-6">
-          <div className="mb-4 flex items-baseline justify-between gap-2.5 border-b border-[#efefef] pb-3.5">
-            <h2 className="font-display text-[18px] font-semibold tracking-[-0.02em] text-[#222222]">
+        <div className="flex flex-col rounded-[18px] border border-[var(--line)] bg-[var(--surface)] p-5 shadow-[0_1px_2px_rgba(0,0,0,0.025)] sm:p-6">
+          <div className="mb-4 flex items-baseline justify-between gap-2.5 border-b border-[var(--line-soft)] pb-3.5">
+            <h2 className="font-display text-[18px] font-semibold tracking-[-0.02em] text-[var(--ink)]">
               Core stack
             </h2>
-            <span className="text-[12px] font-semibold whitespace-nowrap text-[#6b6b6b] tabular-nums">
+            <span className="text-[12px] font-semibold whitespace-nowrap text-[var(--soft-ink)] tabular-nums">
               {totalTools} tools
             </span>
           </div>
 
-          <div className="flex flex-1 flex-col justify-between divide-y divide-[#f2f2f2]">
+          <div className="flex flex-1 flex-col justify-between divide-y divide-[var(--surface-soft)]">
             {STACK_GROUPS.map((group) => {
               const tone = STACK_TONES[group.label] ?? "blue";
               const style = TONE_STYLES[tone];

@@ -71,7 +71,7 @@ export function PostcardArt({
   if (variant === "mobile") {
     return (
       <div
-        className="pc-mobile-bar flex items-center justify-between gap-2.5 border-b border-[#b6e3d4] bg-[#e3f5ef] px-4 py-[9px] select-none"
+        className="pc-mobile-bar flex items-center justify-between gap-2.5 border-b border-[var(--mint-border)] bg-[var(--mint-bg)] px-4 py-[9px] select-none"
         data-copied={copied ? "true" : "false"}
         aria-hidden="true"
         style={{
@@ -82,8 +82,8 @@ export function PostcardArt({
       >
         <style>{POSTCARD_CSS}</style>
 
-        <div className="inline-flex min-w-0 items-center rounded-[6px] border border-[#b6e3d4] bg-white/80 px-2 py-[5px]">
-          <span className="text-[10.5px] leading-none font-[660] tracking-[0.1em] text-[#175045]">
+        <div className="inline-flex min-w-0 items-center rounded-[6px] border border-[var(--mint-border)] bg-[var(--surface)] px-2 py-[5px]">
+          <span className="text-[10.5px] leading-none font-[660] tracking-[0.1em] text-[var(--mint-ink)]">
             AIR MAIL · MUMBAI, IN
           </span>
         </div>
@@ -106,7 +106,7 @@ export function PostcardArt({
           <g className="pc-mini-plane">
             <path
               d="M1 8 17 2 11 14l-3-4Z"
-              fill="#dceaff"
+              fill="var(--blue-deep)"
               stroke="#383942"
               strokeWidth="1.45"
             />
@@ -119,7 +119,7 @@ export function PostcardArt({
               width="34"
               height="39"
               rx="3.5"
-              fill="#ffffff"
+              fill="var(--surface)"
               stroke="#383942"
               strokeWidth="1.6"
               strokeDasharray="2.8 2.2"
@@ -130,7 +130,7 @@ export function PostcardArt({
               width="27"
               height="32"
               rx="2"
-              fill="#dceaff"
+              fill="var(--blue-deep)"
               stroke="#6c94d8"
               strokeWidth="1.05"
             />
@@ -138,20 +138,20 @@ export function PostcardArt({
               cx="23.5"
               cy="10.5"
               r="3.5"
-              fill="#ffe2cc"
+              fill="var(--apricot-deep)"
               stroke="#d98c57"
               strokeWidth="1.05"
             />
             <path
               d="M7.5 28.5V19h19v9.5Z"
               fill="#e5a676"
-              stroke="#784126"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.15"
             />
             <path
               d="M14 28.5V23a3 3.2 0 0 1 6 0v5.5Z"
-              fill="#dceaff"
-              stroke="#784126"
+              fill="var(--blue-deep)"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.1"
             />
             <path
@@ -167,7 +167,7 @@ export function PostcardArt({
 
   return (
     <div
-      className="pc-art-panel relative flex flex-col items-center justify-between gap-2 border-l border-[#b6e3d4] bg-[#e3f5ef] p-5 pb-[18px] select-none"
+      className="pc-art-panel relative flex flex-col items-center justify-between gap-2 border-l border-[var(--mint-border)] bg-[var(--mint-bg)] p-5 pb-[18px] select-none"
       data-copied={copied ? "true" : "false"}
       aria-hidden="true"
       style={{
@@ -178,7 +178,7 @@ export function PostcardArt({
     >
       <style>{POSTCARD_CSS}</style>
 
-      <div className="self-start rounded-[6px] border border-[#b6e3d4] bg-white/80 px-2 py-[5px] text-[10.5px] leading-none font-[650] tracking-[0.11em] text-[#205b50]">
+      <div className="self-start rounded-[6px] border border-[var(--mint-border)] bg-[var(--surface)] px-2 py-[5px] text-[10.5px] leading-none font-[650] tracking-[0.11em] text-[var(--mint-text)]">
         AIR MAIL · BOM
       </div>
 
@@ -192,7 +192,7 @@ export function PostcardArt({
       >
         <defs>
           <linearGradient id={cardGradId} x1="0" y1="0" x2=".18" y2="1">
-            <stop offset="0" stopColor="#ffffff" />
+            <stop offset="0" stopColor="var(--surface)" />
             <stop offset="1" stopColor="#f5f7fb" />
           </linearGradient>
           <linearGradient id={mintEnvGradId} x1="0" y1="0" x2=".3" y2="1">
@@ -240,7 +240,7 @@ export function PostcardArt({
         <g className="pc-plane">
           <path
             d="M2 12 28 3 18 22l-5-6.5Z"
-            fill="#dceaff"
+            fill="var(--blue-deep)"
             stroke="#383942"
             strokeWidth="1.7"
           />
@@ -270,7 +270,7 @@ export function PostcardArt({
             stroke="#383942"
             strokeWidth="1.9"
           />
-          <path d="M77 48h158" stroke="#ffffff" strokeWidth="1.8" opacity=".85" />
+          <path d="M77 48h158" stroke="var(--surface)" strokeWidth="1.8" opacity=".85" />
           {/* Subtle airmail corner stripes on the peeking envelope */}
           <path d="M214 48h10l-4 5h-10Z" fill="#95baff" />
           <path d="M228 48h9l-4 5h-9Z" fill="#f2ba8c" />
@@ -306,7 +306,7 @@ export function PostcardArt({
           {/* Inner top-left white highlight rim */}
           <path
             d="M36 164V81q0-7 7-7h178"
-            stroke="#ffffff"
+            stroke="var(--surface)"
             strokeWidth="2.6"
           />
 
@@ -314,7 +314,7 @@ export function PostcardArt({
           <g opacity=".92">
             <path d="M46 77h12l-4 5H42Z" fill="#94bcff" />
             <path d="M62 77h12l-4 5H58Z" fill="#a2dece" />
-            <path d="M78 77h12l-4 5H74Z" fill="#f5c8a2" />
+            <path d="M78 77h12l-4 5H74Z" fill="var(--apricot-stroke)" />
             <path d="M94 77h12l-4 5H90Z" fill="#d2bcf7" />
           </g>
 
@@ -328,12 +328,12 @@ export function PostcardArt({
             width="44"
             height="15"
             rx="7.5"
-            fill="#e3f5ef"
+            fill="var(--mint-bg)"
             stroke="#85cbb7"
             strokeWidth="1.2"
           />
           <circle cx="52.5" cy="102.5" r="2.6" fill="#2e8b76" />
-          <path d="M59 102.5h21" stroke="#205b50" strokeWidth="2.1" />
+          <path d="M59 102.5h21" stroke="var(--mint-text)" strokeWidth="2.1" />
 
           <path d="M45 124h68" stroke="#383942" strokeWidth="2.2" opacity=".78" />
           <path d="M45 137h74" stroke="#98a2b2" strokeWidth="1.9" />
@@ -345,7 +345,7 @@ export function PostcardArt({
               width="58"
               height="19"
               rx="6"
-              fill="#fff1e6"
+              fill="var(--apricot-bg)"
               stroke="#eab992"
               strokeWidth="1.25"
             />
@@ -353,13 +353,13 @@ export function PostcardArt({
               cx="11"
               cy="9.5"
               r="4"
-              fill="#f5c8a2"
-              stroke="#784126"
+              fill="var(--apricot-stroke)"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.2"
             />
             <path
               d="M21 9.5h28"
-              stroke="#784126"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.8"
               opacity=".82"
             />
@@ -374,7 +374,7 @@ export function PostcardArt({
               width="46"
               height="54"
               rx="4"
-              fill="#ffffff"
+              fill="var(--surface)"
               stroke="#383942"
               strokeWidth="1.75"
               strokeDasharray="3.2 2.4"
@@ -395,7 +395,7 @@ export function PostcardArt({
               cx="31.5"
               cy="14"
               r="5"
-              fill="#ffe2cc"
+              fill="var(--apricot-deep)"
               stroke="#d98c57"
               strokeWidth="1.15"
             />
@@ -403,32 +403,32 @@ export function PostcardArt({
             <path
               d="M9.5 39V25.5h27V39Z"
               fill="#e5a676"
-              stroke="#784126"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.25"
             />
             <path
               d="M12.5 25.5v-3.5h21v3.5"
-              fill="#f5c8a2"
-              stroke="#784126"
+              fill="var(--apricot-stroke)"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.2"
             />
             {/* Center dome & flanking minarets */}
             <path
               d="M19 22a4 3.6 0 0 1 8 0"
-              fill="#ffe2cc"
-              stroke="#784126"
+              fill="var(--apricot-deep)"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.2"
             />
             <path
               d="M11 25.5v-5.5m24 5.5v-5.5"
-              stroke="#784126"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.5"
             />
             {/* Central Gateway Arch */}
             <path
               d="M18.5 39v-7.5a4.5 4.8 0 0 1 9 0V39Z"
               fill="#d4e7ff"
-              stroke="#784126"
+              stroke="var(--apricot-ink)"
               strokeWidth="1.2"
             />
             {/* Arabian Sea waves */}
@@ -463,7 +463,7 @@ export function PostcardArt({
               strokeWidth=".9"
               strokeDasharray="2 2"
             />
-            <path d="M-8 -1.5h16M-6 2.5h12" stroke="#205b50" strokeWidth="1.3" />
+            <path d="M-8 -1.5h16M-6 2.5h12" stroke="var(--mint-text)" strokeWidth="1.3" />
             {/* Wavy postal cancellation lines crossing onto stamp */}
             <path
               d="M17 -6q5-2.6 10 0t10 0M17 -1q5-2.6 10 0t10 0M17 4q5-2.6 10 0t10 0"
@@ -479,7 +479,7 @@ export function PostcardArt({
         </g>
       </svg>
 
-      <div className="self-end rounded-[5px] bg-[#e3f5ef]/80 px-1.5 py-0.5 text-[12px] leading-[1.2] font-[540] tracking-[-0.01em] text-[#205b50]">
+      <div className="self-end rounded-[5px] bg-[var(--mint-bg)] px-1.5 py-0.5 text-[12px] leading-[1.2] font-[540] tracking-[-0.01em] text-[var(--mint-text)]">
         Shreyansh Singh · Mumbai
       </div>
     </div>

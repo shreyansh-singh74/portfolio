@@ -3,6 +3,7 @@ import { Bricolage_Grotesque, Geist_Mono, Hanken_Grotesk } from "next/font/googl
 import "./globals.css";
 import { Navbar } from "@/components/shell/Navbar";
 import { Footer } from "@/components/shell/Footer";
+import { ThemeProvider } from "@/components/theme";
 import { SITE_NAME, SITE_URL } from "@/constants";
 
 const bricolage = Bricolage_Grotesque({
@@ -51,14 +52,17 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${bricolage.variable} ${hanken.variable} ${geistMono.variable}`}
     >
-      <body className="min-h-dvh bg-[#f8f8f8] text-[#222] antialiased">
-        <div id="top" className="site-stage flex min-h-dvh flex-col py-5 sm:py-8">
-          <Navbar />
-          <main className="site-wrap flex-1">{children}</main>
-          <Footer />
-        </div>
+      <body className="min-h-dvh antialiased">
+        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+          <div id="top" className="site-stage flex min-h-dvh flex-col py-5 sm:py-8">
+            <Navbar />
+            <main className="site-wrap flex-1">{children}</main>
+            <Footer />
+          </div>
+        </ThemeProvider>
       </body>
     </html>
   );

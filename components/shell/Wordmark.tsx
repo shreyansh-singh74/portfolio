@@ -199,7 +199,7 @@ export function Wordmark({ className = "" }: WordmarkProps) {
           ? "श्रेयांश सिंह. Switch to English"
           : "Shreyansh Singh. Switch to Hindi"
       }
-      className={`relative grid h-[44px] w-[min(179px,calc(100%-126px))] shrink-0 cursor-pointer appearance-none place-items-center rounded-[6px] border-0 bg-transparent p-0 text-[#222222] touch-manipulation select-none [-webkit-tap-highlight-color:transparent] focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-[#555555] sm:w-[179px] ${className}`}
+      className={`relative grid h-[44px] w-[min(179px,calc(100%-126px))] shrink-0 cursor-pointer appearance-none place-items-center rounded-[6px] border-0 bg-transparent p-0 text-[var(--ink)] touch-manipulation select-none [-webkit-tap-highlight-color:transparent] focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-[var(--focus-ring)] sm:w-[179px] ${className}`}
     >
       <span
         className="pointer-events-none absolute inset-y-0 left-0 grid w-full place-items-center"

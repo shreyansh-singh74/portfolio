@@ -146,18 +146,18 @@ export default function ContactPage() {
           <span>Mumbai, India · Open for 2027 roles</span>
         </div>
 
-        <h1 className="font-display text-[clamp(30px,4.4cqi,44px)] leading-[1.08] font-semibold tracking-[-0.038em] text-balance text-[#222222]">
+        <h1 className="font-display text-[clamp(30px,4.4cqi,44px)] leading-[1.08] font-semibold tracking-[-0.038em] text-balance text-[var(--ink)]">
           Get in touch
         </h1>
 
-        <p className="max-w-[60ch] text-[clamp(14.5px,1.55cqi,16px)] leading-[1.5] tracking-[-0.01em] text-[#575757] text-pretty">
+        <p className="max-w-[60ch] text-[clamp(14.5px,1.55cqi,16px)] leading-[1.5] tracking-[-0.01em] text-[var(--muted-ink)] text-pretty">
           Available for graduate SDE&#8209;1, backend engineering, and SDE intern roles. Email is the fastest way to reach me.
         </p>
       </header>
 
       <section
         aria-label="Direct contact postcard"
-        className="mt-6 grid overflow-hidden rounded-[20px] border border-[#e2e2e2] bg-white shadow-[0_2px_6px_rgba(0,0,0,0.02),0_10px_26px_-18px_rgba(0,0,0,0.09)] md:grid-cols-[minmax(0,1.38fr)_minmax(264px,0.9fr)]"
+        className="mt-6 grid overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--surface)] shadow-[0_2px_6px_rgba(0,0,0,0.02),0_10px_26px_-18px_rgba(0,0,0,0.09)] md:grid-cols-[minmax(0,1.38fr)_minmax(264px,0.9fr)]"
       >
         {/* Mobile postal strip */}
         <div className="md:hidden">
@@ -169,18 +169,18 @@ export default function ContactPage() {
             Direct inbox
           </div>
 
-          <h2 className="font-display text-[clamp(21px,2.5cqi,27px)] leading-[1.18] font-semibold tracking-[-0.03em] text-balance text-[#222222]">
+          <h2 className="font-display text-[clamp(21px,2.5cqi,27px)] leading-[1.18] font-semibold tracking-[-0.03em] text-balance text-[var(--ink)]">
             Write directly — no contact forms.
           </h2>
 
-          <p className="-mt-1 max-w-[48ch] text-[14.5px] leading-[1.48] tracking-[-0.01em] text-[#575757]">
+          <p className="-mt-1 max-w-[48ch] text-[14.5px] leading-[1.48] tracking-[-0.01em] text-[var(--muted-ink)]">
             Open your mail client directly, copy my address in one click, or grab my résumé PDF.
           </p>
 
           <div className="mt-0.5 flex flex-wrap items-center gap-[9px]">
             <a
               href={`mailto:${CONTACT_EMAIL}`}
-              className="pressable inline-flex min-h-[42px] max-w-full items-center justify-center gap-2 rounded-[11px] bg-[#222222] px-4 text-[14px] leading-[1.2] font-medium tracking-[-0.012em] text-white hover:bg-[#3a3a3a]"
+              className="pressable inline-flex min-h-[42px] max-w-full items-center justify-center gap-2 rounded-[11px] bg-[var(--ink)] px-4 text-[14px] leading-[1.2] font-medium tracking-[-0.012em] text-[var(--paper)] hover:bg-[var(--ink-hover)]"
             >
               <svg
                 className="h-4 w-4 shrink-0"
@@ -202,7 +202,7 @@ export default function ContactPage() {
 
             <Link
               href="/resume"
-              className="group pressable inline-flex min-h-[42px] items-center gap-1.5 rounded-[11px] border border-[#e2e2e2] bg-[#f8f8f8] px-[13px] text-[13.5px] leading-[1.2] font-medium tracking-[-0.012em] text-[#222222] hover:border-[var(--lav-border)] hover:bg-[var(--lav-bg)] hover:text-[var(--lav-ink)]"
+              className="group pressable inline-flex min-h-[42px] items-center gap-1.5 rounded-[11px] border border-[var(--line)] bg-[var(--paper)] px-[13px] text-[13.5px] leading-[1.2] font-medium tracking-[-0.012em] text-[var(--ink)] hover:border-[var(--lav-border)] hover:bg-[var(--lav-bg)] hover:text-[var(--lav-ink)]"
             >
               <svg
                 className="h-4 w-4 shrink-0"
@@ -235,9 +235,9 @@ export default function ContactPage() {
 
           <div
             aria-label="Location and graduation context"
-            className="mt-1 flex flex-wrap items-center gap-2 border-t border-[#ececec] pt-3.5"
+            className="mt-1 flex flex-wrap items-center gap-2 border-t border-[var(--line-soft)] pt-3.5"
           >
-            <span className="inline-flex items-center gap-[7px] rounded-[9px] border border-[#e7e7e7] bg-[#f8f8f8] px-[11px] py-1.5 text-[12.8px] leading-[1.2] font-medium tracking-[-0.01em] text-[#575757]">
+            <span className="inline-flex items-center gap-[7px] rounded-[9px] border border-[var(--line-soft)] bg-[var(--paper)] px-[11px] py-1.5 text-[12.8px] leading-[1.2] font-medium tracking-[-0.01em] text-[var(--muted-ink)]">
               <svg
                 className="h-3.5 w-3.5 shrink-0 text-[var(--mint-text)]"
                 viewBox="0 0 16 16"
@@ -254,7 +254,7 @@ export default function ContactPage() {
               <span>Mumbai, IST (UTC+5:30)</span>
             </span>
 
-            <span className="inline-flex items-center gap-[7px] rounded-[9px] border border-[#e7e7e7] bg-[#f8f8f8] px-[11px] py-1.5 text-[12.8px] leading-[1.2] font-medium tracking-[-0.01em] text-[#575757]">
+            <span className="inline-flex items-center gap-[7px] rounded-[9px] border border-[var(--line-soft)] bg-[var(--paper)] px-[11px] py-1.5 text-[12.8px] leading-[1.2] font-medium tracking-[-0.01em] text-[var(--muted-ink)]">
               <svg
                 className="h-3.5 w-3.5 shrink-0 text-[var(--mint-text)]"
                 viewBox="0 0 16 16"
@@ -283,16 +283,16 @@ export default function ContactPage() {
         <div className="mb-3 flex items-baseline justify-between gap-3 px-0.5">
           <h2
             id="where-else-heading"
-            className="font-display text-[clamp(18px,2.2cqi,22px)] leading-[1.2] font-semibold tracking-[-0.028em] text-[#222222]"
+            className="font-display text-[clamp(18px,2.2cqi,22px)] leading-[1.2] font-semibold tracking-[-0.028em] text-[var(--ink)]"
           >
             Where else to find me
           </h2>
-          <span className="text-[12.5px] font-medium text-[#6b6b6b]">
+          <span className="text-[12.5px] font-medium text-[var(--soft-ink)]">
             {SOCIAL_LINKS.length} verified profiles
           </span>
         </div>
 
-        <div className="divide-y divide-[#ececec] overflow-hidden rounded-[18px] border border-[#e2e2e2] bg-white shadow-[0_2px_6px_rgba(0,0,0,0.02),0_10px_26px_-20px_rgba(0,0,0,0.09)]">
+        <div className="divide-y divide-[var(--line-soft)] overflow-hidden rounded-[18px] border border-[var(--line)] bg-[var(--surface)] shadow-[0_2px_6px_rgba(0,0,0,0.02),0_10px_26px_-20px_rgba(0,0,0,0.09)]">
           {SOCIAL_LINKS.map((link) => {
             const meta = SOCIAL_META[link.name] ?? {
               tone: "mint" as PastelTone,
@@ -306,7 +306,7 @@ export default function ContactPage() {
                 href={link.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className={`group grid min-h-[68px] grid-cols-[40px_minmax(0,1fr)_auto] items-center gap-3.5 bg-white px-4 py-3.5 transition-[background-color,transform] duration-150 ease-[var(--ease-out)] active:scale-[0.992] sm:px-[18px] sm:py-[15px] ${toneStyle.rowHover}`}
+                className={`group grid min-h-[68px] grid-cols-[40px_minmax(0,1fr)_auto] items-center gap-3.5 bg-[var(--surface)] px-4 py-3.5 transition-[background-color,transform] duration-150 ease-[var(--ease-out)] active:scale-[0.992] sm:px-[18px] sm:py-[15px] ${toneStyle.rowHover}`}
               >
                 <span
                   aria-hidden="true"
@@ -318,23 +318,23 @@ export default function ContactPage() {
                 <span className="flex min-w-0 flex-col gap-[3px]">
                   <span className="flex flex-wrap items-baseline gap-x-[9px] gap-y-1">
                     <span
-                      className={`text-[15px] leading-[1.2] font-semibold tracking-[-0.014em] text-[#222222] transition-colors duration-150 ease-out ${toneStyle.inkHover}`}
+                      className={`text-[15px] leading-[1.2] font-semibold tracking-[-0.014em] text-[var(--ink)] transition-colors duration-150 ease-out ${toneStyle.inkHover}`}
                     >
                       {link.name}
                     </span>
                     <span
-                      className={`font-mono-code text-[12.5px] leading-[1.2] font-medium text-[#6b6b6b] transition-colors duration-150 ease-out ${toneStyle.inkHover}`}
+                      className={`font-mono-code text-[12.5px] leading-[1.2] font-medium text-[var(--soft-ink)] transition-colors duration-150 ease-out ${toneStyle.inkHover}`}
                     >
                       {link.username}
                     </span>
                   </span>
-                  <span className="text-[13.5px] leading-[1.42] tracking-[-0.008em] text-[#575757]">
+                  <span className="text-[13.5px] leading-[1.42] tracking-[-0.008em] text-[var(--muted-ink)]">
                     {meta.desc}
                   </span>
                 </span>
 
                 <span
-                  className={`inline-flex items-center gap-1.5 text-[12.8px] leading-[1.2] font-medium whitespace-nowrap text-[#6b6b6b] transition-colors duration-150 ease-out ${toneStyle.inkHover}`}
+                  className={`inline-flex items-center gap-1.5 text-[12.8px] leading-[1.2] font-medium whitespace-nowrap text-[var(--soft-ink)] transition-colors duration-150 ease-out ${toneStyle.inkHover}`}
                 >
                   <span className="hidden sm:inline">Open</span>
                   <svg

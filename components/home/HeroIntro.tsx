@@ -359,7 +359,7 @@ export function HeroIntro() {
       <div className="mx-auto grid w-full max-w-[1080px] grid-cols-1 gap-y-4 py-[18px] md:grid-cols-[61%_35%] md:items-center md:gap-x-[4%] md:gap-y-0 md:pt-[clamp(28px,4.4cqi,52px)] md:pb-[clamp(14px,2.8cqi,32px)]">
         {/* Left copy + synced project notes */}
         <div className="min-w-0">
-          <h1 className="font-display m-0 p-0 text-[clamp(16px,6.15cqi,28px)] leading-[1.42] font-[535] tracking-[-0.033em] text-[#222222] md:text-[clamp(26px,4.18cqi,45px)] md:leading-[1.41] md:tracking-[-0.036em]">
+          <h1 className="font-display m-0 p-0 text-[clamp(16px,6.15cqi,28px)] leading-[1.42] font-[535] tracking-[-0.033em] text-[var(--ink)] md:text-[clamp(26px,4.18cqi,45px)] md:leading-[1.41] md:tracking-[-0.036em]">
             <span className="block">I’m a developer in Mumbai.</span>{" "}
             <span className="block">
               I built a{" "}
@@ -378,7 +378,7 @@ export function HeroIntro() {
                   search engine
                   <span
                     aria-hidden="true"
-                    className={`pointer-events-none absolute inset-x-0 bottom-[0.16em] -z-10 h-[0.15em] rounded-[70%_35%_60%_25%] bg-[#bdd6ff] transition-transform duration-[180ms] ease-[var(--ease-out)] ${
+                    className={`pointer-events-none absolute inset-x-0 bottom-[0.16em] -z-10 h-[0.15em] rounded-[70%_35%_60%_25%] bg-[var(--blue-stroke)] transition-transform duration-[180ms] ease-[var(--ease-out)] ${
                       isSearch
                         ? "[transform:rotate(-1.2deg)_scaleY(1.68)]"
                         : "[transform:rotate(-1.2deg)]"
@@ -404,7 +404,7 @@ export function HeroIntro() {
                   pronunciation coach
                   <span
                     aria-hidden="true"
-                    className={`pointer-events-none absolute inset-x-0 bottom-[0.16em] -z-10 h-[0.15em] rounded-[70%_35%_60%_25%] bg-[#a8e4d6] transition-transform duration-[180ms] ease-[var(--ease-out)] ${
+                    className={`pointer-events-none absolute inset-x-0 bottom-[0.16em] -z-10 h-[0.15em] rounded-[70%_35%_60%_25%] bg-[var(--mint-stroke)] transition-transform duration-[180ms] ease-[var(--ease-out)] ${
                       isSpeech
                         ? "[transform:rotate(-1.2deg)_scaleY(1.68)]"
                         : "[transform:rotate(-1.2deg)]"
@@ -426,7 +426,7 @@ export function HeroIntro() {
               data-panel="search"
               aria-hidden={!isSearch}
               inert={!isSearch}
-              className={`col-start-1 row-start-1 flex flex-col justify-between gap-2.5 rounded-[13px] bg-[#ebf3ff] px-[15px] py-[13px] text-[14.5px] leading-[1.44] font-[470] tracking-[-0.012em] text-[#27496f] md:gap-[11px] md:px-[18px] md:pt-[15px] md:pb-[14px] md:text-[clamp(14.5px,1.55cqi,16px)] ${
+              className={`col-start-1 row-start-1 flex flex-col justify-between gap-2.5 rounded-[13px] bg-[var(--blue-bg)] px-[15px] py-[13px] text-[14.5px] leading-[1.44] font-[470] tracking-[-0.012em] text-[var(--blue-text)] md:gap-[11px] md:px-[18px] md:pt-[15px] md:pb-[14px] md:text-[clamp(14.5px,1.55cqi,16px)] ${
                 isSearch
                   ? "visible translate-y-0 scale-100 opacity-100 [transition:opacity_180ms_var(--ease-out),transform_180ms_var(--ease-out),visibility_0s_linear_0s]"
                   : "pointer-events-none invisible translate-y-[4px] scale-[0.985] opacity-0 motion-reduce:translate-y-0 motion-reduce:scale-100 [transition:opacity_150ms_var(--ease-out),transform_150ms_var(--ease-out),visibility_0s_linear_150ms]"
@@ -443,7 +443,7 @@ export function HeroIntro() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="View VectoRex on GitHub (opens in a new tab)"
-                  className="group inline-flex min-h-[40px] items-center gap-[5px] rounded-[9px] border border-[#c9ddfb] bg-white px-[13px] py-2 text-[14px] leading-[1.2] font-semibold tracking-[-0.01em] text-[#1e4680] no-underline shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-[background-color,border-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.97] motion-reduce:active:scale-100 md:min-h-[34px] md:px-3 md:py-1.5 md:text-[13.5px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#9ec0f7] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f8fbff] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#27496f]"
+                  className="group inline-flex min-h-[40px] items-center gap-[5px] rounded-[9px] border border-[var(--blue-border)] bg-[var(--surface)] px-[13px] py-2 text-[14px] leading-[1.2] font-semibold tracking-[-0.01em] text-[var(--blue-ink)] no-underline shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-[background-color,border-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.97] motion-reduce:active:scale-100 md:min-h-[34px] md:px-3 md:py-1.5 md:text-[13.5px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--blue-stroke)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--blue-bg)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--blue-text)]"
                 >
                   <span>View on GitHub</span>
                   <ExtArrowIcon />
@@ -456,7 +456,7 @@ export function HeroIntro() {
               data-panel="speech"
               aria-hidden={!isSpeech}
               inert={!isSpeech}
-              className={`col-start-1 row-start-1 flex flex-col justify-between gap-2.5 rounded-[13px] bg-[#e3f5ef] px-[15px] py-[13px] text-[14.5px] leading-[1.44] font-[470] tracking-[-0.012em] text-[#205b50] md:gap-[11px] md:px-[18px] md:pt-[15px] md:pb-[14px] md:text-[clamp(14.5px,1.55cqi,16px)] ${
+              className={`col-start-1 row-start-1 flex flex-col justify-between gap-2.5 rounded-[13px] bg-[var(--mint-bg)] px-[15px] py-[13px] text-[14.5px] leading-[1.44] font-[470] tracking-[-0.012em] text-[var(--mint-text)] md:gap-[11px] md:px-[18px] md:pt-[15px] md:pb-[14px] md:text-[clamp(14.5px,1.55cqi,16px)] ${
                 isSpeech
                   ? "visible translate-y-0 scale-100 opacity-100 [transition:opacity_180ms_var(--ease-out),transform_180ms_var(--ease-out),visibility_0s_linear_0s]"
                   : "pointer-events-none invisible translate-y-[4px] scale-[0.985] opacity-0 motion-reduce:translate-y-0 motion-reduce:scale-100 [transition:opacity_150ms_var(--ease-out),transform_150ms_var(--ease-out),visibility_0s_linear_150ms]"
@@ -473,7 +473,7 @@ export function HeroIntro() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Try TalkFlow live demo (opens in a new tab)"
-                  className="group inline-flex min-h-[40px] items-center gap-[5px] rounded-[9px] border border-[#b6e3d4] bg-white px-[13px] py-2 text-[14px] leading-[1.2] font-semibold tracking-[-0.01em] text-[#175045] no-underline shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-[background-color,border-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.97] motion-reduce:active:scale-100 md:min-h-[34px] md:px-3 md:py-1.5 md:text-[13.5px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#87ceb8] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f5fcf9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#205b50]"
+                  className="group inline-flex min-h-[40px] items-center gap-[5px] rounded-[9px] border border-[var(--mint-border)] bg-[var(--surface)] px-[13px] py-2 text-[14px] leading-[1.2] font-semibold tracking-[-0.01em] text-[var(--mint-ink)] no-underline shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition-[background-color,border-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.97] motion-reduce:active:scale-100 md:min-h-[34px] md:px-3 md:py-1.5 md:text-[13.5px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--mint-stroke)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--mint-deep)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--mint-text)]"
                 >
                   <span>Try TalkFlow</span>
                   <ExtArrowIcon />
@@ -483,7 +483,7 @@ export function HeroIntro() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="View TalkFlow source on GitHub (opens in a new tab)"
-                  className="group inline-flex min-h-[40px] items-center gap-[5px] rounded-[9px] px-3 py-2 text-[14px] leading-[1.2] font-[570] tracking-[-0.01em] text-[#205b50] no-underline transition-[background-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.97] motion-reduce:active:scale-100 md:min-h-[34px] md:px-2.5 md:py-1.5 md:text-[13.5px] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#cfede3] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#205b50]"
+                  className="group inline-flex min-h-[40px] items-center gap-[5px] rounded-[9px] px-3 py-2 text-[14px] leading-[1.2] font-[570] tracking-[-0.01em] text-[var(--mint-text)] no-underline transition-[background-color,color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.97] motion-reduce:active:scale-100 md:min-h-[34px] md:px-2.5 md:py-1.5 md:text-[13.5px] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--mint-deep)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--mint-text)]"
                 >
                   <span>GitHub</span>
                   <ExtArrowIcon />
@@ -515,8 +515,8 @@ export function HeroIntro() {
           >
             <defs>
               <linearGradient id={frontId} x1="0" y1="0" x2=".7" y2="1">
-                <stop stopColor="#fff" />
-                <stop offset="1" stopColor="#e1e2ee" />
+                <stop stopColor="var(--surface)" />
+                <stop offset="1" stopColor="var(--line-soft)" />
               </linearGradient>
               <linearGradient id={edgeId} x1="0" y1="0" x2=".5" y2="1">
                 <stop stopColor="#dadcee" />
@@ -623,7 +623,7 @@ export function HeroIntro() {
               />
               <path
                 d="M4 87V12q0-8 8-8h118"
-                stroke="#fff"
+                stroke="var(--surface)"
                 strokeWidth="3"
               />
               <rect
@@ -722,7 +722,7 @@ export function HeroIntro() {
 
               <path
                 d="M22 60V31q0-7 6-7l61-1Z"
-                fill="#fff"
+                fill="var(--surface)"
                 className="opacity-[0.038] transition-opacity duration-[160ms] ease-out [@media(hover:hover)_and_(pointer:fine)]:group-hover:opacity-[0.11]"
               />
               <rect

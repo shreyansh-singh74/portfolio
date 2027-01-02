@@ -74,11 +74,11 @@ const TONE_CLASSES: Record<
   blue: {
     headerBg: "bg-[var(--blue-bg)] border-[var(--blue-border)]",
     border: "border-[var(--blue-border)]",
-    tag: "bg-white/75 border-[var(--blue-border)] text-[var(--blue-ink)]",
-    pill: "bg-white/75 border-[var(--blue-border)] text-[var(--blue-text)]",
-    pillStrong: "bg-white border-[var(--blue-border)] text-[var(--blue-ink)]",
+    tag: "bg-[var(--surface)] border-[var(--blue-border)] text-[var(--blue-ink)]",
+    pill: "bg-[var(--surface)] border-[var(--blue-border)] text-[var(--blue-text)]",
+    pillStrong: "bg-[var(--surface)] border-[var(--blue-border)] text-[var(--blue-ink)]",
     secondaryCta:
-      "bg-white border-[var(--blue-border)] text-[var(--blue-ink)] hover:bg-[var(--blue-deep)]",
+      "bg-[var(--surface)] border-[var(--blue-border)] text-[var(--blue-ink)] hover:bg-[var(--blue-deep)]",
     bulletDot: "bg-[var(--blue-deep)] border-[var(--blue-ink)]",
     specShell: "bg-[var(--blue-bg)] border-[var(--blue-border)]",
     specDot: "bg-[var(--blue-deep)] border-[var(--blue-ink)]",
@@ -93,11 +93,11 @@ const TONE_CLASSES: Record<
   mint: {
     headerBg: "bg-[var(--mint-bg)] border-[var(--mint-border)]",
     border: "border-[var(--mint-border)]",
-    tag: "bg-white/75 border-[var(--mint-border)] text-[var(--mint-ink)]",
-    pill: "bg-white/75 border-[var(--mint-border)] text-[var(--mint-text)]",
-    pillStrong: "bg-white border-[var(--mint-border)] text-[var(--mint-ink)]",
+    tag: "bg-[var(--surface)] border-[var(--mint-border)] text-[var(--mint-ink)]",
+    pill: "bg-[var(--surface)] border-[var(--mint-border)] text-[var(--mint-text)]",
+    pillStrong: "bg-[var(--surface)] border-[var(--mint-border)] text-[var(--mint-ink)]",
     secondaryCta:
-      "bg-white border-[var(--mint-border)] text-[var(--mint-ink)] hover:bg-[var(--mint-deep)]",
+      "bg-[var(--surface)] border-[var(--mint-border)] text-[var(--mint-ink)] hover:bg-[var(--mint-deep)]",
     bulletDot: "bg-[var(--mint-deep)] border-[var(--mint-ink)]",
     specShell: "bg-[var(--mint-bg)] border-[var(--mint-border)]",
     specDot: "bg-[var(--mint-deep)] border-[var(--mint-ink)]",
@@ -112,11 +112,11 @@ const TONE_CLASSES: Record<
   apricot: {
     headerBg: "bg-[var(--apricot-bg)] border-[var(--apricot-border)]",
     border: "border-[var(--apricot-border)]",
-    tag: "bg-white/75 border-[var(--apricot-border)] text-[var(--apricot-ink)]",
-    pill: "bg-white/75 border-[var(--apricot-border)] text-[var(--apricot-text)]",
-    pillStrong: "bg-white border-[var(--apricot-border)] text-[var(--apricot-ink)]",
+    tag: "bg-[var(--surface)] border-[var(--apricot-border)] text-[var(--apricot-ink)]",
+    pill: "bg-[var(--surface)] border-[var(--apricot-border)] text-[var(--apricot-text)]",
+    pillStrong: "bg-[var(--surface)] border-[var(--apricot-border)] text-[var(--apricot-ink)]",
     secondaryCta:
-      "bg-white border-[var(--apricot-border)] text-[var(--apricot-ink)] hover:bg-[var(--apricot-deep)]",
+      "bg-[var(--surface)] border-[var(--apricot-border)] text-[var(--apricot-ink)] hover:bg-[var(--apricot-deep)]",
     bulletDot: "bg-[var(--apricot-deep)] border-[var(--apricot-ink)]",
     specShell: "bg-[var(--apricot-bg)] border-[var(--apricot-border)]",
     specDot: "bg-[var(--apricot-deep)] border-[var(--apricot-ink)]",
@@ -131,11 +131,11 @@ const TONE_CLASSES: Record<
   lav: {
     headerBg: "bg-[var(--lav-bg)] border-[var(--lav-border)]",
     border: "border-[var(--lav-border)]",
-    tag: "bg-white/75 border-[var(--lav-border)] text-[var(--lav-ink)]",
-    pill: "bg-white/75 border-[var(--lav-border)] text-[var(--lav-text)]",
-    pillStrong: "bg-white border-[var(--lav-border)] text-[var(--lav-ink)]",
+    tag: "bg-[var(--surface)] border-[var(--lav-border)] text-[var(--lav-ink)]",
+    pill: "bg-[var(--surface)] border-[var(--lav-border)] text-[var(--lav-text)]",
+    pillStrong: "bg-[var(--surface)] border-[var(--lav-border)] text-[var(--lav-ink)]",
     secondaryCta:
-      "bg-white border-[var(--lav-border)] text-[var(--lav-ink)] hover:bg-[var(--lav-deep)]",
+      "bg-[var(--surface)] border-[var(--lav-border)] text-[var(--lav-ink)] hover:bg-[var(--lav-deep)]",
     bulletDot: "bg-[var(--lav-deep)] border-[var(--lav-ink)]",
     specShell: "bg-[var(--lav-bg)] border-[var(--lav-border)]",
     specDot: "bg-[var(--lav-deep)] border-[var(--lav-ink)]",
@@ -280,12 +280,12 @@ function CaseIcon({ id, title, tone }: { id: string; title: string; tone: Pastel
         strokeLinejoin="round"
         aria-hidden="true"
       >
-        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="#dceaff" stroke="#383942" strokeWidth="1.4" />
-        <path d="M7.5 18.5 12 11.5 16.5 15.5 20.5 9.5" stroke="#234f99" strokeWidth="1.8" />
-        <circle cx="7.5" cy="18.5" r="2.1" fill="#fff" stroke="#234f99" strokeWidth="1.4" />
-        <circle cx="12" cy="11.5" r="2.1" fill="#fff" stroke="#234f99" strokeWidth="1.4" />
-        <circle cx="16.5" cy="15.5" r="2.1" fill="#fff" stroke="#234f99" strokeWidth="1.4" />
-        <circle cx="20.5" cy="9.5" r="2.4" fill="#4986e9" stroke="#234f99" strokeWidth="1.4" />
+        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="var(--blue-deep)" stroke="#383942" strokeWidth="1.4" />
+        <path d="M7.5 18.5 12 11.5 16.5 15.5 20.5 9.5" stroke="var(--blue-ink)" strokeWidth="1.8" />
+        <circle cx="7.5" cy="18.5" r="2.1" fill="var(--surface)" stroke="var(--blue-ink)" strokeWidth="1.4" />
+        <circle cx="12" cy="11.5" r="2.1" fill="var(--surface)" stroke="var(--blue-ink)" strokeWidth="1.4" />
+        <circle cx="16.5" cy="15.5" r="2.1" fill="var(--surface)" stroke="var(--blue-ink)" strokeWidth="1.4" />
+        <circle cx="20.5" cy="9.5" r="2.4" fill="#4986e9" stroke="var(--blue-ink)" strokeWidth="1.4" />
       </svg>
     );
   }
@@ -299,8 +299,8 @@ function CaseIcon({ id, title, tone }: { id: string; title: string; tone: Pastel
         strokeLinejoin="round"
         aria-hidden="true"
       >
-        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="#cfede3" stroke="#383942" strokeWidth="1.4" />
-        <path d="M7.5 12v4M10.7 9.5v9M14 7.5v13M17.3 10.5v7M20.5 12.2v3.6" stroke="#175045" strokeWidth="2" />
+        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="var(--mint-deep)" stroke="#383942" strokeWidth="1.4" />
+        <path d="M7.5 12v4M10.7 9.5v9M14 7.5v13M17.3 10.5v7M20.5 12.2v3.6" stroke="var(--mint-ink)" strokeWidth="2" />
         <circle cx="14" cy="7.5" r="1.4" fill="#e05a3a" />
       </svg>
     );
@@ -315,9 +315,9 @@ function CaseIcon({ id, title, tone }: { id: string; title: string; tone: Pastel
         strokeLinejoin="round"
         aria-hidden="true"
       >
-        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="#ffe2cc" stroke="#383942" strokeWidth="1.4" />
+        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="var(--apricot-deep)" stroke="#383942" strokeWidth="1.4" />
         <path d="M6.8 13.5 14 7.8l7.2 5.7" stroke="#383942" strokeWidth="1.7" />
-        <path d="M9 12.2v7.6q0 1.2 1.2 1.2h7.6q1.2 0 1.2-1.2v-7.6" fill="#fff" stroke="#784126" strokeWidth="1.4" />
+        <path d="M9 12.2v7.6q0 1.2 1.2 1.2h7.6q1.2 0 1.2-1.2v-7.6" fill="var(--surface)" stroke="var(--apricot-ink)" strokeWidth="1.4" />
         <path d="M11.7 16.2 13.4 17.9 16.8 14.3" stroke="#1b7f69" strokeWidth="1.7" />
       </svg>
     );
@@ -332,11 +332,11 @@ function CaseIcon({ id, title, tone }: { id: string; title: string; tone: Pastel
         strokeLinejoin="round"
         aria-hidden="true"
       >
-        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="#e3d7fb" stroke="#383942" strokeWidth="1.4" />
-        <circle cx="9.5" cy="9.5" r="2.2" fill="#fff" stroke="#5b3c90" strokeWidth="1.4" />
-        <circle cx="9.5" cy="18.5" r="2.2" fill="#fff" stroke="#5b3c90" strokeWidth="1.4" />
-        <circle cx="18.5" cy="17.5" r="2.2" fill="#b9a0ef" stroke="#5b3c90" strokeWidth="1.4" />
-        <path d="M9.5 11.8v4.4M11.8 10.2q5.8.6 6.7 5" stroke="#5b3c90" strokeWidth="1.55" />
+        <rect x="2.5" y="2.5" width="23" height="23" rx="7" fill="var(--lav-deep)" stroke="#383942" strokeWidth="1.4" />
+        <circle cx="9.5" cy="9.5" r="2.2" fill="var(--surface)" stroke="var(--lav-ink)" strokeWidth="1.4" />
+        <circle cx="9.5" cy="18.5" r="2.2" fill="var(--surface)" stroke="var(--lav-ink)" strokeWidth="1.4" />
+        <circle cx="18.5" cy="17.5" r="2.2" fill="#b9a0ef" stroke="var(--lav-ink)" strokeWidth="1.4" />
+        <path d="M9.5 11.8v4.4M11.8 10.2q5.8.6 6.7 5" stroke="var(--lav-ink)" strokeWidth="1.55" />
       </svg>
     );
   }
@@ -402,7 +402,7 @@ export function ProjectCaseStudy({
       <div className="mb-3.5 flex flex-wrap items-center justify-between gap-2.5">
         <Link
           href="/projects"
-          className="group pressable inline-flex min-h-[40px] items-center gap-1.5 rounded-[10px] border border-[#e2e2e2] bg-white px-3 py-1.5 text-[13.4px] leading-[1.2] font-medium tracking-[-0.01em] text-[#222222] shadow-[0_1px_2px_rgba(0,0,0,0.025)] hover:border-[#d4d4da] hover:bg-[#f3f3f5] sm:min-h-[36px]"
+          className="group pressable inline-flex min-h-[40px] items-center gap-1.5 rounded-[10px] border border-[var(--line)] bg-[var(--surface)] px-3 py-1.5 text-[13.4px] leading-[1.2] font-medium tracking-[-0.01em] text-[var(--ink)] shadow-[0_1px_2px_rgba(0,0,0,0.025)] hover:border-[var(--border-strong)] hover:bg-[var(--surface-soft)] sm:min-h-[36px]"
         >
           <svg
             className="h-[14px] w-[14px] shrink-0 transition-transform duration-150 ease-[var(--ease-out)] group-hover:-translate-x-0.5"
@@ -419,7 +419,7 @@ export function ProjectCaseStudy({
           <span>Back to Projects</span>
         </Link>
 
-        <span className="font-mono-code inline-flex max-w-full items-center truncate rounded-lg border border-[#e2e2e6] bg-[#efefef] px-2.5 py-[5px] text-[12px] leading-[1.2] font-medium text-[#555660]">
+        <span className="font-mono-code inline-flex max-w-full items-center truncate rounded-lg border border-[var(--line)] bg-[var(--line-soft)] px-2.5 py-[5px] text-[12px] leading-[1.2] font-medium text-[var(--muted-ink)]">
           /projects/{project.slug}
         </span>
       </div>
@@ -427,7 +427,7 @@ export function ProjectCaseStudy({
       {project.featured ? (
         <nav
           aria-label="Featured engineering case studies"
-          className="mb-4 grid grid-cols-2 gap-1.5 rounded-2xl border border-[#e2e2e2] bg-white p-1.5 shadow-[0_2px_5px_rgba(0,0,0,0.02)] md:grid-cols-4"
+          className="mb-4 grid grid-cols-2 gap-1.5 rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-1.5 shadow-[0_2px_5px_rgba(0,0,0,0.02)] md:grid-cols-4"
         >
           {featuredList.map((fp) => {
             const active = fp.slug === project.slug;
@@ -443,7 +443,7 @@ export function ProjectCaseStudy({
                 className={`group pressable flex min-h-[46px] min-w-0 items-center gap-2 rounded-[11px] border px-2.5 py-1.5 text-left sm:gap-2.5 sm:px-3 ${
                   active
                     ? fpStyle.tabActive
-                    : "border-transparent text-[#4a4b55] hover:bg-[#f5f5f7] hover:text-[#222222]"
+                    : "border-transparent text-[var(--muted-ink)] hover:bg-[var(--surface-soft)] hover:text-[var(--ink)]"
                 }`}
               >
                 <CaseIcon id={fp.id} title={fp.title} tone={fpTone} />
@@ -453,7 +453,7 @@ export function ProjectCaseStudy({
                   </b>
                   <span
                     className={`truncate text-[11.4px] leading-[1.2] font-medium ${
-                      active ? fpStyle.tabSubActive : "text-[#6b6b6b]"
+                      active ? fpStyle.tabSubActive : "text-[var(--soft-ink)]"
                     }`}
                   >
                     {fp.category}
@@ -465,7 +465,7 @@ export function ProjectCaseStudy({
         </nav>
       ) : null}
 
-      <article className="overflow-hidden rounded-[20px] border border-[#e2e2e2] bg-white shadow-[0_2px_6px_rgba(0,0,0,0.025),0_8px_24px_-16px_rgba(0,0,0,0.1)]">
+      <article className="overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--surface)] shadow-[0_2px_6px_rgba(0,0,0,0.025),0_8px_24px_-16px_rgba(0,0,0,0.1)]">
         <header className={`flex flex-col gap-3 border-b px-4 py-5 sm:px-7 sm:py-6 ${style.headerBg}`}>
           <div className="flex flex-wrap items-center gap-[7px]">
             <span
@@ -490,11 +490,11 @@ export function ProjectCaseStudy({
             </span>
           </div>
 
-          <h1 className="font-display text-[clamp(26px,4.1cqi,40px)] leading-[1.08] font-semibold tracking-[-0.032em] text-[#222222]">
+          <h1 className="font-display text-[clamp(26px,4.1cqi,40px)] leading-[1.08] font-semibold tracking-[-0.032em] text-[var(--ink)]">
             {project.title}
           </h1>
 
-          <p className="max-w-[65ch] text-[14.6px] leading-[1.52] tracking-[-0.008em] text-[#2f3138] text-pretty sm:text-[15.8px]">
+          <p className="max-w-[65ch] text-[14.6px] leading-[1.52] tracking-[-0.008em] text-[var(--muted-ink)] text-pretty sm:text-[15.8px]">
             {project.summary}
           </p>
 
@@ -507,7 +507,7 @@ export function ProjectCaseStudy({
                 rel="noopener noreferrer"
                 className={`group pressable inline-flex min-h-[40px] items-center gap-1.5 rounded-[10px] border px-3.5 py-1.5 text-[13.4px] leading-[1.2] font-semibold tracking-[-0.01em] whitespace-nowrap sm:min-h-[38px] ${
                   cta.primary
-                    ? "border-[#222222] bg-[#222222] text-white hover:border-[#383942] hover:bg-[#383942]"
+                    ? "border-[var(--ink)] bg-[var(--ink)] text-[var(--paper)] hover:border-[var(--ink-hover)] hover:bg-[var(--ink-hover)]"
                     : style.secondaryCta
                 }`}
               >
@@ -532,21 +532,21 @@ export function ProjectCaseStudy({
         {project.metrics && project.metrics.length > 0 ? (
           <section
             aria-label="Measured metrics"
-            className="flex flex-wrap gap-2.5 border-b border-[#ededf0] bg-[#fcfcfd] px-4 py-4 sm:px-7 sm:py-[18px]"
+            className="flex flex-wrap gap-2.5 border-b border-[var(--line-soft)] bg-[var(--surface)] px-4 py-4 sm:px-7 sm:py-[18px]"
           >
             {project.metrics.map((metric) => (
               <div
                 key={metric.label}
-                className={`flex min-w-0 flex-col gap-[3px] rounded-xl border border-[#e7e7ec] bg-white px-3 py-2.5 sm:px-[13px] sm:py-[11px] ${
+                className={`flex min-w-0 flex-col gap-[3px] rounded-xl border border-[var(--line-soft)] bg-[var(--surface)] px-3 py-2.5 sm:px-[13px] sm:py-[11px] ${
                   project.metrics && project.metrics.length === 5
                     ? "flex-[1_1_140px] sm:flex-[1_1_255px]"
                     : "flex-[1_1_140px] sm:flex-[1_1_180px]"
                 }`}
               >
-                <span className="text-[11.6px] leading-[1.25] font-medium text-[#6b6b6b]">
+                <span className="text-[11.6px] leading-[1.25] font-medium text-[var(--soft-ink)]">
                   {metric.label}
                 </span>
-                <strong className="text-[13.8px] leading-[1.3] font-semibold tracking-[-0.012em] text-[#222222] tabular-nums sm:text-[14.4px]">
+                <strong className="text-[13.8px] leading-[1.3] font-semibold tracking-[-0.012em] text-[var(--ink)] tabular-nums sm:text-[14.4px]">
                   {metric.value}
                 </strong>
               </div>
@@ -557,17 +557,17 @@ export function ProjectCaseStudy({
         {labMeta ? (
           <section
             aria-label={labMeta.kicker}
-            className="border-b border-[#ededf0] bg-[#fafafa]/80 px-4 py-5 sm:px-7 sm:py-6"
+            className="border-b border-[var(--line-soft)] bg-[var(--surface-soft)] px-4 py-5 sm:px-7 sm:py-6"
           >
             <div className="mb-3.5 flex flex-wrap items-baseline justify-between gap-2">
-              <div className="inline-flex items-center gap-2 text-[11.5px] font-bold tracking-[0.05em] text-[#222222] uppercase">
+              <div className="inline-flex items-center gap-2 text-[11.5px] font-bold tracking-[0.05em] text-[var(--ink)] uppercase">
                 <span
                   aria-hidden="true"
                   className={`inline-block h-[7px] w-[7px] rounded-full ${style.labDot}`}
                 />
                 <span>{labMeta.kicker}</span>
               </div>
-              <p className="text-[12.8px] leading-[1.4] text-[#575757]">{labMeta.hint}</p>
+              <p className="text-[12.8px] leading-[1.4] text-[var(--muted-ink)]">{labMeta.hint}</p>
             </div>
             <div className={`overflow-hidden rounded-[14px] border ${style.border}`}>
               <InteractiveProjectLab id={project.id} />
@@ -578,10 +578,10 @@ export function ProjectCaseStudy({
         <div className="grid items-start gap-7 px-4 py-5 sm:px-7 sm:py-7 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)]">
           <div className="flex min-w-0 flex-col gap-6">
             <section className="flex flex-col gap-2.5">
-              <h2 className="font-display text-[21px] leading-[1.2] font-semibold tracking-[-0.022em] text-[#222222]">
+              <h2 className="font-display text-[21px] leading-[1.2] font-semibold tracking-[-0.022em] text-[var(--ink)]">
                 How it works
               </h2>
-              <div className="flex flex-col gap-3 text-[14.4px] leading-[1.64] tracking-[-0.006em] text-[#34363e] text-pretty sm:text-[14.8px]">
+              <div className="flex flex-col gap-3 text-[14.4px] leading-[1.64] tracking-[-0.006em] text-[var(--muted-ink)] text-pretty sm:text-[14.8px]">
                 {paragraphs.map((para, idx) => (
                   <p key={idx}>{para}</p>
                 ))}
@@ -590,14 +590,14 @@ export function ProjectCaseStudy({
 
             {project.highlights && project.highlights.length > 0 ? (
               <section className="flex flex-col gap-2.5">
-                <h3 className="font-display text-[15.5px] leading-[1.25] font-semibold tracking-[-0.016em] text-[#222222]">
+                <h3 className="font-display text-[15.5px] leading-[1.25] font-semibold tracking-[-0.016em] text-[var(--ink)]">
                   Engineering highlights
                 </h3>
                 <ul className="flex flex-col gap-2.5">
                   {project.highlights.map((highlight, idx) => (
                     <li
                       key={idx}
-                      className="relative pl-[18px] text-[13.8px] leading-[1.56] text-[#373942] text-pretty sm:text-[14.2px]"
+                      className="relative pl-[18px] text-[13.8px] leading-[1.56] text-[var(--muted-ink)] text-pretty sm:text-[14.2px]"
                     >
                       <span
                         aria-hidden="true"
@@ -611,14 +611,14 @@ export function ProjectCaseStudy({
             ) : null}
 
             <section className="flex flex-col gap-2.5">
-              <h3 className="font-display text-[15.5px] leading-[1.25] font-semibold tracking-[-0.016em] text-[#222222]">
+              <h3 className="font-display text-[15.5px] leading-[1.25] font-semibold tracking-[-0.016em] text-[var(--ink)]">
                 Tech stack
               </h3>
               <div className="flex flex-wrap gap-1.5">
                 {project.technologies.map((tech) => (
                   <span
                     key={tech}
-                    className="inline-flex items-center rounded-[6px] border border-[#e7e7eb] bg-[#f5f5f7] px-2.5 py-[3px] text-[12px] leading-[1.3] font-medium whitespace-nowrap text-[#4a4b55]"
+                    className="inline-flex items-center rounded-[6px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-2.5 py-[3px] text-[12px] leading-[1.3] font-medium whitespace-nowrap text-[var(--muted-ink)]"
                   >
                     {tech}
                   </span>
@@ -627,9 +627,9 @@ export function ProjectCaseStudy({
             </section>
 
             {project.disclosure ? (
-              <div className="flex items-start gap-2.5 rounded-xl border border-[#eae2d7] bg-[#faf8f5] px-3.5 py-3 text-[#5a4d3f]">
+              <div className="flex items-start gap-2.5 rounded-xl border border-[var(--line)] bg-[var(--surface-soft)] px-3.5 py-3 text-[var(--apricot-text)]">
                 <svg
-                  className="mt-0.5 h-[15px] w-[15px] shrink-0 text-[#8a6d4f]"
+                  className="mt-0.5 h-[15px] w-[15px] shrink-0 text-[var(--apricot-text)]"
                   viewBox="0 0 18 18"
                   fill="none"
                   stroke="currentColor"
@@ -642,10 +642,10 @@ export function ProjectCaseStudy({
                   <path d="M9 8.2v4M9 5.7h.01" />
                 </svg>
                 <div>
-                  <strong className="mb-0.5 block text-[12.6px] leading-[1.25] font-semibold text-[#41362b]">
+                  <strong className="mb-0.5 block text-[12.6px] leading-[1.25] font-semibold text-[var(--apricot-ink)]">
                     Measurement &amp; scope note
                   </strong>
-                  <p className="text-[12.8px] leading-[1.48] text-[#5a4d3f] text-pretty">
+                  <p className="text-[12.8px] leading-[1.48] text-[var(--apricot-text)] text-pretty">
                     {project.disclosure}
                   </p>
                 </div>
@@ -657,7 +657,7 @@ export function ProjectCaseStudy({
             <div
               className={`overflow-hidden rounded-2xl border shadow-[0_1px_4px_rgba(0,0,0,0.025)] ${style.specShell}`}
             >
-              <div className={`flex items-center gap-2 border-b bg-white/55 px-3.5 py-2.5 ${style.border}`}>
+              <div className={`flex items-center gap-2 border-b bg-[var(--surface)] px-3.5 py-2.5 ${style.border}`}>
                 <span className="inline-flex shrink-0 gap-1" aria-hidden="true">
                   <i className={`block h-[7px] w-[7px] rounded-full border opacity-65 ${style.specDot}`} />
                   <i className={`block h-[7px] w-[7px] rounded-full border opacity-65 ${style.specDot}`} />
@@ -676,7 +676,7 @@ export function ProjectCaseStudy({
               ) : null}
 
               <div
-                className={`flex flex-col gap-1.5 bg-white/85 px-3.5 py-3 ${
+                className={`flex flex-col gap-1.5 bg-[var(--surface)] px-3.5 py-3 ${
                   hasSchematic ? `border-t ${style.border}` : ""
                 }`}
               >
@@ -685,7 +685,7 @@ export function ProjectCaseStudy({
                   return (
                     <div
                       key={i}
-                      className="font-mono-code text-[11.8px] leading-[1.52] break-words whitespace-pre-wrap text-[#2c2d35]"
+                      className="font-mono-code text-[11.8px] leading-[1.52] break-words whitespace-pre-wrap text-[var(--ink)]"
                     >
                       {parsed ? (
                         <>
@@ -701,7 +701,7 @@ export function ProjectCaseStudy({
               </div>
 
               <p
-                className={`border-t bg-white/60 px-3.5 py-2.5 text-[11.8px] leading-[1.4] font-medium ${style.border} ${style.specText}`}
+                className={`border-t bg-[var(--surface)] px-3.5 py-2.5 text-[11.8px] leading-[1.4] font-medium ${style.border} ${style.specText}`}
               >
                 {spec.footer}
               </p>
@@ -716,7 +716,7 @@ export function ProjectCaseStudy({
       >
         <Link
           href="/projects"
-          className="group pressable inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[15px] border border-[#e2e2e2] bg-white px-4 py-2.5 text-[13.5px] leading-[1.2] font-medium whitespace-nowrap text-[#575757] shadow-[0_1px_3px_rgba(0,0,0,0.02)] hover:border-[#d4d4da] hover:bg-[#f3f3f5] hover:text-[#222222]"
+          className="group pressable inline-flex min-h-[44px] items-center justify-center gap-2 rounded-[15px] border border-[var(--line)] bg-[var(--surface)] px-4 py-2.5 text-[13.5px] leading-[1.2] font-medium whitespace-nowrap text-[var(--muted-ink)] shadow-[0_1px_3px_rgba(0,0,0,0.02)] hover:border-[var(--border-strong)] hover:bg-[var(--surface-soft)] hover:text-[var(--ink)]"
         >
           <svg
             className="h-[14px] w-[14px] shrink-0 transition-transform duration-150 ease-[var(--ease-out)] group-hover:-translate-x-0.5"
@@ -735,18 +735,18 @@ export function ProjectCaseStudy({
 
         <Link
           href={`/projects/${nextProject.slug}`}
-          className={`group pressable flex min-w-0 flex-col items-stretch gap-1.5 rounded-[15px] border border-[#e2e2e2] bg-white px-4 py-3 text-left shadow-[0_1px_3px_rgba(0,0,0,0.02)] ${nextStyle.nextHover}`}
+          className={`group pressable flex min-w-0 flex-col items-stretch gap-1.5 rounded-[15px] border border-[var(--line)] bg-[var(--surface)] px-4 py-3 text-left shadow-[0_1px_3px_rgba(0,0,0,0.02)] ${nextStyle.nextHover}`}
         >
-          <span className="text-[11.2px] leading-[1.2] font-semibold tracking-[0.03em] text-[#6b6b6b] uppercase">
+          <span className="text-[11.2px] leading-[1.2] font-semibold tracking-[0.03em] text-[var(--soft-ink)] uppercase">
             Next project
           </span>
           <span className="flex min-w-0 items-center gap-3">
             <CaseIcon id={nextProject.id} title={nextProject.title} tone={nextTone} />
             <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-              <strong className="font-display text-[15.5px] leading-[1.2] font-semibold tracking-[-0.018em] text-[#222222] sm:text-[16px]">
+              <strong className="font-display text-[15.5px] leading-[1.2] font-semibold tracking-[-0.018em] text-[var(--ink)] sm:text-[16px]">
                 {nextProject.title}
               </strong>
-              <span className="truncate text-[13px] leading-[1.35] text-[#575757]">
+              <span className="truncate text-[13px] leading-[1.35] text-[var(--muted-ink)]">
                 {nextProject.summary}
               </span>
             </span>

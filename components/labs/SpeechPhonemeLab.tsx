@@ -63,7 +63,7 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
     <div
       role="group"
       aria-label="TalkFlow scoring mode toggle"
-      className="inline-flex max-w-full flex-none items-center gap-0.5 rounded-[10px] border border-[#b6e3d4] bg-white/70 p-0.5"
+      className="inline-flex max-w-full flex-none items-center gap-0.5 rounded-[10px] border border-[var(--mint-border)] bg-[var(--surface)] p-0.5"
     >
       {(
         [
@@ -82,8 +82,8 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
               "min-h-[40px] sm:min-h-[36px] cursor-pointer touch-manipulation select-none whitespace-nowrap rounded-[7.5px] px-2.5 text-[11.5px] sm:text-[12px] leading-[1.15] font-semibold tracking-[-0.01em] [-webkit-tap-highlight-color:transparent]",
               "transition-[background-color,color,box-shadow,scale,transform] duration-[150ms] ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.97] motion-reduce:active:scale-100",
               active
-                ? "bg-white text-[#175045] shadow-[0_1px_2px_rgba(0,0,0,0.08)]"
-                : "text-[#205b50] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-white/55 [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#175045]",
+                ? "bg-[var(--surface)] text-[var(--mint-ink)] shadow-[0_1px_2px_rgba(0,0,0,0.08)]"
+                : "text-[var(--mint-text)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--mint-ink)]",
             ].join(" ")}
           >
             {label}
@@ -101,8 +101,8 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
         "inline-flex min-w-0 max-w-full items-center gap-1.5 rounded-full border font-semibold tabular-nums whitespace-nowrap overflow-hidden text-ellipsis",
         "transition-[background-color,border-color,color] duration-[170ms] ease-[cubic-bezier(0.23,1,0.32,1)]",
         isSounds
-          ? "border-[#f2b5a4] bg-[#fff2ee] text-[#9a3412]"
-          : "border-[#86efac] bg-[#dcfce7] text-[#166534]",
+          ? "border-[var(--danger-border)] bg-[var(--danger-bg)] text-[var(--danger-ink)]"
+          : "border-[var(--ok-border)] bg-[var(--ok-bg)] text-[var(--ok-ink)]",
         isCard
           ? "px-2 py-0.5 text-[11px] leading-[1.3] @[460px]:px-[9px] @[460px]:py-[3px] @[460px]:text-[11.4px]"
           : "px-[11px] py-1 text-[12px] leading-[1.3]",
@@ -145,9 +145,9 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
         width={374}
         height={100}
         rx={10}
-        fill="#ffffff"
+        fill="var(--surface)"
         fillOpacity={0.86}
-        stroke="#b6e3d4"
+        stroke="var(--mint-border)"
         strokeWidth={1.2}
       />
 
@@ -168,8 +168,8 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
           width={134}
           height={90}
           rx={9}
-          fill={isSounds ? "#fff4f0" : "#ecfdf5"}
-          stroke={isSounds ? "#e8856b" : "#86efac"}
+          fill={isSounds ? "#fff4f0" : "var(--ok-bg)"}
+          stroke={isSounds ? "#e8856b" : "var(--ok-border)"}
           strokeWidth={isSounds ? 1.3 : 1.2}
           strokeDasharray={isSounds ? "3.5 2.5" : undefined}
           className="transition-[fill,stroke] duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
@@ -224,7 +224,7 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
             width={54}
             height={16}
             rx={5}
-            fill="#ffffff"
+            fill="var(--surface)"
             stroke="#e05a3a"
             strokeWidth={1.2}
           />
@@ -252,8 +252,8 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
             width={70}
             height={16}
             rx={5}
-            fill="#dcfce7"
-            stroke="#86efac"
+            fill="var(--ok-bg)"
+            stroke="var(--ok-border)"
             strokeWidth={1.15}
           />
           <text
@@ -262,7 +262,7 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
             textAnchor="middle"
             fontSize={9}
             fontWeight={700}
-            fill="#166534"
+            fill="var(--ok-ink)"
             fontFamily={FONT_SANS}
           >
             normalized
@@ -276,7 +276,7 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
           fontWeight={600}
           textAnchor="middle"
         >
-          <text x={67} y={90} fill="#205b50">
+          <text x={67} y={90} fill="var(--mint-text)">
             “try”
           </text>
           <text
@@ -291,13 +291,13 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
           <text
             x={190}
             y={90}
-            fill="#166534"
+            fill="var(--ok-ink)"
             className="transition-opacity duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
             style={{ opacity: isSounds ? 0 : 1 }}
           >
             “that”
           </text>
-          <text x={311} y={90} fill="#205b50">
+          <text x={311} y={90} fill="var(--mint-text)">
             “phrase”
           </text>
         </g>
@@ -310,7 +310,7 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
       <div
         data-lab="talkflow"
         data-state={mode}
-        className="@container relative grid h-[184px] grid-cols-1 grid-rows-[auto_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 border-b border-[#b6e3d4] bg-[#e3f5ef] px-[9px] py-[7px] @[460px]:h-[176px] @[460px]:grid-cols-[auto_minmax(0,1fr)] @[460px]:grid-rows-[auto_minmax(0,1fr)] @[460px]:gap-y-[7px] @[460px]:px-[11px] @[460px]:pt-[9px] @[460px]:pb-[8px]"
+        className="@container relative grid h-[184px] grid-cols-1 grid-rows-[auto_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 border-b border-[var(--mint-border)] bg-[var(--mint-bg)] px-[9px] py-[7px] @[460px]:h-[176px] @[460px]:grid-cols-[auto_minmax(0,1fr)] @[460px]:grid-rows-[auto_minmax(0,1fr)] @[460px]:gap-y-[7px] @[460px]:px-[11px] @[460px]:pt-[9px] @[460px]:pb-[8px]"
       >
         <div className="col-start-1 row-start-1 justify-self-start">{controls}</div>
         <div className="col-start-1 row-start-3 min-w-0 max-w-full justify-self-start @[460px]:col-start-2 @[460px]:row-start-1 @[460px]:justify-self-end">
@@ -327,7 +327,7 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
     <div
       data-lab="talkflow"
       data-state={mode}
-      className="@container flex h-full w-full min-w-0 flex-col justify-between gap-2.5 bg-[#e3f5ef] p-3.5 sm:gap-3 sm:p-[18px] sm:pb-4"
+      className="@container flex h-full w-full min-w-0 flex-col justify-between gap-2.5 bg-[var(--mint-bg)] p-3.5 sm:gap-3 sm:p-[18px] sm:pb-4"
     >
       <div className="grid min-w-0 grid-cols-1 items-center gap-2 @[490px]:grid-cols-[auto_minmax(0,1fr)]">
         <div className="justify-self-start">{controls}</div>
@@ -338,7 +338,7 @@ export function SpeechPhonemeLab({ size = "spotlight" }: SpeechPhonemeLabProps) 
       <div className="flex min-h-[104px] min-w-0 flex-1 items-center justify-center overflow-hidden sm:min-h-[142px]">
         {svg}
       </div>
-      <p className="m-0 text-[12.5px] leading-[1.4] font-normal text-[#205b50]/90 [text-wrap:pretty]">
+      <p className="m-0 text-[12.5px] leading-[1.4] font-normal text-[var(--mint-text)] [text-wrap:pretty]">
         Compare standard word transcription against TalkFlow phoneme scoring on “try zat phrase”.
       </p>
     </div>

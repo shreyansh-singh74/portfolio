@@ -49,7 +49,7 @@ const TONE_CLASSES: Record<
   blue: {
     pillActive: "bg-[var(--blue-bg)] border-[var(--blue-border)] text-[var(--blue-ink)]",
     pillHover: "hover:bg-[var(--blue-bg)] hover:border-[var(--blue-border)] hover:text-[var(--blue-ink)]",
-    pillCountActive: "bg-white/80 text-[var(--blue-ink)]",
+    pillCountActive: "bg-[var(--surface)] text-[var(--blue-ink)]",
     dot: "bg-[var(--blue-stroke)] border-[var(--blue-ink)]",
     tag: "bg-[var(--blue-bg)] border-[var(--blue-border)] text-[var(--blue-ink)]",
     caseFeatured:
@@ -65,7 +65,7 @@ const TONE_CLASSES: Record<
   mint: {
     pillActive: "bg-[var(--mint-bg)] border-[var(--mint-border)] text-[var(--mint-ink)]",
     pillHover: "hover:bg-[var(--mint-bg)] hover:border-[var(--mint-border)] hover:text-[var(--mint-ink)]",
-    pillCountActive: "bg-white/80 text-[var(--mint-ink)]",
+    pillCountActive: "bg-[var(--surface)] text-[var(--mint-ink)]",
     dot: "bg-[var(--mint-stroke)] border-[var(--mint-ink)]",
     tag: "bg-[var(--mint-bg)] border-[var(--mint-border)] text-[var(--mint-ink)]",
     caseFeatured:
@@ -82,7 +82,7 @@ const TONE_CLASSES: Record<
     pillActive: "bg-[var(--apricot-bg)] border-[var(--apricot-border)] text-[var(--apricot-ink)]",
     pillHover:
       "hover:bg-[var(--apricot-bg)] hover:border-[var(--apricot-border)] hover:text-[var(--apricot-ink)]",
-    pillCountActive: "bg-white/80 text-[var(--apricot-ink)]",
+    pillCountActive: "bg-[var(--surface)] text-[var(--apricot-ink)]",
     dot: "bg-[var(--apricot-stroke)] border-[var(--apricot-ink)]",
     tag: "bg-[var(--apricot-bg)] border-[var(--apricot-border)] text-[var(--apricot-ink)]",
     caseFeatured:
@@ -98,7 +98,7 @@ const TONE_CLASSES: Record<
   lav: {
     pillActive: "bg-[var(--lav-bg)] border-[var(--lav-border)] text-[var(--lav-ink)]",
     pillHover: "hover:bg-[var(--lav-bg)] hover:border-[var(--lav-border)] hover:text-[var(--lav-ink)]",
-    pillCountActive: "bg-white/80 text-[var(--lav-ink)]",
+    pillCountActive: "bg-[var(--surface)] text-[var(--lav-ink)]",
     dot: "bg-[var(--lav-stroke)] border-[var(--lav-ink)]",
     tag: "bg-[var(--lav-bg)] border-[var(--lav-border)] text-[var(--lav-ink)]",
     caseFeatured:
@@ -284,8 +284,8 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
             />
             <path
               d="M4.2 7.2h13.4l-.6 7.5H4.8Z"
-              fill="#ffffff"
-              stroke="#bdd6ff"
+              fill="var(--surface)"
+              stroke="var(--blue-stroke)"
               strokeWidth="1"
             />
             <path
@@ -298,18 +298,18 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
           <span>Archive · {projects.length} shipped builds</span>
         </div>
 
-        <h1 className="font-display text-[clamp(30px,4.4cqi,44px)] leading-[1.06] font-semibold tracking-[-0.035em] text-[#222222]">
+        <h1 className="font-display text-[clamp(30px,4.4cqi,44px)] leading-[1.06] font-semibold tracking-[-0.035em] text-[var(--ink)]">
           Projects
         </h1>
 
-        <p className="max-w-[62ch] text-[14.5px] leading-[1.48] tracking-[-0.008em] text-[#575757] text-pretty sm:text-[15px]">
+        <p className="max-w-[62ch] text-[14.5px] leading-[1.48] tracking-[-0.008em] text-[var(--muted-ink)] text-pretty sm:text-[15px]">
           Systems, voice AI, open-source patches, and web builds — inspect technical specs inline or open a deep-dive case study.
         </p>
       </header>
 
       <section
         aria-label="Filter and search projects"
-        className="mb-2.5 rounded-2xl border border-[#e2e2e2] bg-white p-2.5 shadow-[0_2px_5px_rgba(0,0,0,0.02),0_4px_14px_-10px_rgba(0,0,0,0.08)] sm:px-3"
+        className="mb-2.5 rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-2.5 shadow-[0_2px_5px_rgba(0,0,0,0.02),0_4px_14px_-10px_rgba(0,0,0,0.08)] sm:px-3"
       >
         <div className="flex flex-wrap items-center justify-between gap-2.5">
           <div
@@ -324,17 +324,17 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
 
               const buttonClasses = pressed
                 ? isAll
-                  ? "bg-[#222222] border-[#222222] text-white"
+                  ? "bg-[var(--ink)] border-[var(--ink)] text-[var(--paper)]"
                   : toneStyle!.pillActive
                 : isAll
-                  ? "bg-[#fafafa] border-[#e4e4e7] text-[#45464f] hover:bg-[#efefef] hover:border-[#d4d4da] hover:text-[#222222]"
-                  : `bg-[#fafafa] border-[#e4e4e7] text-[#45464f] ${toneStyle!.pillHover}`;
+                  ? "bg-[var(--surface-soft)] border-[var(--line)] text-[var(--muted-ink)] hover:bg-[var(--line-soft)] hover:border-[var(--border-strong)] hover:text-[var(--ink)]"
+                  : `bg-[var(--surface-soft)] border-[var(--line)] text-[var(--muted-ink)] ${toneStyle!.pillHover}`;
 
               const countClasses = pressed
                 ? isAll
-                  ? "bg-white/15 text-white"
+                  ? "bg-[var(--paper)] text-[var(--ink)]"
                   : toneStyle!.pillCountActive
-                : "bg-[#ececef] text-[#555660]";
+                : "bg-[var(--line-soft)] text-[var(--muted-ink)]";
 
               return (
                 <button
@@ -363,7 +363,7 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
 
           <div className="relative flex w-full min-w-0 flex-1 items-center sm:max-w-[300px] sm:basis-[220px]">
             <svg
-              className="pointer-events-none absolute left-[11px] h-[15px] w-[15px] text-[#787982]"
+              className="pointer-events-none absolute left-[11px] h-[15px] w-[15px] text-[var(--muted-ink)]"
               viewBox="0 0 18 18"
               fill="none"
               stroke="currentColor"
@@ -384,14 +384,14 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
               autoComplete="off"
               spellCheck={false}
               aria-label="Filter projects by name or tech"
-              className="min-h-[40px] w-full appearance-none rounded-[10px] border border-[#dfdfe4] bg-[#fafafb] py-1.5 pr-9 pl-[33px] text-[13.5px] font-normal tracking-[-0.008em] text-[#222222] transition-[border-color,background-color,box-shadow] duration-150 ease-out placeholder:text-[#7a7b84] focus:border-[#93b6f2] focus:bg-white focus:shadow-[0_0_0_3px_#ebf3ff] focus:outline-none sm:min-h-[36px]"
+              className="min-h-[40px] w-full appearance-none rounded-[10px] border border-[var(--line)] bg-[var(--surface-soft)] py-1.5 pr-9 pl-[33px] text-[13.5px] font-normal tracking-[-0.008em] text-[var(--ink)] transition-[border-color,background-color,box-shadow] duration-150 ease-out placeholder:text-[var(--soft-ink)] focus:border-[var(--blue-stroke)] focus:bg-[var(--surface)] focus:shadow-[0_0_0_3px_var(--blue-bg)] focus:outline-none sm:min-h-[36px]"
             />
             {query.length > 0 ? (
               <button
                 type="button"
                 onClick={clearSearch}
                 aria-label="Clear search"
-                className="pressable absolute right-1 grid h-8 w-8 place-items-center rounded-[7px] text-[#686972] hover:bg-[#ededf0] hover:text-[#222222] sm:h-[30px] sm:w-[30px]"
+                className="pressable absolute right-1 grid h-8 w-8 place-items-center rounded-[7px] text-[var(--muted-ink)] hover:bg-[var(--line-soft)] hover:text-[var(--ink)] sm:h-[30px] sm:w-[30px]"
               >
                 <svg
                   className="h-[13px] w-[13px]"
@@ -413,7 +413,7 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
       <div className="mb-2 flex min-h-[36px] items-center justify-between gap-2.5 px-1">
         <span
           aria-live="polite"
-          className="text-[12.8px] font-medium text-[#575757] tabular-nums"
+          className="text-[12.8px] font-medium text-[var(--muted-ink)] tabular-nums"
         >
           {resultSummary}
         </span>
@@ -421,7 +421,7 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
           <button
             type="button"
             onClick={resetFilters}
-            className="pressable inline-flex min-h-[36px] items-center rounded-lg border border-[#e2e2e6] bg-white px-2.5 py-1 text-[12.5px] font-medium text-[#222222] hover:border-[#d4d4da] hover:bg-[#f3f3f5]"
+            className="pressable inline-flex min-h-[36px] items-center rounded-lg border border-[var(--line)] bg-[var(--surface)] px-2.5 py-1 text-[12.5px] font-medium text-[var(--ink)] hover:border-[var(--border-strong)] hover:bg-[var(--surface-soft)]"
           >
             Reset filters
           </button>
@@ -448,7 +448,7 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
           return (
             <article
               key={project.id}
-              className="rounded-2xl border border-[#e2e2e2] bg-white p-4 shadow-[0_1px_3px_rgba(0,0,0,0.02),0_4px_12px_-9px_rgba(0,0,0,0.08)] transition-[border-color,box-shadow] duration-150 ease-out hover:border-[#d5d5dc] hover:shadow-[0_3px_10px_-6px_rgba(0,0,0,0.1)] sm:px-[18px] sm:py-4"
+              className="rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-4 shadow-[0_1px_3px_rgba(0,0,0,0.02),0_4px_12px_-9px_rgba(0,0,0,0.08)] transition-[border-color,box-shadow] duration-150 ease-out hover:border-[var(--border-strong)] hover:shadow-[0_3px_10px_-6px_rgba(0,0,0,0.1)] sm:px-[18px] sm:py-4"
             >
               <div className="grid gap-3.5 md:grid-cols-[minmax(0,1fr)_auto] md:items-start md:gap-x-5">
                 <div className="flex min-w-0 flex-col gap-[7px]">
@@ -458,27 +458,27 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                     >
                       {project.category}
                     </span>
-                    <span className="text-[12px] font-semibold text-[#555660] tabular-nums">
+                    <span className="text-[12px] font-semibold text-[var(--muted-ink)] tabular-nums">
                       {project.year}
                     </span>
-                    <span className="inline-flex items-center rounded-[6px] border border-[#e7e7eb] bg-[#f4f4f6] px-2 py-[2px] text-[11.4px] leading-[1.3] font-medium text-[#4a4b55]">
+                    <span className="inline-flex items-center rounded-[6px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-2 py-[2px] text-[11.4px] leading-[1.3] font-medium text-[var(--muted-ink)]">
                       {project.status}
                     </span>
-                    <span className="text-[12px] text-[#6b6b6b]">{project.role}</span>
+                    <span className="text-[12px] text-[var(--soft-ink)]">{project.role}</span>
                   </div>
 
                   <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="font-display text-[18px] leading-[1.2] font-semibold tracking-[-0.022em] text-[#222222] sm:text-[19px]">
+                    <h2 className="font-display text-[18px] leading-[1.2] font-semibold tracking-[-0.022em] text-[var(--ink)] sm:text-[19px]">
                       <Link
                         href={`/projects/${project.slug}`}
-                        className="rounded-sm transition-colors duration-150 ease-out hover:text-[#44454f]"
+                        className="rounded-sm transition-colors duration-150 ease-out hover:text-[var(--muted-ink)]"
                       >
                         {project.title}
                       </Link>
                     </h2>
                   </div>
 
-                  <p className="max-w-[64ch] text-[13.8px] leading-[1.46] text-[#3d3e46] text-pretty sm:text-[14.2px]">
+                  <p className="max-w-[64ch] text-[13.8px] leading-[1.46] text-[var(--muted-ink)] text-pretty sm:text-[14.2px]">
                     {project.summary}
                   </p>
 
@@ -486,27 +486,27 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                     {visibleTech.map((tech) => (
                       <span
                         key={tech}
-                        className="inline-flex items-center rounded-[6px] border border-[#e7e7eb] bg-[#f5f5f7] px-2 py-[2.5px] text-[11.5px] leading-[1.28] font-medium whitespace-nowrap text-[#4a4b55]"
+                        className="inline-flex items-center rounded-[6px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-2 py-[2.5px] text-[11.5px] leading-[1.28] font-medium whitespace-nowrap text-[var(--muted-ink)]"
                       >
                         {tech}
                       </span>
                     ))}
                     {extraTechCount > 0 ? (
-                      <span className="inline-flex items-center rounded-[6px] border border-dashed border-[#d9d9e0] bg-transparent px-2 py-[2.5px] text-[11.5px] leading-[1.28] font-medium whitespace-nowrap text-[#6c6d76]">
+                      <span className="inline-flex items-center rounded-[6px] border border-dashed border-[var(--border-strong)] bg-transparent px-2 py-[2.5px] text-[11.5px] leading-[1.28] font-medium whitespace-nowrap text-[var(--muted-ink)]">
                         +{extraTechCount} more
                       </span>
                     ) : null}
                   </div>
                 </div>
 
-                <div className="flex flex-col items-stretch gap-2 border-t border-[#f2f2f5] pt-2.5 md:items-end md:border-t-0 md:pt-0">
+                <div className="flex flex-col items-stretch gap-2 border-t border-[var(--line-soft)] pt-2.5 md:items-end md:border-t-0 md:pt-0">
                   <div className="flex flex-wrap items-center justify-start gap-1.5 md:justify-end">
                     <Link
                       href={`/projects/${project.slug}`}
                       className={`group pressable inline-flex min-h-[40px] items-center gap-1.5 rounded-[9px] border px-3 py-1.5 text-[13px] leading-[1.2] tracking-[-0.01em] whitespace-nowrap sm:min-h-[36px] ${
                         project.featured
                           ? `font-semibold ${caseStyle.caseFeatured}`
-                          : `border-[#e3e3e7] bg-[#f7f7f9] font-medium text-[#3b3c44] ${caseStyle.caseSubtleHover}`
+                          : `border-[var(--line-soft)] bg-[var(--surface-soft)] font-medium text-[var(--muted-ink)] ${caseStyle.caseSubtleHover}`
                       }`}
                     >
                       <span>Case study</span>
@@ -531,8 +531,8 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                       onClick={() => toggleInspect(project.id)}
                       className={`pressable inline-flex min-h-[40px] items-center gap-1.5 rounded-[9px] border px-[11px] py-1.5 text-[13px] leading-[1.2] font-medium tracking-[-0.01em] whitespace-nowrap sm:min-h-[36px] ${
                         isOpen
-                          ? "border-[#d4d4da] bg-[#efefef] text-[#222222]"
-                          : "border-[#e3e3e7] bg-[#fafafa] text-[#3f4048] hover:border-[#d6d6dc] hover:bg-[#f1f1f4] hover:text-[#222222]"
+                          ? "border-[var(--border-strong)] bg-[var(--line-soft)] text-[var(--ink)]"
+                          : "border-[var(--line-soft)] bg-[var(--surface-soft)] text-[var(--muted-ink)] hover:border-[var(--border-strong)] hover:bg-[var(--line-soft)] hover:text-[var(--ink)]"
                       }`}
                     >
                       <span>Quick inspect</span>
@@ -560,7 +560,7 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                         href={lnk.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group pressable inline-flex min-h-[38px] items-center gap-1 rounded-lg px-2 py-1 text-[12.6px] leading-[1.2] font-medium text-[#575757] hover:bg-[#f2f2f5] hover:text-[#222222] sm:min-h-[34px]"
+                        className="group pressable inline-flex min-h-[38px] items-center gap-1 rounded-lg px-2 py-1 text-[12.6px] leading-[1.2] font-medium text-[var(--muted-ink)] hover:bg-[var(--line-soft)] hover:text-[var(--ink)] sm:min-h-[34px]"
                       >
                         <span>{lnk.label}</span>
                         <svg
@@ -591,9 +591,9 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                 }`}
               >
                 <div className="min-h-0 overflow-hidden">
-                  <div className="mt-3.5 grid gap-3.5 border-t border-[#efefef] pt-3.5 md:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] md:items-start">
+                  <div className="mt-3.5 grid gap-3.5 border-t border-[var(--line-soft)] pt-3.5 md:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] md:items-start">
                     <div className="flex min-w-0 flex-col gap-3">
-                      <p className="text-[13.8px] leading-[1.56] text-[#3c3d45] text-pretty">
+                      <p className="text-[13.8px] leading-[1.56] text-[var(--muted-ink)] text-pretty">
                         {project.description}
                       </p>
 
@@ -602,12 +602,12 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                           {project.metrics.map((metric) => (
                             <div
                               key={metric.label}
-                              className="flex min-w-0 flex-[1_1_138px] flex-col gap-0.5 rounded-[10px] border border-[#e9e9ed] bg-[#f7f7f9] px-2.5 py-2"
+                              className="flex min-w-0 flex-[1_1_138px] flex-col gap-0.5 rounded-[10px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-2.5 py-2"
                             >
-                              <span className="text-[11.2px] leading-[1.2] font-medium text-[#6b6b6b]">
+                              <span className="text-[11.2px] leading-[1.2] font-medium text-[var(--soft-ink)]">
                                 {metric.label}
                               </span>
-                              <strong className="text-[13px] leading-[1.28] font-semibold text-[#222222] tabular-nums">
+                              <strong className="text-[13px] leading-[1.28] font-semibold text-[var(--ink)] tabular-nums">
                                 {metric.value}
                               </strong>
                             </div>
@@ -617,14 +617,14 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
 
                       {extraTechCount > 0 ? (
                         <div className="flex flex-col gap-1.5">
-                          <span className="text-[11.2px] leading-[1.2] font-semibold tracking-[0.02em] text-[#6b6b6b] uppercase">
+                          <span className="text-[11.2px] leading-[1.2] font-semibold tracking-[0.02em] text-[var(--soft-ink)] uppercase">
                             Full stack
                           </span>
                           <div className="flex flex-wrap gap-[5px]">
                             {project.technologies.map((tech) => (
                               <span
                                 key={tech}
-                                className="inline-flex items-center rounded-[6px] border border-[#e7e7eb] bg-[#f5f5f7] px-2 py-[2.5px] text-[11.5px] leading-[1.28] font-medium whitespace-nowrap text-[#4a4b55]"
+                                className="inline-flex items-center rounded-[6px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-2 py-[2.5px] text-[11.5px] leading-[1.28] font-medium whitespace-nowrap text-[var(--muted-ink)]"
                               >
                                 {tech}
                               </span>
@@ -634,9 +634,9 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                       ) : null}
 
                       {project.disclosure ? (
-                        <div className="flex items-start gap-2 rounded-[10px] border border-[#ece4da] bg-[#faf8f5] px-3 py-2.5 text-[12.4px] leading-[1.45] text-[#5a4d3f]">
+                        <div className="flex items-start gap-2 rounded-[10px] border border-[var(--line)] bg-[var(--surface-soft)] px-3 py-2.5 text-[12.4px] leading-[1.45] text-[var(--apricot-text)]">
                           <svg
-                            className="mt-0.5 h-[15px] w-[15px] shrink-0 text-[#8a6d4f]"
+                            className="mt-0.5 h-[15px] w-[15px] shrink-0 text-[var(--apricot-text)]"
                             viewBox="0 0 18 18"
                             fill="none"
                             stroke="currentColor"
@@ -649,7 +649,7 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                             <path d="M9 8.2v4M9 5.7h.01" />
                           </svg>
                           <p>
-                            <strong className="font-semibold text-[#41362b]">Scope note:</strong>{" "}
+                            <strong className="font-semibold text-[var(--apricot-ink)]">Scope note:</strong>{" "}
                             {project.disclosure}
                           </p>
                         </div>
@@ -660,7 +660,7 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                       className={`min-w-0 overflow-hidden rounded-xl border ${specToneStyle.specShell}`}
                     >
                       <div
-                        className={`flex items-center gap-2 border-b bg-white/55 px-3 py-2 ${specToneStyle.specHead}`}
+                        className={`flex items-center gap-2 border-b bg-[var(--surface)] px-3 py-2 ${specToneStyle.specHead}`}
                       >
                         <span className="inline-flex shrink-0 gap-1" aria-hidden="true">
                           <i
@@ -676,13 +676,13 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
                           {spec.heading}
                         </span>
                       </div>
-                      <div className="flex flex-col gap-1.5 bg-white/85 px-3 py-2.5">
+                      <div className="flex flex-col gap-1.5 bg-[var(--surface)] px-3 py-2.5">
                         {spec.lines.map((line, i) => {
                           const parsed = splitSpecLine(line);
                           return (
                             <div
                               key={i}
-                              className="font-mono-code text-[11.6px] leading-[1.5] break-words whitespace-pre-wrap text-[#2c2d35]"
+                              className="font-mono-code text-[11.6px] leading-[1.5] break-words whitespace-pre-wrap text-[var(--ink)]"
                             >
                               {parsed ? (
                                 <>
@@ -707,11 +707,11 @@ export function ProjectsArchive({ projects }: ProjectsArchiveProps) {
         })}
 
         {filteredProjects.length === 0 ? (
-          <div className="flex flex-col items-center gap-2 rounded-2xl border border-dashed border-[#d6d6dc] bg-white px-5 py-8 text-center">
-            <p className="font-display text-[17px] leading-[1.25] font-semibold text-[#222222]">
+          <div className="flex flex-col items-center gap-2 rounded-2xl border border-dashed border-[var(--border-strong)] bg-[var(--surface)] px-5 py-8 text-center">
+            <p className="font-display text-[17px] leading-[1.25] font-semibold text-[var(--ink)]">
               No builds match that filter.
             </p>
-            <p className="text-[13.8px] leading-[1.45] text-[#575757]">
+            <p className="text-[13.8px] leading-[1.45] text-[var(--muted-ink)]">
               Try clearing the search query or switching back to All {projects.length} projects.
             </p>
             <button

@@ -41,60 +41,60 @@ const TONE_CLASSES: Record<
   }
 > = {
   blue: {
-    badge: "bg-[#ebf3ff] border-[#c9ddfb]",
-    tagText: "text-[#234f99]",
+    badge: "bg-[var(--blue-bg)] border-[var(--blue-border)]",
+    tagText: "text-[var(--blue-ink)]",
     extBadge:
-      "bg-[#ebf3ff] border-[#c9ddfb] text-[#234f99] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[#dceaff]",
+      "bg-[var(--blue-bg)] border-[var(--blue-border)] text-[var(--blue-ink)] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[var(--blue-deep)]",
     dot: "bg-[#4986e9]",
     chipActive:
-      "bg-[#ebf3ff] border-[#c9ddfb] text-[#234f99] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
-    noteBg: "bg-[#ebf3ff]",
-    noteText: "text-[#27496f]",
-    pillBorder: "border-[#c9ddfb]",
-    ink: "text-[#234f99]",
-    focusOutline: "focus-visible:outline-[#234f99]",
+      "bg-[var(--blue-bg)] border-[var(--blue-border)] text-[var(--blue-ink)] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
+    noteBg: "bg-[var(--blue-bg)]",
+    noteText: "text-[var(--blue-text)]",
+    pillBorder: "border-[var(--blue-border)]",
+    ink: "text-[var(--blue-ink)]",
+    focusOutline: "focus-visible:outline-[var(--blue-ink)]",
   },
   mint: {
-    badge: "bg-[#e3f5ef] border-[#b6e3d4]",
-    tagText: "text-[#175045]",
+    badge: "bg-[var(--mint-bg)] border-[var(--mint-border)]",
+    tagText: "text-[var(--mint-ink)]",
     extBadge:
-      "bg-[#e3f5ef] border-[#b6e3d4] text-[#175045] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[#cfede3]",
+      "bg-[var(--mint-bg)] border-[var(--mint-border)] text-[var(--mint-ink)] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[var(--mint-deep)]",
     dot: "bg-[#2d8b76]",
     chipActive:
-      "bg-[#e3f5ef] border-[#b6e3d4] text-[#175045] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
-    noteBg: "bg-[#e3f5ef]",
-    noteText: "text-[#205b50]",
-    pillBorder: "border-[#b6e3d4]",
-    ink: "text-[#175045]",
-    focusOutline: "focus-visible:outline-[#175045]",
+      "bg-[var(--mint-bg)] border-[var(--mint-border)] text-[var(--mint-ink)] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
+    noteBg: "bg-[var(--mint-bg)]",
+    noteText: "text-[var(--mint-text)]",
+    pillBorder: "border-[var(--mint-border)]",
+    ink: "text-[var(--mint-ink)]",
+    focusOutline: "focus-visible:outline-[var(--mint-ink)]",
   },
   apricot: {
-    badge: "bg-[#fff1e6] border-[#f3d0b3]",
-    tagText: "text-[#784126]",
+    badge: "bg-[var(--apricot-bg)] border-[var(--apricot-border)]",
+    tagText: "text-[var(--apricot-ink)]",
     extBadge:
-      "bg-[#fff1e6] border-[#f3d0b3] text-[#784126] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[#ffe2cc]",
+      "bg-[var(--apricot-bg)] border-[var(--apricot-border)] text-[var(--apricot-ink)] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[var(--apricot-deep)]",
     dot: "bg-[#cc7a48]",
     chipActive:
-      "bg-[#fff1e6] border-[#f3d0b3] text-[#784126] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
-    noteBg: "bg-[#fff1e6]",
-    noteText: "text-[#6c3b22]",
-    pillBorder: "border-[#f3d0b3]",
-    ink: "text-[#784126]",
-    focusOutline: "focus-visible:outline-[#784126]",
+      "bg-[var(--apricot-bg)] border-[var(--apricot-border)] text-[var(--apricot-ink)] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
+    noteBg: "bg-[var(--apricot-bg)]",
+    noteText: "text-[var(--apricot-text)]",
+    pillBorder: "border-[var(--apricot-border)]",
+    ink: "text-[var(--apricot-ink)]",
+    focusOutline: "focus-visible:outline-[var(--apricot-ink)]",
   },
   lav: {
-    badge: "bg-[#f0eafd] border-[#d6c7f7]",
-    tagText: "text-[#5b3c90]",
+    badge: "bg-[var(--lav-bg)] border-[var(--lav-border)]",
+    tagText: "text-[var(--lav-ink)]",
     extBadge:
-      "bg-[#f0eafd] border-[#d6c7f7] text-[#5b3c90] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[#e3d7fb]",
+      "bg-[var(--lav-bg)] border-[var(--lav-border)] text-[var(--lav-ink)] [@media(hover:hover)_and_(pointer:fine)]:group-hover:bg-[var(--lav-deep)]",
     dot: "bg-[#7c5bc0]",
     chipActive:
-      "bg-[#f0eafd] border-[#d6c7f7] text-[#5b3c90] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
-    noteBg: "bg-[#f0eafd]",
-    noteText: "text-[#4e347d]",
-    pillBorder: "border-[#d6c7f7]",
-    ink: "text-[#5b3c90]",
-    focusOutline: "focus-visible:outline-[#5b3c90]",
+      "bg-[var(--lav-bg)] border-[var(--lav-border)] text-[var(--lav-ink)] shadow-[0_1px_2px_rgba(0,0,0,0.03)]",
+    noteBg: "bg-[var(--lav-bg)]",
+    noteText: "text-[var(--lav-text)]",
+    pillBorder: "border-[var(--lav-border)]",
+    ink: "text-[var(--lav-ink)]",
+    focusOutline: "focus-visible:outline-[var(--lav-ink)]",
   },
 };
 
@@ -148,13 +148,13 @@ function CapIcon() {
         cx="18"
         cy="14.5"
         r="1.45"
-        fill="#ebf3ff"
+        fill="var(--blue-bg)"
         stroke="#3468bf"
         strokeWidth="1.2"
       />
       <path
         d="M27.3 24.4h3.4l.7 4.2h-4.8Z"
-        fill="#dceaff"
+        fill="var(--blue-deep)"
         stroke="#3468bf"
         strokeWidth="1.3"
       />
@@ -281,7 +281,7 @@ function MergeIcon() {
         stroke="#6c49ac"
         strokeWidth="1.5"
       />
-      <circle cx="11" cy="9.2" r="1.6" fill="#ffffff" />
+      <circle cx="11" cy="9.2" r="1.6" fill="var(--surface)" />
       <circle
         cx="11"
         cy="26.8"
@@ -299,7 +299,7 @@ function MergeIcon() {
         stroke="#6c49ac"
         strokeWidth="1.5"
       />
-      <circle cx="25" cy="24.2" r="1.6" fill="#ffffff" />
+      <circle cx="25" cy="24.2" r="1.6" fill="var(--surface)" />
     </svg>
   );
 }
@@ -362,13 +362,13 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Language",
     copy: (
       <>
-        <strong className="font-[680] text-[#234f99]">VectoRex</strong> (HNSW
+        <strong className="font-[680] text-[var(--blue-ink)]">VectoRex</strong> (HNSW
         vector search engine &amp; versioned{" "}
-        <code className="font-mono-code rounded-[5px] bg-white/75 px-[5px] py-[1px] text-[13px] font-[560] text-[#234f99]">
+        <code className="font-mono-code rounded-[5px] bg-[var(--surface)] px-[5px] py-[1px] text-[13px] font-[560] text-[var(--blue-ink)]">
           .dat
         </code>{" "}
         binary storage) and{" "}
-        <strong className="font-[680] text-[#234f99]">
+        <strong className="font-[680] text-[var(--blue-ink)]">
           Shastra Coding Club
         </strong>{" "}
         contest editorials.
@@ -383,12 +383,12 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Language",
     copy: (
       <>
-        <strong className="font-[680] text-[#234f99]">TalkFlow</strong> (WavLM
+        <strong className="font-[680] text-[var(--blue-ink)]">TalkFlow</strong> (WavLM
         + wav2vec2 phoneme-CTC pipeline),{" "}
-        <strong className="font-[680] text-[#234f99]">SevaLink</strong>{" "}
+        <strong className="font-[680] text-[var(--blue-ink)]">SevaLink</strong>{" "}
         (min-cost max-flow Lambda allocator),{" "}
-        <strong className="font-[680] text-[#234f99]">FastCRUD PR #309</strong>,
-        and <strong className="font-[680] text-[#234f99]">ValuCalc</strong> at
+        <strong className="font-[680] text-[var(--blue-ink)]">FastCRUD PR #309</strong>,
+        and <strong className="font-[680] text-[var(--blue-ink)]">ValuCalc</strong> at
         Karma Niyati.
       </>
     ),
@@ -401,13 +401,13 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Frameworks & APIs",
     copy: (
       <>
-        <strong className="font-[680] text-[#175045]">TalkFlow</strong> (16
+        <strong className="font-[680] text-[var(--mint-ink)]">TalkFlow</strong> (16
         kHz PCM16 WebSockets),{" "}
-        <strong className="font-[680] text-[#175045]">Karma Niyati</strong>{" "}
+        <strong className="font-[680] text-[var(--mint-ink)]">Karma Niyati</strong>{" "}
         (ValuCalc RAG API),{" "}
-        <strong className="font-[680] text-[#175045]">TCET IOMS</strong>{" "}
+        <strong className="font-[680] text-[var(--mint-ink)]">TCET IOMS</strong>{" "}
         (production tracker), and{" "}
-        <strong className="font-[680] text-[#175045]">FastCRUD PR #309</strong>.
+        <strong className="font-[680] text-[var(--mint-ink)]">FastCRUD PR #309</strong>.
       </>
     ),
     tags: ["TalkFlow", "Karma Niyati", "TCET IOMS", "FastCRUD PR #309"],
@@ -419,9 +419,9 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Databases & Retrieval",
     copy: (
       <>
-        <strong className="font-[680] text-[#784126]">Enpointe Global</strong>{" "}
+        <strong className="font-[680] text-[var(--apricot-ink)]">Enpointe Global</strong>{" "}
         (partitioned cinema-ticketing tables by date: 15–20 s → ~2 s) and{" "}
-        <strong className="font-[680] text-[#784126]">TCET IOMS</strong>{" "}
+        <strong className="font-[680] text-[var(--apricot-ink)]">TCET IOMS</strong>{" "}
         production database.
       </>
     ),
@@ -434,7 +434,7 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Databases & Retrieval",
     copy: (
       <>
-        <strong className="font-[680] text-[#784126]">SevaLink</strong>{" "}
+        <strong className="font-[680] text-[var(--apricot-ink)]">SevaLink</strong>{" "}
         (conditional writes on versioned shelter records + DynamoDB Streams
         triggering Telegram volunteer alerts).
       </>
@@ -448,9 +448,9 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Developer Tools",
     copy: (
       <>
-        <strong className="font-[680] text-[#5b3c90]">SevaLink</strong>{" "}
+        <strong className="font-[680] text-[var(--lav-ink)]">SevaLink</strong>{" "}
         (serverless dispatcher in{" "}
-        <code className="font-mono-code rounded-[5px] bg-white/75 px-[5px] py-[1px] text-[13px] font-[560] text-[#5b3c90]">
+        <code className="font-mono-code rounded-[5px] bg-[var(--surface)] px-[5px] py-[1px] text-[13px] font-[560] text-[var(--lav-ink)]">
           ap-south-1
         </code>{" "}
         Mumbai with API Gateway, Lambda, DynamoDB Streams, and Amplify).
@@ -465,13 +465,13 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Frameworks & APIs",
     copy: (
       <>
-        <strong className="font-[680] text-[#175045]">Enpointe Global</strong>{" "}
+        <strong className="font-[680] text-[var(--mint-ink)]">Enpointe Global</strong>{" "}
         (100+ Excel/PDF report fixes),{" "}
-        <strong className="font-[680] text-[#175045]">TalkFlow</strong> (Next.js
+        <strong className="font-[680] text-[var(--mint-ink)]">TalkFlow</strong> (Next.js
         15 / React 19 UI),{" "}
-        <strong className="font-[680] text-[#175045]">Obsin</strong>{" "}
+        <strong className="font-[680] text-[var(--mint-ink)]">Obsin</strong>{" "}
         (local-first PWA), and{" "}
-        <strong className="font-[680] text-[#175045]">ValuCalc</strong>.
+        <strong className="font-[680] text-[var(--mint-ink)]">ValuCalc</strong>.
       </>
     ),
     tags: ["Enpointe Global", "TalkFlow", "Obsin", "ValuCalc"],
@@ -483,11 +483,11 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Developer Tools",
     copy: (
       <>
-        <strong className="font-[680] text-[#5b3c90]">Enpointe Global</strong>{" "}
+        <strong className="font-[680] text-[var(--lav-ink)]">Enpointe Global</strong>{" "}
         backend services,{" "}
-        <strong className="font-[680] text-[#5b3c90]">TalkFlow</strong>{" "}
+        <strong className="font-[680] text-[var(--lav-ink)]">TalkFlow</strong>{" "}
         full-stack container setup, and{" "}
-        <strong className="font-[680] text-[#5b3c90]">TCET IOMS</strong>{" "}
+        <strong className="font-[680] text-[var(--lav-ink)]">TCET IOMS</strong>{" "}
         Docker Compose + Traefik deployment.
       </>
     ),
@@ -500,10 +500,10 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Databases & Retrieval",
     copy: (
       <>
-        <strong className="font-[680] text-[#784126]">ValuCalc</strong> at Karma
+        <strong className="font-[680] text-[var(--apricot-ink)]">ValuCalc</strong> at Karma
         Niyati (PyMuPDF + Tesseract OCR + Sentence Transformers + Gemini 2.0
         Flash) and{" "}
-        <strong className="font-[680] text-[#784126]">RAG Chat App</strong>.
+        <strong className="font-[680] text-[var(--apricot-ink)]">RAG Chat App</strong>.
       </>
     ),
     tags: ["ValuCalc", "RAG Chat App"],
@@ -515,7 +515,7 @@ const PROOF_ITEMS: readonly ProofItem[] = [
     category: "Developer Tools",
     copy: (
       <>
-        <strong className="font-[680] text-[#5b3c90]">VectoRex</strong>{" "}
+        <strong className="font-[680] text-[var(--lav-ink)]">VectoRex</strong>{" "}
         (automated CTest suite for distance metrics, storage corruption checks,
         and HNSW search accuracy).
       </>
@@ -532,11 +532,11 @@ export function ProofLedger() {
       <header className="mb-4 sm:mb-[clamp(18px,2.4cqi,24px)]">
         <h2
           id="beyond-work-heading"
-          className="font-display text-[clamp(22px,3cqi,32px)] leading-[1.16] font-semibold tracking-[-0.03em] text-[#222222]"
+          className="font-display text-[clamp(22px,3cqi,32px)] leading-[1.16] font-semibold tracking-[-0.03em] text-[var(--ink)]"
         >
           Beyond work
         </h2>
-        <p className="mt-1.5 text-[14px] leading-[1.45] font-[460] tracking-[-0.01em] text-[#575757] [text-wrap:balance] sm:text-[clamp(14px,1.5cqi,15.5px)]">
+        <p className="mt-1.5 text-[14px] leading-[1.45] font-[460] tracking-[-0.01em] text-[var(--muted-ink)] [text-wrap:balance] sm:text-[clamp(14px,1.5cqi,15.5px)]">
           Credentials, competition results, and the tools I ship with.
         </p>
       </header>
@@ -544,19 +544,19 @@ export function ProofLedger() {
       <div className="grid grid-cols-1 items-stretch gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:gap-5">
         {/* Left Tactile White Card: Track Record */}
         <div
-          className="flex min-w-0 flex-col rounded-[16px] border border-[#e2e2e2] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.02),0_6px_18px_-12px_rgba(0,0,0,0.07)] sm:rounded-[18px]"
+          className="flex min-w-0 flex-col rounded-[16px] border border-[var(--line)] bg-[var(--surface)] shadow-[0_1px_2px_rgba(0,0,0,0.02),0_6px_18px_-12px_rgba(0,0,0,0.07)] sm:rounded-[18px]"
           aria-label="Track record"
         >
-          <div className="flex items-baseline justify-between gap-2.5 border-b border-[#efefef] px-4 pt-3.5 pb-3 sm:px-5 sm:pt-4 sm:pb-3.5">
-            <h3 className="font-display text-[16px] leading-[1.2] font-semibold tracking-[-0.02em] text-[#222222]">
+          <div className="flex items-baseline justify-between gap-2.5 border-b border-[var(--line-soft)] px-4 pt-3.5 pb-3 sm:px-5 sm:pt-4 sm:pb-3.5">
+            <h3 className="font-display text-[16px] leading-[1.2] font-semibold tracking-[-0.02em] text-[var(--ink)]">
               Track record
             </h3>
-            <span className="text-[12.5px] leading-[1.2] font-[480] tracking-[-0.006em] text-[#6b6b6b]">
+            <span className="text-[12.5px] leading-[1.2] font-[480] tracking-[-0.006em] text-[var(--soft-ink)]">
               Verified milestones
             </span>
           </div>
 
-          <div className="flex flex-1 flex-col divide-y divide-[#f0f0f0]">
+          <div className="flex flex-1 flex-col divide-y divide-[var(--line-soft)]">
             {MILESTONES.map((m) => {
               const tone = TONE_CLASSES[m.tone];
               const content = (
@@ -586,11 +586,11 @@ export function ProofLedger() {
                       ) : null}
                     </div>
 
-                    <h4 className="font-display text-[15.5px] leading-[1.25] font-semibold tracking-[-0.02em] text-[#222222] tabular-nums sm:text-[16px]">
+                    <h4 className="font-display text-[15.5px] leading-[1.25] font-semibold tracking-[-0.02em] text-[var(--ink)] tabular-nums sm:text-[16px]">
                       {m.headline}
                     </h4>
 
-                    <p className="mt-[3px] text-[13.5px] leading-[1.45] font-[450] tracking-[-0.006em] text-[#575757] [text-wrap:pretty]">
+                    <p className="mt-[3px] text-[13.5px] leading-[1.45] font-[450] tracking-[-0.006em] text-[var(--muted-ink)] [text-wrap:pretty]">
                       {m.detail}
                     </p>
                   </div>
@@ -605,7 +605,7 @@ export function ProofLedger() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={m.linkAria}
-                    className={`group flex cursor-pointer items-start gap-[11px] px-4 py-[13px] text-inherit no-underline transition-[background-color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.99] motion-reduce:active:scale-100 sm:gap-[13px] sm:px-5 sm:py-[15px] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#fafafa] focus-visible:rounded-[10px] focus-visible:-outline-offset-2 ${tone.focusOutline}`}
+                    className={`group flex cursor-pointer items-start gap-[11px] px-4 py-[13px] text-inherit no-underline transition-[background-color,transform] duration-[150ms] ease-[var(--ease-out)] [touch-action:manipulation] [-webkit-tap-highlight-color:transparent] active:scale-[0.99] motion-reduce:active:scale-100 sm:gap-[13px] sm:px-5 sm:py-[15px] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface-soft)] focus-visible:rounded-[10px] focus-visible:-outline-offset-2 ${tone.focusOutline}`}
                   >
                     {content}
                   </a>
@@ -626,14 +626,14 @@ export function ProofLedger() {
 
         {/* Right Tactile White Card: Where I Used It */}
         <div
-          className="flex min-w-0 flex-col rounded-[16px] border border-[#e2e2e2] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.02),0_6px_18px_-12px_rgba(0,0,0,0.07)] sm:rounded-[18px]"
+          className="flex min-w-0 flex-col rounded-[16px] border border-[var(--line)] bg-[var(--surface)] shadow-[0_1px_2px_rgba(0,0,0,0.02),0_6px_18px_-12px_rgba(0,0,0,0.07)] sm:rounded-[18px]"
           aria-label="Interactive toolkit spotlight"
         >
-          <div className="flex items-baseline justify-between gap-2.5 border-b border-[#efefef] px-4 pt-3.5 pb-3 sm:px-5 sm:pt-4 sm:pb-3.5">
-            <h3 className="font-display text-[16px] leading-[1.2] font-semibold tracking-[-0.02em] text-[#222222]">
+          <div className="flex items-baseline justify-between gap-2.5 border-b border-[var(--line-soft)] px-4 pt-3.5 pb-3 sm:px-5 sm:pt-4 sm:pb-3.5">
+            <h3 className="font-display text-[16px] leading-[1.2] font-semibold tracking-[-0.02em] text-[var(--ink)]">
               Where I used it
             </h3>
-            <span className="text-[12.5px] leading-[1.2] font-[480] tracking-[-0.006em] text-[#6b6b6b]">
+            <span className="text-[12.5px] leading-[1.2] font-[480] tracking-[-0.006em] text-[var(--soft-ink)]">
               Select a tool
             </span>
           </div>
@@ -658,7 +658,7 @@ export function ProofLedger() {
                     className={`pressable inline-flex min-h-[40px] cursor-pointer items-center gap-1.5 rounded-[10px] border px-3 text-[13.5px] leading-none font-[540] tracking-[-0.008em] sm:min-h-[36px] ${
                       isActive
                         ? tone.chipActive
-                        : "border-[#e4e4e4] bg-[#f8f8f8] text-[#222222] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#d8d8d8] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#efefef]"
+                        : "border-[var(--line-soft)] bg-[var(--paper)] text-[var(--ink)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--border-strong)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--line-soft)]"
                     }`}
                   >
                     <span
@@ -690,7 +690,7 @@ export function ProofLedger() {
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span
-                        className={`font-display inline-flex items-center rounded-[8px] border bg-white px-2.5 py-1 text-[13px] leading-[1.15] font-[640] tracking-[-0.015em] shadow-[0_1px_2px_rgba(0,0,0,0.025)] ${tone.pillBorder} ${tone.ink}`}
+                        className={`font-display inline-flex items-center rounded-[8px] border bg-[var(--surface)] px-2.5 py-1 text-[13px] leading-[1.15] font-[640] tracking-[-0.015em] shadow-[0_1px_2px_rgba(0,0,0,0.025)] ${tone.pillBorder} ${tone.ink}`}
                       >
                         {item.tool}
                       </span>
@@ -717,7 +717,7 @@ export function ProofLedger() {
                       {item.tags.map((tag) => (
                         <span
                           key={tag}
-                          className={`inline-flex items-center rounded-[8px] border bg-white/75 px-[9px] py-1 text-[12.5px] leading-[1.1] font-[580] ${tone.pillBorder} ${tone.ink}`}
+                          className={`inline-flex items-center rounded-[8px] border bg-[var(--surface)] px-[9px] py-1 text-[12.5px] leading-[1.1] font-[580] ${tone.pillBorder} ${tone.ink}`}
                         >
                           {tag}
                         </span>
@@ -729,11 +729,11 @@ export function ProofLedger() {
             </div>
 
             {/* Quiet Strip: Also in Rotation */}
-            <div className="mt-auto flex flex-col gap-1 border-t border-[#f0f0f0] pt-3.5">
-              <span className="text-[12px] leading-[1.2] font-[580] tracking-[0.005em] text-[#6b6b6b]">
+            <div className="mt-auto flex flex-col gap-1 border-t border-[var(--line-soft)] pt-3.5">
+              <span className="text-[12px] leading-[1.2] font-[580] tracking-[0.005em] text-[var(--soft-ink)]">
                 Also in rotation
               </span>
-              <p className="text-[12.5px] leading-[1.48] font-[450] text-[#575757] [text-wrap:pretty]">
+              <p className="text-[12.5px] leading-[1.48] font-[450] text-[var(--muted-ink)] [text-wrap:pretty]">
                 SQL · JavaScript · TypeScript · HTML/CSS · Node.js · Express.js
                 · REST APIs · WebSockets · PostgreSQL · MongoDB · Redis ·
                 Embeddings · Linux · Git · GitHub Actions · pytest

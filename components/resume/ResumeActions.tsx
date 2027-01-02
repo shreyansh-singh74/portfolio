@@ -49,7 +49,7 @@ export function ResumeActions({ layout = "desktop", email }: ResumeActionsProps)
         <a
           href="/resume.pdf"
           download="Shreyansh_Singh_Resume.pdf"
-          className="pressable inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full border border-[#222222] bg-[#222222] px-[18px] text-[13.5px] font-semibold whitespace-nowrap text-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] hover:border-[#383838] hover:bg-[#383838]"
+          className="pressable inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full border border-[var(--ink)] bg-[var(--ink)] px-[18px] text-[13.5px] font-semibold whitespace-nowrap text-[var(--paper)] shadow-[0_1px_3px_rgba(0,0,0,0.12)] hover:border-[var(--ink-hover)] hover:bg-[var(--ink-hover)]"
         >
           <DownloadIcon />
           <span>Download PDF</span>
@@ -60,7 +60,7 @@ export function ResumeActions({ layout = "desktop", email }: ResumeActionsProps)
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="group pressable inline-flex min-h-[42px] min-w-[132px] flex-1 items-center justify-center gap-1.5 rounded-full border border-[#d8d8d8] bg-white px-3 text-[12.5px] font-semibold whitespace-nowrap text-[#222222] hover:border-[#c6c6c6] hover:bg-[#f3f3f3]"
+            className="group pressable inline-flex min-h-[42px] min-w-[132px] flex-1 items-center justify-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--surface)] px-3 text-[12.5px] font-semibold whitespace-nowrap text-[var(--ink)] hover:border-[var(--border-strong)] hover:bg-[var(--surface-soft)]"
           >
             <span>Open in new tab</span>
             <ExternalArrowIcon />
@@ -81,7 +81,7 @@ export function ResumeActions({ layout = "desktop", email }: ResumeActionsProps)
       <a
         href="/resume.pdf"
         download="Shreyansh_Singh_Resume.pdf"
-        className="pressable inline-flex min-h-[42px] items-center justify-center gap-2 rounded-full border border-[#222222] bg-[#222222] px-[18px] text-[13.5px] font-semibold whitespace-nowrap text-white shadow-[0_1px_3px_rgba(0,0,0,0.12)] hover:border-[#383838] hover:bg-[#383838]"
+        className="pressable inline-flex min-h-[42px] items-center justify-center gap-2 rounded-full border border-[var(--ink)] bg-[var(--ink)] px-[18px] text-[13.5px] font-semibold whitespace-nowrap text-[var(--paper)] shadow-[0_1px_3px_rgba(0,0,0,0.12)] hover:border-[var(--ink-hover)] hover:bg-[var(--ink-hover)]"
       >
         <DownloadIcon />
         <span>Download PDF</span>
@@ -91,7 +91,7 @@ export function ResumeActions({ layout = "desktop", email }: ResumeActionsProps)
         href="/resume.pdf"
         target="_blank"
         rel="noopener noreferrer"
-        className="group pressable inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-full border border-[#d8d8d8] bg-white px-[15px] text-[13.5px] font-medium whitespace-nowrap text-[#222222] hover:border-[#c6c6c6] hover:bg-[#f3f3f3]"
+        className="group pressable inline-flex min-h-[42px] items-center justify-center gap-1.5 rounded-full border border-[var(--border-strong)] bg-[var(--surface)] px-[15px] text-[13.5px] font-medium whitespace-nowrap text-[var(--ink)] hover:border-[var(--border-strong)] hover:bg-[var(--surface-soft)]"
       >
         <span>Open in new tab</span>
         <ExternalArrowIcon />

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Wordmark } from "./Wordmark";
+import { ThemeToggle } from "@/components/theme";
 
 type NavItemId = "home" | "projects" | "experience" | "resume" | "contact";
 
@@ -21,36 +22,36 @@ const NAV_ITEMS: readonly NavDockItem[] = [
     id: "home",
     href: "/",
     label: "Home",
-    pale: "#eff0f2",
-    tone: "#292e38",
+    pale: "var(--tag-bg)",
+    tone: "var(--ink)",
   },
   {
     id: "projects",
     href: "/projects",
     label: "Projects",
-    pale: "#eaf2ff",
-    tone: "#234f99",
+    pale: "var(--blue-bg)",
+    tone: "var(--blue-ink)",
   },
   {
     id: "experience",
     href: "/experience",
     label: "Experience",
-    pale: "#fff1e6",
-    tone: "#784126",
+    pale: "var(--apricot-bg)",
+    tone: "var(--apricot-ink)",
   },
   {
     id: "resume",
     href: "/resume",
     label: "Résumé",
-    pale: "#f0eafd",
-    tone: "#644499",
+    pale: "var(--lav-bg)",
+    tone: "var(--lav-ink)",
   },
   {
     id: "contact",
     href: "/contact",
     label: "Contact",
-    pale: "#e2f6ef",
-    tone: "#215b4f",
+    pale: "var(--mint-bg)",
+    tone: "var(--mint-ink)",
   },
 ];
 
@@ -214,7 +215,7 @@ function DockArtIcon({
           </g>
           <path
             d="M8 3.3h13l7 7V29q0 2.8-2.9 2.8H8Q5.4 31.8 5.4 29V6Q5.4 3.3 8 3.3Z"
-            fill="#faf7ff"
+            fill="var(--lav-bg)"
             stroke="#8867bc"
             strokeWidth="1.4"
           />
@@ -263,7 +264,7 @@ function DockArtIcon({
             stroke="#348975"
             strokeWidth="1.4"
           />
-          <path d="M7.8 8.6h20.5" stroke="#fff" strokeWidth="1.2" />
+          <path d="M7.8 8.6h20.5" stroke="var(--surface)" strokeWidth="1.2" />
         </svg>
       );
   }
@@ -278,8 +279,8 @@ const NAVBAR_CSS = `
   gap: 2px;
   align-items: stretch;
   border-radius: 15px;
-  border: 1px solid #e2e2e2;
-  background: #ffffff;
+  border: 1px solid var(--line);
+  background: var(--surface);
   box-shadow: 0 2px 5px #00000005, 0 4px 14px -9px #00000033;
 }
 .shell-nav-links[data-open="true"] {
@@ -339,7 +340,7 @@ const NAVBAR_CSS = `
   width: 4px;
 }
 .shell-nav-launch {
-  background: #ffffff;
+  background: var(--surface);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -349,8 +350,8 @@ const NAVBAR_CSS = `
   min-height: 40px;
   font-size: 14px;
   font-weight: 590;
-  color: #222222;
-  border: 1px solid #dedede;
+  color: var(--ink);
+  border: 1px solid var(--line);
   cursor: pointer;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
@@ -431,8 +432,8 @@ const NAVBAR_CSS = `
   }
   .shell-nav-item:not([aria-current="page"])::after {
     content: attr(aria-label);
-    background: #222222;
-    color: #ffffff;
+    background: var(--ink);
+    color: var(--surface);
     font: 520 12px/1.35 var(--font-hanken), system-ui, sans-serif;
     border-radius: 7px;
     position: absolute;
@@ -558,6 +559,7 @@ export function Navbar() {
 
       <Wordmark />
 
+      <div className="flex items-center gap-[10px] sm:gap-3">
       <button
         ref={launchRef}
         type="button"
@@ -611,6 +613,11 @@ export function Navbar() {
           );
         })}
       </nav>
+
+      <ThemeToggle
+        className="pressable inline-flex h-[44px] w-[44px] shrink-0 cursor-pointer items-center justify-center rounded-full border border-[var(--line)] bg-[var(--surface)] text-[var(--ink)] transition-colors hover:border-[var(--border-strong)] hover:bg-[var(--surface-soft)] [&_svg]:h-[18px] [&_svg]:w-[18px] sm:h-[46px] sm:w-[46px]"
+      />
+      </div>
     </header>
   );
 }

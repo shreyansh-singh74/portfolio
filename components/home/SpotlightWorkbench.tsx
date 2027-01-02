@@ -46,56 +46,56 @@ const TONE_CLASSES: Record<
   }
 > = {
   blue: {
-    tabActive: "bg-[#ebf3ff] border-[#c9ddfb] text-[#234f99]",
-    catPill: "bg-[#ebf3ff] border-[#c9ddfb] text-[#234f99]",
-    metricTile: "bg-[#ebf3ff] border-[#c9ddfb]",
-    metricVal: "text-[#234f99]",
-    metricLbl: "text-[#27496f]",
+    tabActive: "bg-[var(--blue-bg)] border-[var(--blue-border)] text-[var(--blue-ink)]",
+    catPill: "bg-[var(--blue-bg)] border-[var(--blue-border)] text-[var(--blue-ink)]",
+    metricTile: "bg-[var(--blue-bg)] border-[var(--blue-border)]",
+    metricVal: "text-[var(--blue-ink)]",
+    metricLbl: "text-[var(--blue-text)]",
     primaryBtn:
-      "bg-[#ebf3ff] border-[#c9ddfb] text-[#234f99] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#dceaff]",
-    labPaneBorder: "border-[#c9ddfb] bg-[#ebf3ff]",
-    moreDot: "bg-[#bdd6ff] border-[#234f99]",
+      "bg-[var(--blue-bg)] border-[var(--blue-border)] text-[var(--blue-ink)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--blue-deep)]",
+    labPaneBorder: "border-[var(--blue-border)] bg-[var(--blue-bg)]",
+    moreDot: "bg-[var(--blue-stroke)] border-[var(--blue-ink)]",
     moreHover:
-      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#ebf3ff] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#c9ddfb]",
+      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--blue-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--blue-border)]",
   },
   mint: {
-    tabActive: "bg-[#e3f5ef] border-[#b6e3d4] text-[#175045]",
-    catPill: "bg-[#e3f5ef] border-[#b6e3d4] text-[#175045]",
-    metricTile: "bg-[#e3f5ef] border-[#b6e3d4]",
-    metricVal: "text-[#175045]",
-    metricLbl: "text-[#205b50]",
+    tabActive: "bg-[var(--mint-bg)] border-[var(--mint-border)] text-[var(--mint-ink)]",
+    catPill: "bg-[var(--mint-bg)] border-[var(--mint-border)] text-[var(--mint-ink)]",
+    metricTile: "bg-[var(--mint-bg)] border-[var(--mint-border)]",
+    metricVal: "text-[var(--mint-ink)]",
+    metricLbl: "text-[var(--mint-text)]",
     primaryBtn:
-      "bg-[#e3f5ef] border-[#b6e3d4] text-[#175045] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#cfede3]",
-    labPaneBorder: "border-[#b6e3d4] bg-[#e3f5ef]",
-    moreDot: "bg-[#a8e4d6] border-[#175045]",
+      "bg-[var(--mint-bg)] border-[var(--mint-border)] text-[var(--mint-ink)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--mint-deep)]",
+    labPaneBorder: "border-[var(--mint-border)] bg-[var(--mint-bg)]",
+    moreDot: "bg-[var(--mint-stroke)] border-[var(--mint-ink)]",
     moreHover:
-      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#e3f5ef] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#b6e3d4]",
+      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--mint-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--mint-border)]",
   },
   apricot: {
-    tabActive: "bg-[#fff1e6] border-[#f3d0b3] text-[#784126]",
-    catPill: "bg-[#fff1e6] border-[#f3d0b3] text-[#784126]",
-    metricTile: "bg-[#fff1e6] border-[#f3d0b3]",
-    metricVal: "text-[#784126]",
-    metricLbl: "text-[#6c3b22]",
+    tabActive: "bg-[var(--apricot-bg)] border-[var(--apricot-border)] text-[var(--apricot-ink)]",
+    catPill: "bg-[var(--apricot-bg)] border-[var(--apricot-border)] text-[var(--apricot-ink)]",
+    metricTile: "bg-[var(--apricot-bg)] border-[var(--apricot-border)]",
+    metricVal: "text-[var(--apricot-ink)]",
+    metricLbl: "text-[var(--apricot-text)]",
     primaryBtn:
-      "bg-[#fff1e6] border-[#f3d0b3] text-[#784126] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#ffe2cc]",
-    labPaneBorder: "border-[#f3d0b3] bg-[#fff1e6]",
-    moreDot: "bg-[#f5c8a2] border-[#784126]",
+      "bg-[var(--apricot-bg)] border-[var(--apricot-border)] text-[var(--apricot-ink)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--apricot-deep)]",
+    labPaneBorder: "border-[var(--apricot-border)] bg-[var(--apricot-bg)]",
+    moreDot: "bg-[var(--apricot-stroke)] border-[var(--apricot-ink)]",
     moreHover:
-      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#fff1e6] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#f3d0b3]",
+      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--apricot-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--apricot-border)]",
   },
   lav: {
-    tabActive: "bg-[#f0eafd] border-[#d6c7f7] text-[#5b3c90]",
-    catPill: "bg-[#f0eafd] border-[#d6c7f7] text-[#5b3c90]",
-    metricTile: "bg-[#f0eafd] border-[#d6c7f7]",
-    metricVal: "text-[#5b3c90]",
-    metricLbl: "text-[#4e347d]",
+    tabActive: "bg-[var(--lav-bg)] border-[var(--lav-border)] text-[var(--lav-ink)]",
+    catPill: "bg-[var(--lav-bg)] border-[var(--lav-border)] text-[var(--lav-ink)]",
+    metricTile: "bg-[var(--lav-bg)] border-[var(--lav-border)]",
+    metricVal: "text-[var(--lav-ink)]",
+    metricLbl: "text-[var(--lav-text)]",
     primaryBtn:
-      "bg-[#f0eafd] border-[#d6c7f7] text-[#5b3c90] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#e3d7fb]",
-    labPaneBorder: "border-[#d6c7f7] bg-[#f0eafd]",
-    moreDot: "bg-[#d1bdf8] border-[#5b3c90]",
+      "bg-[var(--lav-bg)] border-[var(--lav-border)] text-[var(--lav-ink)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--lav-deep)]",
+    labPaneBorder: "border-[var(--lav-border)] bg-[var(--lav-bg)]",
+    moreDot: "bg-[var(--lav-stroke)] border-[var(--lav-ink)]",
     moreHover:
-      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f0eafd] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#d6c7f7]",
+      "[@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--lav-bg)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--lav-border)]",
   },
 };
 
@@ -319,37 +319,37 @@ function TabIcon({ id, active }: { id: SpotlightId; active: boolean }) {
           width="23"
           height="23"
           rx="7"
-          fill="#dceaff"
+          fill="var(--blue-deep)"
           stroke="#383942"
           strokeWidth="1.4"
         />
         <path
           d="M7.5 18.5 12 11.5 16.5 15.5 20.5 9.5"
-          stroke="#234f99"
+          stroke="var(--blue-ink)"
           strokeWidth="1.8"
         />
         <circle
           cx="7.5"
           cy="18.5"
           r="2.1"
-          fill="#fff"
-          stroke="#234f99"
+          fill="var(--surface)"
+          stroke="var(--blue-ink)"
           strokeWidth="1.4"
         />
         <circle
           cx="12"
           cy="11.5"
           r="2.1"
-          fill="#fff"
-          stroke="#234f99"
+          fill="var(--surface)"
+          stroke="var(--blue-ink)"
           strokeWidth="1.4"
         />
         <circle
           cx="16.5"
           cy="15.5"
           r="2.1"
-          fill="#fff"
-          stroke="#234f99"
+          fill="var(--surface)"
+          stroke="var(--blue-ink)"
           strokeWidth="1.4"
         />
         <circle
@@ -357,7 +357,7 @@ function TabIcon({ id, active }: { id: SpotlightId; active: boolean }) {
           cy="9.5"
           r="2.4"
           fill="#4986e9"
-          stroke="#234f99"
+          stroke="var(--blue-ink)"
           strokeWidth="1.4"
         />
       </svg>
@@ -380,13 +380,13 @@ function TabIcon({ id, active }: { id: SpotlightId; active: boolean }) {
           width="23"
           height="23"
           rx="7"
-          fill="#cfede3"
+          fill="var(--mint-deep)"
           stroke="#383942"
           strokeWidth="1.4"
         />
         <path
           d="M7.5 12v4M10.7 9.5v9M14 7.5v13M17.3 10.5v7M20.5 12.2v3.6"
-          stroke="#175045"
+          stroke="var(--mint-ink)"
           strokeWidth="2"
         />
         <circle cx="14" cy="7.5" r="1.4" fill="#e05a3a" />
@@ -410,15 +410,15 @@ function TabIcon({ id, active }: { id: SpotlightId; active: boolean }) {
           width="23"
           height="23"
           rx="7"
-          fill="#ffe2cc"
+          fill="var(--apricot-deep)"
           stroke="#383942"
           strokeWidth="1.4"
         />
         <path d="M6.8 13.5 14 7.8l7.2 5.7" stroke="#383942" strokeWidth="1.7" />
         <path
           d="M9 12.2v7.6q0 1.2 1.2 1.2h7.6q1.2 0 1.2-1.2v-7.6"
-          fill="#fff"
-          stroke="#784126"
+          fill="var(--surface)"
+          stroke="var(--apricot-ink)"
           strokeWidth="1.4"
         />
         <path
@@ -445,7 +445,7 @@ function TabIcon({ id, active }: { id: SpotlightId; active: boolean }) {
         width="23"
         height="23"
         rx="7"
-        fill="#e3d7fb"
+        fill="var(--lav-deep)"
         stroke="#383942"
         strokeWidth="1.4"
       />
@@ -453,16 +453,16 @@ function TabIcon({ id, active }: { id: SpotlightId; active: boolean }) {
         cx="9.5"
         cy="9.5"
         r="2.2"
-        fill="#fff"
-        stroke="#5b3c90"
+        fill="var(--surface)"
+        stroke="var(--lav-ink)"
         strokeWidth="1.4"
       />
       <circle
         cx="9.5"
         cy="18.5"
         r="2.2"
-        fill="#fff"
-        stroke="#5b3c90"
+        fill="var(--surface)"
+        stroke="var(--lav-ink)"
         strokeWidth="1.4"
       />
       <circle
@@ -470,12 +470,12 @@ function TabIcon({ id, active }: { id: SpotlightId; active: boolean }) {
         cy="17.5"
         r="2.2"
         fill="#b9a0ef"
-        stroke="#5b3c90"
+        stroke="var(--lav-ink)"
         strokeWidth="1.4"
       />
       <path
         d="M9.5 11.8v4.4M11.8 10.2q5.8.6 6.7 5"
-        stroke="#5b3c90"
+        stroke="var(--lav-ink)"
         strokeWidth="1.55"
       />
     </svg>
@@ -525,18 +525,18 @@ export function SpotlightWorkbench() {
         <div className="min-w-0">
           <h2
             id="selected-work-heading"
-            className="font-display text-[clamp(22px,3cqi,32px)] leading-[1.12] font-semibold tracking-[-0.03em] text-[#222222]"
+            className="font-display text-[clamp(22px,3cqi,32px)] leading-[1.12] font-semibold tracking-[-0.03em] text-[var(--ink)]"
           >
             Selected work
           </h2>
-          <p className="mt-[5px] text-[14px] leading-[1.4] font-[470] tracking-[-0.01em] text-[#575757] sm:text-[14.5px]">
+          <p className="mt-[5px] text-[14px] leading-[1.4] font-[470] tracking-[-0.01em] text-[var(--muted-ink)] sm:text-[14.5px]">
             Interactive proof from four shipped builds.
           </p>
         </div>
 
         <Link
           href="/projects"
-          className="group pressable inline-flex min-h-[40px] flex-none items-center gap-1.5 rounded-[11px] border border-[#e2e2e2] bg-white px-[13px] py-1.5 text-[13.5px] leading-[1.2] font-[580] tracking-[-0.01em] whitespace-nowrap text-[#222222] no-underline shadow-[0_1px_2px_rgba(0,0,0,0.025)] sm:min-h-[36px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#d4d4d8] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f4f4f5]"
+          className="group pressable inline-flex min-h-[40px] flex-none items-center gap-1.5 rounded-[11px] border border-[var(--line)] bg-[var(--surface)] px-[13px] py-1.5 text-[13.5px] leading-[1.2] font-[580] tracking-[-0.01em] whitespace-nowrap text-[var(--ink)] no-underline shadow-[0_1px_2px_rgba(0,0,0,0.025)] sm:min-h-[36px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--border-strong)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface-soft)]"
         >
           <span>All 12 projects</span>
           <ArrowRightIcon />
@@ -549,7 +549,7 @@ export function SpotlightWorkbench() {
           role="tablist"
           aria-label="Featured projects"
           onKeyDown={handleTabKeyDown}
-          className="grid grid-cols-2 gap-1 rounded-[16px] border border-[#e2e2e2] bg-white p-1 shadow-[0_2px_5px_rgba(0,0,0,0.02),0_4px_14px_-9px_rgba(0,0,0,0.1)] sm:gap-[5px] sm:p-[5px] md:grid-cols-4"
+          className="grid grid-cols-2 gap-1 rounded-[16px] border border-[var(--line)] bg-[var(--surface)] p-1 shadow-[0_2px_5px_rgba(0,0,0,0.02),0_4px_14px_-9px_rgba(0,0,0,0.1)] sm:gap-[5px] sm:p-[5px] md:grid-cols-4"
         >
           {SPOTLIGHT_ITEMS.map((item, idx) => {
             const isActive = item.id === activeId;
@@ -570,7 +570,7 @@ export function SpotlightWorkbench() {
                 className={`group pressable inline-flex min-h-[44px] min-w-0 cursor-pointer items-center justify-start gap-2 rounded-[11px] border px-2 py-1.5 text-left sm:gap-[9px] sm:px-2.5 ${
                   isActive
                     ? tone.tabActive
-                    : "border-transparent bg-transparent text-[#575757] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f5f5f7] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#222222]"
+                    : "border-transparent bg-transparent text-[var(--muted-ink)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface-soft)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--ink)]"
                 }`}
               >
                 <TabIcon id={item.id} active={isActive} />
@@ -589,7 +589,7 @@ export function SpotlightWorkbench() {
       </div>
 
       {/* Zero-Shift Stacked Showcase Shell */}
-      <div className="grid overflow-hidden rounded-[20px] border border-[#e2e2e2] bg-white shadow-[0_2px_8px_rgba(0,0,0,0.025),0_10px_24px_-16px_rgba(0,0,0,0.12)]">
+      <div className="grid overflow-hidden rounded-[20px] border border-[var(--line)] bg-[var(--surface)] shadow-[0_2px_8px_rgba(0,0,0,0.025),0_10px_24px_-16px_rgba(0,0,0,0.12)]">
         {SPOTLIGHT_ITEMS.map((item) => {
           const isActive = item.id === activeId;
           const tone = TONE_CLASSES[item.theme];
@@ -621,7 +621,7 @@ export function SpotlightWorkbench() {
                     {item.tech.map((tech) => (
                       <span
                         key={tech}
-                        className="inline-flex items-center rounded-[6px] border border-[#e6e6ea] bg-[#f4f4f6] px-2 py-[2px] text-[11.5px] leading-[1.3] font-[560] whitespace-nowrap text-[#4a4b55]"
+                        className="inline-flex items-center rounded-[6px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-2 py-[2px] text-[11.5px] leading-[1.3] font-[560] whitespace-nowrap text-[var(--muted-ink)]"
                       >
                         {tech}
                       </span>
@@ -629,11 +629,11 @@ export function SpotlightWorkbench() {
                   </div>
                 </div>
 
-                <h3 className="font-display text-[clamp(22px,2.5cqi,28px)] leading-[1.12] font-[620] tracking-[-0.028em] text-[#222222]">
+                <h3 className="font-display text-[clamp(22px,2.5cqi,28px)] leading-[1.12] font-[620] tracking-[-0.028em] text-[var(--ink)]">
                   {item.title}
                 </h3>
 
-                <p className="text-[14px] leading-[1.48] font-[460] tracking-[-0.008em] text-[#3d3e45] [text-wrap:pretty] sm:text-[14.8px]">
+                <p className="text-[14px] leading-[1.48] font-[460] tracking-[-0.008em] text-[var(--muted-ink)] [text-wrap:pretty] sm:text-[14.8px]">
                   {item.summary}
                 </p>
 
@@ -661,7 +661,7 @@ export function SpotlightWorkbench() {
                   ))}
                 </div>
 
-                <p className="text-[12.2px] leading-[1.42] font-[470] text-[#6b6b6b] [text-wrap:pretty]">
+                <p className="text-[12.2px] leading-[1.42] font-[470] text-[var(--soft-ink)] [text-wrap:pretty]">
                   {item.workbenchNote}
                 </p>
 
@@ -675,7 +675,7 @@ export function SpotlightWorkbench() {
                       className={`group pressable inline-flex min-h-[40px] items-center gap-1 rounded-[9px] border px-[11px] py-1.5 text-[13px] leading-[1.2] font-semibold tracking-[-0.01em] whitespace-nowrap no-underline sm:min-h-[36px] ${
                         link.primary
                           ? tone.primaryBtn
-                          : "border-[#e4e4e7] bg-transparent text-[#3c3d45] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#d4d4d8] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f4f4f6] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#222222]"
+                          : "border-[var(--line)] bg-transparent text-[var(--muted-ink)] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--border-strong)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface-soft)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--ink)]"
                       }`}
                     >
                       <span>{link.label}</span>
@@ -685,7 +685,7 @@ export function SpotlightWorkbench() {
 
                   <Link
                     href={`/projects/${projectSlug}`}
-                    className="group pressable inline-flex min-h-[40px] items-center gap-1 rounded-[9px] border border-transparent px-2.5 py-1.5 text-[13px] leading-[1.2] font-semibold tracking-[-0.01em] whitespace-nowrap text-[#575757] no-underline sm:min-h-[36px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[#e4e4e7] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f4f4f6] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#222222]"
+                    className="group pressable inline-flex min-h-[40px] items-center gap-1 rounded-[9px] border border-transparent px-2.5 py-1.5 text-[13px] leading-[1.2] font-semibold tracking-[-0.01em] whitespace-nowrap text-[var(--muted-ink)] no-underline sm:min-h-[36px] [@media(hover:hover)_and_(pointer:fine)]:hover:border-[var(--line)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface-soft)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--ink)]"
                   >
                     <span>Case study</span>
                     <ArrowRightIcon className="h-[13px] w-[13px]" />
@@ -706,16 +706,16 @@ export function SpotlightWorkbench() {
 
       {/* More Shipped Builds Strip */}
       <div
-        className="mt-4 flex flex-col gap-2.5 rounded-[16px] border border-[#e2e2e2] bg-white p-3 sm:px-[15px] sm:py-[13px]"
+        className="mt-4 flex flex-col gap-2.5 rounded-[16px] border border-[var(--line)] bg-[var(--surface)] p-3 sm:px-[15px] sm:py-[13px]"
         aria-label="More shipped builds"
       >
         <div className="flex flex-wrap items-center justify-between gap-2.5">
-          <span className="text-[12px] leading-[1.2] font-[610] tracking-[0.02em] text-[#575757] uppercase">
+          <span className="text-[12px] leading-[1.2] font-[610] tracking-[0.02em] text-[var(--muted-ink)] uppercase">
             More shipped builds
           </span>
           <Link
             href="/projects"
-            className="group pressable inline-flex min-h-[36px] items-center gap-[5px] rounded-[8px] px-2 py-1 text-[12.8px] leading-[1.2] font-[580] text-[#575757] no-underline [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[#f3f3f5] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#222222]"
+            className="group pressable inline-flex min-h-[36px] items-center gap-[5px] rounded-[8px] px-2 py-1 text-[12.8px] leading-[1.2] font-[580] text-[var(--muted-ink)] no-underline [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface-soft)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--ink)]"
           >
             <span>All 12 projects</span>
             <ArrowRightIcon />
@@ -729,21 +729,21 @@ export function SpotlightWorkbench() {
               <Link
                 key={item.name}
                 href={item.href}
-                className={`group pressable flex min-h-[46px] min-w-0 items-center gap-[9px] rounded-[12px] border border-[#e7e7ea] bg-[#fafafa] px-[11px] py-2 text-[#222222] no-underline ${tone.moreHover}`}
+                className={`group pressable flex min-h-[46px] min-w-0 items-center gap-[9px] rounded-[12px] border border-[var(--line-soft)] bg-[var(--surface-soft)] px-[11px] py-2 text-[var(--ink)] no-underline ${tone.moreHover}`}
               >
                 <span
                   aria-hidden="true"
                   className={`h-[9px] w-[9px] flex-none rounded-full border-[1.5px] ${tone.moreDot}`}
                 />
                 <span className="flex min-w-0 flex-1 flex-col">
-                  <strong className="text-[13.5px] leading-[1.2] font-[620] text-[#222222]">
+                  <strong className="text-[13.5px] leading-[1.2] font-[620] text-[var(--ink)]">
                     {item.name}
                   </strong>
-                  <span className="truncate text-[12px] leading-[1.3] font-[470] text-[#575757]">
+                  <span className="truncate text-[12px] leading-[1.3] font-[470] text-[var(--muted-ink)]">
                     {item.desc}
                   </span>
                 </span>
-                <ArrowRightIcon className="h-[13px] w-[13px] text-[#6b6b6b]" />
+                <ArrowRightIcon className="h-[13px] w-[13px] text-[var(--soft-ink)]" />
               </Link>
             );
           })}

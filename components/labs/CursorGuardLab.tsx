@@ -16,9 +16,9 @@ const READOUTS: Record<CursorCase, string> = {
 };
 
 const READOUT_TONES: Record<CursorCase, string> = {
-  int32: "border-[#b6e3d4] bg-[#e3f5ef] text-[#175045]",
-  overflow: "border-[#f5b8b4] bg-[#feeceb] text-[#9a1d1d]",
-  uuid: "border-[#d6c7f7] bg-[#f3eeff] text-[#4e347d]",
+  int32: "border-[var(--mint-border)] bg-[var(--mint-bg)] text-[var(--mint-ink)]",
+  overflow: "border-[var(--danger-border)] bg-[var(--danger-bg)] text-[var(--danger-ink)]",
+  uuid: "border-[var(--lav-border)] bg-[var(--lav-bg)] text-[var(--lav-text)]",
 };
 
 const FONT_SANS = "var(--font-hanken), system-ui, sans-serif";
@@ -66,7 +66,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
     <div
       role="group"
       aria-label="FastCRUD cursor payload test cases"
-      className="inline-flex max-w-full flex-none items-center gap-0.5 rounded-[10px] border border-[#d6c7f7] bg-white/70 p-0.5"
+      className="inline-flex max-w-full flex-none items-center gap-0.5 rounded-[10px] border border-[var(--lav-border)] bg-[var(--surface)] p-0.5"
     >
       {(
         [
@@ -86,8 +86,8 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
               "min-h-[40px] sm:min-h-[36px] cursor-pointer touch-manipulation select-none whitespace-nowrap rounded-[7.5px] px-2.5 text-[11.5px] sm:text-[12px] leading-[1.15] font-semibold tracking-[-0.01em] [-webkit-tap-highlight-color:transparent]",
               "transition-[background-color,color,box-shadow,scale,transform] duration-[150ms] ease-[cubic-bezier(0.23,1,0.32,1)] active:scale-[0.97] motion-reduce:active:scale-100",
               active
-                ? "bg-white text-[#5b3c90] shadow-[0_1px_2px_rgba(0,0,0,0.08)]"
-                : "text-[#4e347d] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-white/55 [@media(hover:hover)_and_(pointer:fine)]:hover:text-[#5b3c90]",
+                ? "bg-[var(--surface)] text-[var(--lav-ink)] shadow-[0_1px_2px_rgba(0,0,0,0.08)]"
+                : "text-[var(--lav-text)] [@media(hover:hover)_and_(pointer:fine)]:hover:bg-[var(--surface)] [@media(hover:hover)_and_(pointer:fine)]:hover:text-[var(--lav-ink)]",
             ].join(" ")}
           >
             {label}
@@ -147,29 +147,29 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
         width={374}
         height={100}
         rx={10}
-        fill="#ffffff"
+        fill="var(--surface)"
         fillOpacity={0.94}
-        stroke="#d6c7f7"
+        stroke="var(--lav-border)"
         strokeWidth={1.2}
       />
 
       <g clipPath={`url(#${clipId})`}>
         {/* Header bar */}
-        <path d="M4 23h372" stroke="#ece5fb" strokeWidth={1.1} />
+        <path d="M4 23h372" stroke="var(--lav-border)" strokeWidth={1.1} />
         <circle
           cx={16}
           cy={13}
           r={2.7}
-          fill="#e3d7fb"
-          stroke="#5b3c90"
+          fill="var(--lav-deep)"
+          stroke="var(--lav-ink)"
           strokeWidth={1}
         />
         <circle
           cx={25.5}
           cy={13}
           r={2.7}
-          fill="#e3d7fb"
-          stroke="#5b3c90"
+          fill="var(--lav-deep)"
+          stroke="var(--lav-ink)"
           strokeWidth={1}
         />
         <text
@@ -177,7 +177,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           y={16.4}
           fontSize={9.4}
           fontWeight={600}
-          fill="#5b3c90"
+          fill="var(--lav-ink)"
           fontFamily={FONT_MONO}
         >
           cursor_guard.py
@@ -188,7 +188,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           textAnchor="end"
           fontSize={9}
           fontWeight={600}
-          fill="#6b6b6b"
+          fill="var(--soft-ink)"
           fontFamily={FONT_SANS}
         >
           benavlabs/fastcrud
@@ -201,7 +201,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           width={128}
           height={44}
           rx={8.5}
-          fill="#faf7ff"
+          fill="var(--lav-bg)"
           stroke="#383942"
           strokeWidth={1.4}
         />
@@ -210,7 +210,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           y={45.5}
           fontSize={9}
           fontWeight={600}
-          fill="#6b6b6b"
+          fill="var(--soft-ink)"
           fontFamily={FONT_SANS}
         >
           Incoming cursor
@@ -220,7 +220,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           y={63.5}
           fontSize={11.4}
           fontWeight={700}
-          fill="#222222"
+          fill="var(--ink)"
           fontFamily={FONT_MONO}
           className="transition-opacity duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
           style={{ opacity: cursorCase === "int32" ? 1 : 0 }}
@@ -244,7 +244,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           y={63.5}
           fontSize={11.4}
           fontWeight={700}
-          fill="#4e347d"
+          fill="var(--lav-text)"
           fontFamily={FONT_MONO}
           className="transition-opacity duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
           style={{ opacity: cursorCase === "uuid" ? 1 : 0 }}
@@ -253,8 +253,8 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
         </text>
 
         {/* Arrow 1 */}
-        <path d="M144 53h21" stroke="#5b3c90" strokeWidth={1.7} />
-        <path d="M160 49.3 166 53 160 56.7" stroke="#5b3c90" strokeWidth={1.7} />
+        <path d="M144 53h21" stroke="var(--lav-ink)" strokeWidth={1.7} />
+        <path d="M160 49.3 166 53 160 56.7" stroke="var(--lav-ink)" strokeWidth={1.7} />
 
         {/* Type guard box */}
         <rect
@@ -274,7 +274,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           textAnchor="middle"
           fontSize={9.4}
           fontWeight={700}
-          fill={isOverflow ? "#9a3412" : "#175045"}
+          fill={isOverflow ? "var(--danger-ink)" : "var(--mint-ink)"}
           fontFamily={FONT_SANS}
           className="transition-[fill] duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
         >
@@ -286,7 +286,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           textAnchor="middle"
           fontSize={10.2}
           fontWeight={700}
-          fill="#175045"
+          fill="var(--mint-ink)"
           fontFamily={FONT_MONO}
           className="transition-opacity duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
           style={{ opacity: cursorCase === "int32" ? 1 : 0 }}
@@ -312,7 +312,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
           textAnchor="middle"
           fontSize={10.2}
           fontWeight={700}
-          fill="#4e347d"
+          fill="var(--lav-text)"
           fontFamily={FONT_MONO}
           className="transition-opacity duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
           style={{ opacity: cursorCase === "uuid" ? 1 : 0 }}
@@ -343,7 +343,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
             cx={276}
             cy={53}
             r={7.2}
-            fill="#feeceb"
+            fill="var(--danger-bg)"
             stroke="#d9534f"
             strokeWidth={1.35}
           />
@@ -365,7 +365,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
             width={75}
             height={44}
             rx={8.5}
-            fill={isOverflow ? "#f7f7f9" : "#f4fbf8"}
+            fill={isOverflow ? "var(--surface-soft)" : "var(--mint-bg)"}
             stroke={isOverflow ? "#b8b9c4" : "#383942"}
             strokeWidth={1.4}
             className="transition-[fill,stroke] duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
@@ -376,7 +376,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
             textAnchor="middle"
             fontSize={10.5}
             fontWeight={700}
-            fill="#222222"
+            fill="var(--ink)"
             fontFamily={FONT_MONO}
           >
             SQL
@@ -387,7 +387,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
             textAnchor="middle"
             fontSize={9.2}
             fontWeight={600}
-            fill="#175045"
+            fill="var(--mint-ink)"
             fontFamily={FONT_SANS}
             className="transition-opacity duration-[180ms] ease-[cubic-bezier(0.23,1,0.32,1)]"
             style={{ opacity: isOverflow ? 0 : 1 }}
@@ -410,14 +410,14 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
         </g>
 
         {/* Footer metadata */}
-        <path d="M4 83h372" stroke="#f0eafd" strokeWidth={1.1} />
+        <path d="M4 83h372" stroke="var(--lav-bg)" strokeWidth={1.1} />
         <text
           x={190}
           y={96.2}
           textAnchor="middle"
           fontSize={9.2}
           fontWeight={600}
-          fill="#5b3c90"
+          fill="var(--lav-ink)"
           fontFamily={FONT_SANS}
         >
           +687 / -8 lines · 8 files · merged Jan 27, 2026
@@ -431,7 +431,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
       <div
         data-lab="fastcrud"
         data-state={cursorCase}
-        className="@container relative grid h-[184px] grid-cols-1 grid-rows-[auto_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 border-b border-[#d6c7f7] bg-[#f0eafd] px-[9px] py-[7px] @[460px]:h-[176px] @[460px]:grid-cols-[auto_minmax(0,1fr)] @[460px]:grid-rows-[auto_minmax(0,1fr)] @[460px]:gap-y-[7px] @[460px]:px-[11px] @[460px]:pt-[9px] @[460px]:pb-[8px]"
+        className="@container relative grid h-[184px] grid-cols-1 grid-rows-[auto_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-1 border-b border-[var(--lav-border)] bg-[var(--lav-bg)] px-[9px] py-[7px] @[460px]:h-[176px] @[460px]:grid-cols-[auto_minmax(0,1fr)] @[460px]:grid-rows-[auto_minmax(0,1fr)] @[460px]:gap-y-[7px] @[460px]:px-[11px] @[460px]:pt-[9px] @[460px]:pb-[8px]"
       >
         <div className="col-start-1 row-start-1 justify-self-start">{controls}</div>
         <div className="col-start-1 row-start-3 min-w-0 max-w-full justify-self-start @[460px]:col-start-2 @[460px]:row-start-1 @[460px]:justify-self-end">
@@ -448,7 +448,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
     <div
       data-lab="fastcrud"
       data-state={cursorCase}
-      className="@container flex h-full w-full min-w-0 flex-col justify-between gap-2.5 bg-[#f0eafd] p-3.5 sm:gap-3 sm:p-[18px] sm:pb-4"
+      className="@container flex h-full w-full min-w-0 flex-col justify-between gap-2.5 bg-[var(--lav-bg)] p-3.5 sm:gap-3 sm:p-[18px] sm:pb-4"
     >
       <div className="grid min-w-0 grid-cols-1 items-center gap-2 @[490px]:grid-cols-[auto_minmax(0,1fr)]">
         <div className="justify-self-start">{controls}</div>
@@ -459,7 +459,7 @@ export function CursorGuardLab({ size = "spotlight" }: CursorGuardLabProps) {
       <div className="flex min-h-[104px] min-w-0 flex-1 items-center justify-center overflow-hidden sm:min-h-[142px]">
         {svg}
       </div>
-      <p className="m-0 text-[12.5px] leading-[1.4] font-normal text-[#4e347d]/90 [text-wrap:pretty]">
+      <p className="m-0 text-[12.5px] leading-[1.4] font-normal text-[var(--lav-text)] [text-wrap:pretty]">
         Click a sample cursor payload to test pre-SQL validation against INT32 bounds and UUID parsing.
       </p>
     </div>
