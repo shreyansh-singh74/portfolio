@@ -17,7 +17,7 @@ export function Footer() {
   return (
     <footer className="site-wrap mt-14 flex flex-col gap-3 border-t border-[var(--line)] pt-6 pb-2 text-[13px] text-[var(--muted-ink)] sm:mt-16 sm:flex-row sm:items-center sm:justify-between">
       <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 tracking-[-0.01em]">
-        <span>© 2026 {SITE_NAME}</span>
+        <span>© 2027 {SITE_NAME}</span>
         <span className="text-[var(--soft-ink)]" aria-hidden="true">
           ·
         </span>
